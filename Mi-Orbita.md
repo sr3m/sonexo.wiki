@@ -1,0 +1,47 @@
+[Inicio](https://github.com/sr3m/sonexo/wiki/Home)  /  Mi Órbita  ·  [Abrir Sonexo](https://www.sonexo.app/)
+
+## Construir tu mapa personal
+
+Pulsa el icono dorado de la persona rodeada por una órbita. En escritorio está junto al cubo 3D y en el teléfono junto al menú de tres puntos. El sol amarillo te representa. Tócalo para centrar la vista. Al salir recuperas el encuadre del mapa anterior.
+
+1. Busca una canción. En escritorio pasa el cursor sobre la nota del resultado. En el móvil verás el corazón directamente. Púlsalo sin cerrar los resultados. También puedes mostrar el corazón sobre la portada.
+2. Una pista marcada con **Me gusta** o guardada entra de inmediato. También entra cuando sus escuchas y selecciones desde el buscador suman tres. Escribir una consulta por sí solo no añade una selección. Pausar y continuar conserva la misma escucha.
+3. Abre las pestañas Canciones, Álbumes, Artistas y Géneros. Cambiar de vista mantiene la cola. Guardar un álbum incorpora ese álbum sin marcar todas sus pistas.
+4. Aléjate o pulsa **Descubrir**. En Canciones, las sugerencias aparecen como lunas alrededor de canciones que te gustan. Al pasar el puntero se detiene el grupo. Abre la ficha para ver la relación o pulsa el corazón para incorporarla.
+
+## Por qué cambia la posición
+
+La puntuación personal suma una base y dos términos de actividad.
+
+**Puntos = base + 2 × log₂(1 + escuchas) + log₂(1 + selecciones en búsquedas)**
+
+La base es 6 con Me gusta, 3 si solo está guardada y 0 en el resto de casos. Guardar y marcar la misma canción aporta 6 puntos de base. El logaritmo reduce la influencia de cada repetición adicional.
+
+| Caso | Base | Escuchas | Selecciones | Puntos |
+|---|---:|---:|---:|---:|
+| Favorita reciente | 6 | 0 | 0 | 6 |
+| Guardada y escuchada | 3 | 3 | 1 | 8 |
+| Descubierta en búsquedas | 0 | 0 | 3 | 2 |
+| Favorita frecuente | 6 | 7 | 3 | 14 |
+
+Las puntuaciones mayores ocupan las primeras órbitas. Quitar el corazón puede dejar la pista visible si sigue guardada o conserva suficiente actividad.
+
+## Elegir el orden de escucha
+
+**Por afinidad** sigue la clasificación personal. **Ruta afín** sortea el inicio entre las tres primeras y después considera las tres mejores conexiones musicales positivas aún pendientes. Sin conexiones vuelve a la clasificación personal. Solo participan canciones de tu mapa personal.
+
+El sorteo pondera el cuadrado de cada puntuación. Con valores 3, 2 y 1, las probabilidades son 9/14, 4/14 y 1/14. Por eso dos recorridos pueden empezar distinto con la misma biblioteca.
+
+## Controlar los datos
+
+En **Mi perfil → Actividad de Mi Órbita** puedes borrar los recuentos y conservar tus Me gusta. Las canciones que solo calificaban por actividad pueden desaparecer. Los guardados se gestionan por separado. El perfil registra contadores por grabación. Los eventos de órbita omiten el texto escrito en la búsqueda y las horas de reproducción. La búsqueda externa sí puede enviar los términos al catálogo consultado.
+
+[Cuentas y sincronización](https://github.com/sr3m/sonexo/wiki/Perfil) · [Cámara y rendimiento](https://github.com/sr3m/sonexo/wiki/Mapa)
+
+### Código de referencia
+
+[orbit.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/core/orbit.js) · [orbit.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/account/orbit.js) · [orbit-surface.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/motion/orbit-surface.js)
+
+---
+
+[Afinidad y Loop](https://github.com/sr3m/sonexo/wiki/Afinidad)  ←  **3 de 9**  →  [Cuentas y sincronización](https://github.com/sr3m/sonexo/wiki/Perfil)

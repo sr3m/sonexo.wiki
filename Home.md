@@ -25,6 +25,12 @@ Sonexo turns a song into a map of recommendations. Pick a cover, play the track 
 
 ## December 16, 2026
 
+### Sonexo 1.1.1 · Playback, affinity and galaxy previews
+
+[Release notes](https://github.com/sr3m/sonexo/releases/tag/v1.1.1) · [Source revision](https://github.com/sr3m/sonexo/commit/e2d9137b68b145c28cf9072074be4820e4840910)
+
+Resume a Spotify embed at the paused position. If autoplay is blocked in YouTube PiP, press **Play** in the video. See [playback controls](https://github.com/sr3m/sonexo/wiki/Playback#pausing-and-changing-tabs). Affinity Loop can choose a different artist in My Orbit. Shared galaxy links show the song title and a snapshot of its first orbit.
+
 ### Sonexo 1.1.0 · Search, My Orbit and playback
 
 [v1.1.0](https://github.com/sr3m/sonexo/releases/tag/v1.1.0) · [Changelog](https://github.com/sr3m/sonexo/blob/main/CHANGELOG.md) · [Live build](https://www.sonexo.app/version.json)

@@ -1,5 +1,11 @@
 [Inicio](https://github.com/sr3m/sonexo/wiki/Home)  /  Cámara y rendimiento  ·  [Abrir Sonexo](https://www.sonexo.app/)
 
+## Explorar una galaxia de playlist
+
+El sol **Playlist** identifica una lista temporal. Cada planeta es una grabación. **Descubrir** o el zoom hacia afuera permiten explorar otras zonas del mapa. Al acercarte puedes examinar las lunas. La aplicación calcula sistemas en torno a los planetas visibles para limitar el trabajo y conserva las lunas ya dibujadas al ampliar el catálogo. Si una canción no tiene suficientes datos o el filtro de idioma descarta sus vecinas, puede aparecer sin satélites.
+
+En una TV vinculada, el mapa de escritorio representa la canción o el álbum seleccionado. Para ver toda la vista orbital, utiliza [la captura de pestaña o la duplicación del sistema](https://github.com/sr3m/sonexo/wiki/Reproductor#sonexo-en-tv).
+
 ## Moverse por el mapa
 
 La primera visita usa **3D** y **Girar**. Desactiva el giro para arrastrar la cámara. Puedes pasar a 2D y volver a 3D conservando la preferencia de arrastre. En el teléfono abre **Más → Vista** para recuperar controles que no caben en la cabecera.
@@ -41,7 +47,7 @@ La cámara se aleja gradualmente hasta la mitad y vuelve al final. El factor mid
 
 ### Código de referencia
 
-[idle-orbit.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/motion/idle-orbit.js) · [motion.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/motion/motion.js) · [explore3d.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/explore3d/explore3d.js) · [header.css](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/styles/header.css)
+[idle-orbit.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/motion/idle-orbit.js) · [motion.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/motion/motion.js) · [explore3d.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/explore3d/explore3d.js) · [header.css](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/styles/header.css)
 
 ---
 

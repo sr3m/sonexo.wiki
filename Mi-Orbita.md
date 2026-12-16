@@ -1,5 +1,16 @@
 [Inicio](https://github.com/sr3m/sonexo/wiki/Home)  /  Mi Órbita  ·  [Abrir Sonexo](https://www.sonexo.app/)
 
+## ¿De quién es la órbita?
+
+En **My Orbit (Mi Órbita)**, tú eres el Sol. Cada planeta tiene su propia órbita a tu alrededor. La que da nombre a esta vista es la tuya, la trayectoria que recorres con todo tu sistema por el universo musical de Sonexo.
+
+Imagina que exploras una galaxia y encuentras una canción que quieres volver a escuchar. Al guardarla, la atraes a tu sistema como un **planeta**. A su alrededor pueden aparecer **lunas**, canciones que comparten rasgos musicales con ella. Si una de esas lunas te encanta y la guardas, se convierte en un planeta que te acompaña en el viaje.
+
+Esa es la idea de la **gravedad musical**. Las canciones que más escuchas pueden acercarse al Sol. Con el tiempo, tu sistema refleja cómo cambian tus gustos, incluso cuando vuelves a una canción que habías dejado atrás.
+
+> *Tu gravedad. Tu trayectoria. Tu música.*  
+> *Your gravity. Your journey. Your music.*
+
 ## Mi Órbita y una galaxia importada
 
 En **Mi Órbita**, el sol te representa y la puntuación personal influye en las distancias. En una [playlist importada](https://github.com/sr3m/sonexo/wiki/Playlists), el sol dice **Playlist** y los planetas parten con el mismo peso. Los favoritos de tu cuenta no se agregan automáticamente. Puedes guardar una canción con el corazón sin guardar el resto de la lista.

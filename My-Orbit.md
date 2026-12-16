@@ -42,6 +42,12 @@ The base is 6 for a like, 3 for a save alone and 0 otherwise. A liked and saved 
 
 Higher scores occupy inner orbits. Removing a like can leave a saved or frequently played song visible.
 
+## Adjust Affinity Loop in My Orbit
+
+Open **Adjust affinity** in the toolbar or under **More options** on mobile. Choose a preset, edit the eight weights or set the song language. Turn on **Different artist** to pick the closest match by another main artist among the planets and moons in the current route. Turn it off to follow the usual connections again.
+
+Press **Apply** to update the next suggestion while the current track keeps playing. My Orbit and the map share these [affinity settings](https://github.com/sr3m/sonexo/wiki/Affinity). Use **∞** to start or stop Affinity Loop.
+
 ## Choose a listening order
 
 Personal ranking follows your scores. The affinity route draws from the top three, then considers the three strongest positive musical connections still pending. Without connections it returns to personal rank. The route stays within your planets.

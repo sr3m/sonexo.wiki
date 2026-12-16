@@ -1,0 +1,75 @@
+[Home](https://github.com/sr3m/sonexo/wiki)  /  Camera and performance  ·  [Open Sonexo](https://www.sonexo.app/)
+
+## Explore a playlist galaxy
+
+The **Playlist** Sun marks a temporary list. Each planet represents a recording. Use **Discover** or zoom out to see more of the map. Zoom in to inspect moons. Sonexo computes nearby systems first and retains visible moons as the catalog grows. Sparse data or language filters may leave a planet without satellites.
+
+A paired TV shows the desktop map of the selected song or album. For the full orbit use [tab capture or system mirroring](https://github.com/sr3m/sonexo/wiki/Playback#sonexo-on-tv).
+
+## Move around the map
+
+The first visit starts in **3D** with rotation enabled. Switch off rotation to pan. Switching to 2D and back preserves that preference. On phones see **More → View** for controls that do not fit in the header.
+
+| Action | Result |
+|---|---|
+| Tap a neighbor twice | Inspect its card, then recenter without changing scale. |
+| Drag one finger | Rotate in 3D or pan in drag mode after a 6 px threshold. |
+| Pinch | Finger distance sets scale and the midpoint moves the camera. A 0.12 radian dead zone filters small rotations. |
+| Open a branch and go back | History arrows restore each saved view. |
+| Recenter | Reset framing or tap the Sun in My Orbit. |
+
+Strong links start at the center. Secondary lines connect branches. Gold marks the best match. Under **Adjust affinity → Covers**, choose circles or rounded squares. Classic uses red or Spotify green. Neon uses cyan and violet. Theme changes preserve playback and weights.
+
+## Mobile and home screen
+
+The bottom bar groups Albums, Songs, Genres and Artists with a separate search button. Search adjusts to the keyboard. On iPhone, choose **Share → Add to Home Screen** in Safari. Check bottom spacing in Safari and standalone mode.
+
+Video starts in the artwork slot. Expanding it adds a row in portrait or a side column in landscape when space allows. Keep the active track accessible when minimizing. Larger screens allow a movable detached viewer. See [Playback and video](https://github.com/sr3m/sonexo/wiki/Playback).
+
+## Motion during a song
+
+After five idle seconds, enabled motion can start. For known durations, p is elapsed time divided by duration, clamped to [0, 1]. Expansion follows **(1 − cos(2πp)) / 2**.
+
+| Progress | 0% | 25% | 50% | 75% | 100% |
+|---|---:|---:|---:|---:|---:|
+| Expansion | 0 | 0.5 | 1 | 0.5 | 0 |
+
+The camera moves out until halfway and returns by the end. Expansion measures phase, independent of the displayed zoom. Tempo scales orbital speed from 0.90× to 1.10×. Unknown durations skip phase calculation. Gestures restore manual control.
+
+## Rendering and memory
+
+- `requestAnimationFrame` batches camera events. Panning reuses curves. Fast pinches can transform the group until the final projection is ready.
+- Beams reuse up to six elements on desktop, four on mobile and three on constrained devices or dense maps. Covers and links share coordinates.
+- Mobile orbits target about 30 updates per second. Automatic 3D zoom runs every 100 ms of animation. Load, data saver and delays may reduce rates or simplify filters.
+- Hidden tabs suspend animation. Playback follows provider rules. To investigate heat, compare the same map with reduced motion and video off.
+
+Test one track in both orientations. Open lyrics, expand video and return to the bar. Check center visibility, link alignment and accidental touches during pinches.
+
+### What changes as the sky turns
+
+On surfaces up to 820,000 pixels, Sonexo can reuse a sky image while star displacement stays below one pixel. Links, beams and covers continue moving. A theme change, resize or incoming nebula refreshes the sky. Without an auxiliary canvas, drawing happens directly.
+
+My Orbit suspends cover interpolation behind it while audio and fades continue. On return the map catches up. Closing detaches six Sun textures so the browser can release moons and controls.
+
+### December 16, 2026 measurements
+
+Chromium simulated 390 × 844 at 2× density on [Blinding Lights](https://www.sonexo.app/#ejemplo=blinding-lights). Compare [the baseline](https://github.com/sr3m/sonexo/tree/e405bf0a8bd6d021885581c4b13945e89d2781a5) with [the optimized build](https://github.com/sr3m/sonexo/commit/f19cef6bfae5fdb5062761c5c927e2ca8b35331a).
+
+| Observation | Before | After |
+|---|---:|---:|
+| Star draws in about 3.5 seconds | 101 | 13 |
+| Map frames in that interval | 101 | 105 |
+| Page listeners with My Orbit open | 1,665 | 711 |
+| Page nodes after closing and garbage collection | 3,367 | 988 |
+
+The memory test started at 978 nodes and opened and closed 20 songs with 234 visible moons three times. Measuring temperature or battery life requires physical phones.
+
+[Sky renderer](https://github.com/sr3m/sonexo/blob/f19cef6bfae5fdb5062761c5c927e2ca8b35331a/src/features/motion/orbit-surface.js) · [Rendering tests](https://github.com/sr3m/sonexo/blob/f19cef6bfae5fdb5062761c5c927e2ca8b35331a/tests/render-budget.test.mjs)
+
+### Source code
+
+[idle-orbit.js](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/features/motion/idle-orbit.js) · [motion.js](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/features/motion/motion.js) · [explore3d.js](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/features/explore3d/explore3d.js) · [header.css](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/styles/header.css)
+
+---
+
+[Playlists and galaxies](https://github.com/sr3m/sonexo/wiki/Playlists)  ←  **7 of 9**  →  [Development and testing](https://github.com/sr3m/sonexo/wiki/Development)

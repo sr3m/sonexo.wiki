@@ -1,6 +1,14 @@
-[**Abrir Sonexo**](https://www.sonexo.app/) · [Código revisado](https://github.com/sr3m/sonexo/tree/8fa91268297dc35210a4b867019eb41e333a6e39) · [Manual técnico](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/docs/README.md) · [Incidencias](https://github.com/sr3m/sonexo/issues)
+[**Abrir Sonexo**](https://www.sonexo.app/) · [Código revisado](https://github.com/sr3m/sonexo/tree/f9d182a813dc62c33680e390d13d552ada50f731) · [Manual técnico](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/docs/README.md) · [Incidencias](https://github.com/sr3m/sonexo/issues)
 
 Sonexo convierte una canción en un mapa de recomendaciones. Elige una portada, escucha la canción y abre la estrella para entender qué comparte con sus vecinas. También puedes empezar por un álbum, un género o un artista.
+
+## Novedades del 16 de diciembre
+
+**Convierte una playlist en una galaxia.** Copia el enlace de una lista pública o no listada de YouTube o YouTube Music, pégalo en **Buscar** y pulsa **Importar playlist de YouTube**. Cada grabación ocupa un planeta. Las lunas son sugerencias. Puedes escuchar la lista en orden, recorrerla por afinidad o activar Affinity Loop. La vista es temporal y admite hasta 100 videos. [Ver instrucciones y límites](https://github.com/sr3m/sonexo/wiki/Playlists).
+
+**Lleva Sonexo a otra pantalla.** Abre [sonexo.app/tv](https://sonexo.app/tv) en el televisor y utiliza el código de diez dígitos. El mapa admite conexión directa y un respaldo cifrado. Para compartir la interfaz completa, incluidas las órbitas, consulta [Sonexo en TV](https://github.com/sr3m/sonexo/wiki/Reproductor#sonexo-en-tv).
+
+[Detalles técnicos](https://github.com/sr3m/sonexo/blob/main/docs/README.md#de-la-playlist-a-la-galaxia) · [API y diagnóstico](https://github.com/sr3m/sonexo/wiki/API) · [Pruebas](https://github.com/sr3m/sonexo/wiki/Desarrollo)
 
 ## Encuentra tu guía
 
@@ -31,6 +39,6 @@ Sonexo convierte una canción en un mapa de recomendaciones. Elige una portada, 
 
 ## Alcance de esta edición
 
-Revisión del 15 de diciembre de 2026 basada en [8fa9126](https://github.com/sr3m/sonexo/commit/8fa91268297dc35210a4b867019eb41e333a6e39). Las guías enlazan a esa versión para reproducir los cálculos. El índice histórico del manual técnico conserva sus propias referencias. Consulta [los cambios posteriores](https://github.com/sr3m/sonexo/compare/8fa91268297dc35210a4b867019eb41e333a6e39...main) si tu interfaz difiere.
+Revisión del 16 de diciembre de 2026 basada en [f9d182a](https://github.com/sr3m/sonexo/commit/f9d182a813dc62c33680e390d13d552ada50f731). Las guías de versiones anteriores conservan las referencias originales de sus ejemplos. El índice histórico del manual técnico conserva sus propias referencias. Consulta [los cambios posteriores](https://github.com/sr3m/sonexo/compare/f9d182a813dc62c33680e390d13d552ada50f731...main) si tu interfaz difiere.
 
 **English** · [Music discovery apps](https://www.sonexo.app/en/music-discovery-apps) · [Find similar songs](https://www.sonexo.app/en/find-similar-songs) · [Similar artists](https://www.sonexo.app/en/similar-artists)

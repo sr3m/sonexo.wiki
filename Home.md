@@ -1,4 +1,4 @@
-[**Abrir Sonexo**](https://www.sonexo.app/) · [Código revisado](https://github.com/sr3m/sonexo/tree/e618a7bd8707f8ad0bc14c2fa346b7fae06513d3) · [Manual técnico](https://github.com/sr3m/sonexo/blob/e618a7bd8707f8ad0bc14c2fa346b7fae06513d3/docs/README.md) · [Incidencias](https://github.com/sr3m/sonexo/issues)
+[**Abrir Sonexo**](https://www.sonexo.app/) · [Código revisado](https://github.com/sr3m/sonexo/tree/d5ba631d8892e4e5a6ba48ede8ce9ff44cbc1da8) · [Manual técnico](https://github.com/sr3m/sonexo/blob/d5ba631d8892e4e5a6ba48ede8ce9ff44cbc1da8/docs/README.md) · [Incidencias](https://github.com/sr3m/sonexo/issues)
 
 Sonexo convierte una canción en un mapa de recomendaciones. Elige una portada, escucha la canción y abre la estrella para entender qué comparte con sus vecinas. También puedes empezar por un álbum, un género o un artista.
 
@@ -14,7 +14,7 @@ Sonexo convierte una canción en un mapa de recomendaciones. Elige una portada, 
 
 **Escucha.** Puedes pegar un enlace de pista de Spotify en el buscador. La reproducción completa depende de la cuenta y de la autorización. En Firefox puedes usar una miniventana cuando esté disponible. [Reproducción, TV y video](https://github.com/sr3m/sonexo/wiki/Reproductor).
 
-**YouTube en Chrome y Edge.** Para mantener el video visible al cambiar de pestaña, consulta [Imagen en imagen y Miniventana automática](https://github.com/sr3m/sonexo/wiki/Reproductor#qué-ocurre-al-pausar-o-cambiar-de-pestaña). La [actualización del reproductor](https://github.com/sr3m/sonexo/commit/e618a7bd8707f8ad0bc14c2fa346b7fae06513d3) conserva la pausa manual.
+**YouTube en Chrome y Edge.** Activa **Más opciones → Tu música → Reproducción continua** para mantener una sola ventana visible al cambiar de pestaña y volver. Consulta [Reproducción continua, imagen en imagen y miniventana automática](https://github.com/sr3m/sonexo/wiki/Reproductor#qué-ocurre-al-pausar-o-cambiar-de-pestaña). La [actualización del reproductor](https://github.com/sr3m/sonexo/commit/d5ba631d8892e4e5a6ba48ede8ce9ff44cbc1da8) respeta la pausa manual y evita saltos si el video de la ventana no llegó a sonar.
 
 ### Playlists y segunda pantalla
 

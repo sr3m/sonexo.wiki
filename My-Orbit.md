@@ -1,0 +1,63 @@
+[Home](https://github.com/sr3m/sonexo/wiki)  /  My Orbit  ·  [Open Sonexo](https://www.sonexo.app/)
+
+## Whose orbit is it?
+
+In **My Orbit**, you are the Sun. Each planet follows its own orbit around you. The name refers to the path **you** travel with your entire system through the musical universe of Sonexo.
+
+Save a song you discover and it becomes a **planet**. Related songs can appear as **moons**. Save a moon and it becomes a planet in its own right. Songs you return to often can move closer to the Sun. Over time the system reflects your changing tastes.
+
+> *Your gravity. Your journey. Your music.*
+
+## My Orbit and imported galaxies
+
+In My Orbit your personal score influences distance. In an [imported playlist](https://github.com/sr3m/sonexo/wiki/Playlists), the Sun reads **Playlist** and planets start with equal weight. Favorites stay separate. Use the heart to save one track independently.
+
+Moons orbit their own planet. The camera prioritizes nearby systems to limit drawing work. Pan to explore another region. In both views, the affinity route visits the main tracks and Affinity Loop can move to moons. Only the personal view participates in orbit restoration on reload.
+
+## Build your personal map
+
+Select the gold person with an orbit beside the 3D cube on desktop or the three-dot menu on mobile. Tap the yellow Sun to recenter. Exiting restores the previous map view.
+
+1. Search for a song. Hover over the musical note on desktop or tap the visible heart on mobile. You can also like a song on its cover.
+2. Liked or saved tracks enter immediately. Other tracks qualify when plays and search selections total three. Typing alone does not count. Pausing and resuming count as one play.
+3. Switch between Songs, Albums, Artists and Genres without clearing the queue. Saving an album adds the album without liking all its tracks.
+4. Zoom out or choose **Discover**. Inspect a moon to see the relationship or tap its heart to keep it.
+
+## Artist portraits
+
+Artists shows profile photos on planets, recommendations and list rows, including imported playlists. Songs and Albums restore cover art. Initials indicate a missing picture or ambiguous joint credit. Photos have no effect on scores or position. See [artist photos](https://github.com/sr3m/sonexo/wiki/Explore#artist-photos).
+
+## Why positions change
+
+**Points = base + 2 × log₂(1 + plays) + log₂(1 + search selections)**
+
+The base is 6 for a like, 3 for a save alone and 0 otherwise. A liked and saved song gets 6 base points. Each additional repeat contributes a little less.
+
+| Example | Base | Plays | Selections | Points |
+|---|---:|---:|---:|---:|
+| New favorite | 6 | 0 | 0 | 6 |
+| Saved and played | 3 | 3 | 1 | 8 |
+| Found in search | 0 | 0 | 3 | 2 |
+| Frequent favorite | 6 | 7 | 3 | 14 |
+
+Higher scores occupy inner orbits. Removing a like can leave a saved or frequently played song visible.
+
+## Choose a listening order
+
+Personal ranking follows your scores. The affinity route draws from the top three, then considers the three strongest positive musical connections still pending. Without connections it returns to personal rank. The route stays within your planets.
+
+The draw weights each score by its square. Scores of 3, 2 and 1 give probabilities of 9/14, 4/14 and 1/14. Two runs through the same library can start differently.
+
+## Manage activity
+
+In **My profile → My Orbit activity**, clear counts while keeping likes. Tracks that qualified only through activity can disappear. Manage saves separately. Orbit events keep per-recording counts and omit query text and playback times. External searches may send terms to the catalog provider.
+
+[Accounts and sync](https://github.com/sr3m/sonexo/wiki/Accounts) · [Camera and performance](https://github.com/sr3m/sonexo/wiki/Map)
+
+### Source code
+
+[orbit.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/core/orbit.js) · [orbit.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/account/orbit.js) · [orbit-surface.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/motion/orbit-surface.js)
+
+---
+
+[Affinity and Loop](https://github.com/sr3m/sonexo/wiki/Affinity)  ←  **3 of 9**  →  [Accounts and sync](https://github.com/sr3m/sonexo/wiki/Accounts)

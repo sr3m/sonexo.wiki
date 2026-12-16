@@ -1,5 +1,19 @@
 [Inicio](https://github.com/sr3m/sonexo/wiki/Home)  /  Desarrollo y pruebas  ·  [Abrir Sonexo](https://www.sonexo.app/)
 
+## Cambios del 16 de diciembre de 2026
+
+- **Importación.** [search.js](https://github.com/sr3m/sonexo/blob/main/src/features/search/search.js) valida el enlace, extrae el ID y descarta respuestas atrasadas. [youtube.js](https://github.com/sr3m/sonexo/blob/main/api/youtube.js) consulta YouTube Data API o los respaldos públicos. La clave del servidor es opcional. El cliente OAuth para exportar cumple otra función.
+- **Galaxia.** [orbit.js](https://github.com/sr3m/sonexo/blob/main/src/features/account/orbit.js) separa la colección temporal del perfil. [El motor orbital](https://github.com/sr3m/sonexo/blob/main/src/core/orbit.js) excluye las pistas centrales de sus recomendaciones. [orbit-catalog.js](https://github.com/sr3m/sonexo/blob/main/src/features/account/orbit-catalog.js) usa las coincidencias de artista y título para enriquecer el género.
+- **Reproducción.** El video importado se asocia a una copia de la pista. Una selección manual conserva la prioridad. Si se recarga la página, se omite la restauración de la colección temporal.
+- **Segunda pantalla.** El receptor de escritorio usa el mapa validado, un canal WebRTC directo o el último estado cifrado. La captura de la pestaña exige una acción del usuario. [Arquitectura y límites](https://github.com/sr3m/sonexo/blob/main/docs/README.md#segunda-pantalla).
+
+### Pruebas de regresión
+
+    node --test tests/playlist-import.test.mjs tests/youtube-resolver.test.mjs
+    node --test tests/music-search.test.mjs tests/orbit*.test.mjs tests/tv-*.test.mjs
+
+Prueba también la importación en el navegador. Comprueba el orden de los títulos, la diferencia entre pistas y lunas, la indicación de lista parcial, el regreso desde Explorar y el cierre sin añadir favoritos. Cambia el texto de búsqueda antes de que termine una lectura para confirmar que se descarta el resultado anterior. Para TV, verifica por separado mapa directo, modo de compatibilidad y captura de pestaña.
+
 ## Instalar y ejecutar
 
 Necesitas Node.js 20.1 o posterior y npm. Ejecuta los comandos desde la raíz del repositorio.
@@ -19,13 +33,13 @@ En otra terminal, dentro del proyecto, ejecuta **npm test** para lanzar las prue
 
 | Cambio deseado | Dónde empezar | Qué verificar después |
 |---|---|---|
-| Incorporar una fuente | [Catálogo](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/services/catalog.js) y [Directorios](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/server/genre-catalog.js) | Identificadores, edición, campos opcionales y respuestas parciales. |
-| Cambiar recomendaciones | [Afinidad](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/core/affinity.js) y [Versiones](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/core/versions.js) | Comparador, primera capa, estrella, mezcla y Loop. |
-| Modificar una vista | [Mapa](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/map/network.js) y [Animación](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/motion/motion.js) | Enlaces durante el giro, historial y gestos táctiles. |
-| Cambiar de pista | [Sesión](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/player/affinity-loop.js) y [Audio](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/player/audio-session.js) | Candidata pendiente, reproducción confirmada y recuperación de fallos. |
-| Ajustar datos personales | [Órbita](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/core/orbit.js) y [Persistencia](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/server/profiles.js) | Reintentos, versiones concurrentes y separación entre perfiles. |
+| Incorporar una fuente | [Catálogo](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/services/catalog.js) y [Directorios](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/server/genre-catalog.js) | Identificadores, edición, campos opcionales y respuestas parciales. |
+| Cambiar recomendaciones | [Afinidad](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/core/affinity.js) y [Versiones](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/core/versions.js) | Comparador, primera capa, estrella, mezcla y Loop. |
+| Modificar una vista | [Mapa](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/map/network.js) y [Animación](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/motion/motion.js) | Enlaces durante el giro, historial y gestos táctiles. |
+| Cambiar de pista | [Sesión](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/player/affinity-loop.js) y [Audio](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/player/audio-session.js) | Candidata pendiente, reproducción confirmada y recuperación de fallos. |
+| Ajustar datos personales | [Órbita](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/core/orbit.js) y [Persistencia](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/server/profiles.js) | Reintentos, versiones concurrentes y separación entre perfiles. |
 
-[La compilación](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/build.mjs) reúne módulos y estilos en orden explícito. Cuando agregues un archivo, revisa que forme parte del paquete generado. [La entrada del cliente](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/main.js) inicia la interfaz. [El servidor local](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/server.mjs) comparte manejadores con las funciones de producción. Vercel ejecuta npm run build, sirve **dist** y dirige las rutas de galaxias a la portada. La política de caché de un día para recursos versionados se aplica a /assets con el parámetro v de doce dígitos hexadecimales.
+[La compilación](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/build.mjs) reúne módulos y estilos en orden explícito. Cuando agregues un archivo, revisa que forme parte del paquete generado. [La entrada del cliente](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/main.js) inicia la interfaz. [El servidor local](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/server.mjs) comparte manejadores con las funciones de producción. Vercel ejecuta npm run build, sirve **dist** y dirige las rutas de galaxias a la portada. La política de caché de un día para recursos versionados se aplica a /assets con el parámetro v de doce dígitos hexadecimales.
 
 ## Configurar servicios opcionales
 
@@ -38,7 +52,7 @@ En otra terminal, dentro del proyecto, ejecuta **npm test** para lanzar las prue
 | Spotify | SONEXO_SPOTIFY_CLIENT_ID. Verifica el retorno registrado y la cuenta autorizada. La escritura de listas se pide aparte. |
 | YouTube | SONEXO_YOUTUBE_API_KEY para consultas del servidor. SONEXO_YOUTUBE_CLIENT_ID para autorizar la exportación privada con YouTube Data API v3. |
 
-Mantén secretos y claves privadas fuera del código, del paquete público y de las capturas de incidencias. Tras cambiar identificadores incorporados al cliente, recompila y comprueba el origen de la instalación. [Configuración detallada de proveedores](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/README.md#configuración-del-proyecto).
+Mantén secretos y claves privadas fuera del código, del paquete público y de las capturas de incidencias. Tras cambiar identificadores incorporados al cliente, recompila y comprueba el origen de la instalación. [Configuración detallada de proveedores](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/README.md#configuración-del-proyecto).
 
 ## Antes de publicar un cambio
 
@@ -48,7 +62,7 @@ Mantén secretos y claves privadas fuera del código, del paquete público y de 
 4. Usa perfiles de prueba para comprobar vinculación, escrituras concurrentes y reapertura de una galaxia sin sesión. No incluyas credenciales ni enlaces privados en los informes.
 5. Para revisar mediciones, ten en cuenta que Web Analytics y Speed Insights se limitan a la portada HTTPS de producción. Se excluyen el desarrollo, las vistas previas y los enlaces con parámetros, fragmentos o galaxias. También se consultan las preferencias de privacidad GPC y DNT.
 
-[API y diagnóstico](https://github.com/sr3m/sonexo/wiki/API) · [Scripts y dependencias](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/package.json) · [Configuración de Vercel](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/vercel.json) · [Índice técnico histórico](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/docs/README.md)
+[API y diagnóstico](https://github.com/sr3m/sonexo/wiki/API) · [Scripts y dependencias](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/package.json) · [Configuración de Vercel](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/vercel.json) · [Índice técnico histórico](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/docs/README.md)
 
 ---
 

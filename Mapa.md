@@ -45,9 +45,30 @@ La cámara se aleja gradualmente hasta la mitad y vuelve al final. El factor mid
 
 **Prueba visual.** Repite una pista en vertical y horizontal, abre la letra, amplía el video y vuelve a la barra. Comprueba que el centro quede visible, que los enlaces sigan a las portadas y que un pellizco no abra una canción accidentalmente.
 
+### Qué se vuelve a dibujar al girar
+
+En la órbita automática, las estrellas se desplazan mucho menos que las portadas. En superficies de hasta 820.000 píxeles, Sonexo puede reutilizar una imagen temporal del cielo mientras el desplazamiento sigue siendo inferior a un píxel. Los enlaces, los haces de luz y las portadas siguen moviéndose. El fondo se actualiza al cambiar de tema o tamaño y cuando llega la nebulosa. Si el navegador carece de un lienzo auxiliar, Sonexo dibuja el cielo directamente.
+
+Al abrir Mi Órbita, el mapa que queda detrás deja de interpolar las portadas. El reloj del audio y los fundidos de Affinity Loop siguen activos. Al volver, el mapa recupera la posición actual. Al cerrar la vista, las seis texturas del Sol se separan de la escena para que el navegador pueda liberar las lunas y sus controles.
+
+### Mediciones del 16 de diciembre de 2026
+
+Se compararon [la versión anterior](https://github.com/sr3m/sonexo/tree/e405bf0a8bd6d021885581c4b13945e89d2781a5) y [la optimización](https://github.com/sr3m/sonexo/commit/f19cef6bfae5fdb5062761c5c927e2ca8b35331a) con Chromium, una pantalla simulada de 390 × 844 y densidad 2×. El mapa de partida fue [Blinding Lights](https://www.sonexo.app/#ejemplo=blinding-lights).
+
+| Observación | Antes | Después |
+| --- | ---: | ---: |
+| Dibujos de las estrellas durante unos 3,5 segundos | 101 | 13 |
+| Cuadros del mapa en ese intervalo | 101 | 105 |
+| Manejadores de eventos de la página con Mi Órbita abierta | 1.665 | 711 |
+| Nodos de la página después de cerrar Mi Órbita y liberar memoria | 3.367 | 988 |
+
+En la prueba de memoria se abrieron y cerraron tres veces 20 canciones con 234 lunas visibles en la vista ampliada. Antes de abrir había 978 nodos. Estos recuentos miden trabajo del navegador. La temperatura y la duración de la batería requieren pruebas en teléfonos físicos.
+
+[Motor del cielo](https://github.com/sr3m/sonexo/blob/f19cef6bfae5fdb5062761c5c927e2ca8b35331a/src/features/motion/orbit-surface.js) · [Pruebas de dibujo](https://github.com/sr3m/sonexo/blob/f19cef6bfae5fdb5062761c5c927e2ca8b35331a/tests/render-budget.test.mjs)
+
 ### Código de referencia
 
-[idle-orbit.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/motion/idle-orbit.js) · [motion.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/motion/motion.js) · [explore3d.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/explore3d/explore3d.js) · [header.css](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/styles/header.css)
+[idle-orbit.js](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/features/motion/idle-orbit.js) · [motion.js](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/features/motion/motion.js) · [explore3d.js](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/features/explore3d/explore3d.js) · [header.css](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/styles/header.css)
 
 ---
 

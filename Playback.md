@@ -18,10 +18,12 @@ Compatibility mode carries map state only. Use system screen mirroring with a co
 
 Select a track and press ▶. Check the edition when switching providers. A catalog result may have no playable audio in your region.
 
+Open **More options → Playback** to manage services and YouTube preferences. **Change video** lists alternative recordings and lets you paste a YouTube link. Open **External links and accounts** for provider sign-in and listening outside Sonexo. Your library stays in **More options → Saved**.
+
 | Source | Playback | If it fails |
 |---|---|---|
 | iTunes | Store preview | Try another edition. |
-| Apple Music | Authorize MusicKit in Your Music with an eligible subscription. | Opening Apple Music leaves the app. The embed has its own session. |
+| Apple Music | Authorize MusicKit under More options → Playback with an eligible subscription. | Opening Apple Music leaves the app. The embed has its own session. |
 | Spotify | Full playback requires Web Playback SDK, Premium and an authorized account. | The official embed controls its own availability and duration. |
 | YouTube | Embedded video matched by title and artist | Check the channel and edition under Change video. |
 | SoundCloud | Official track widget | Press play inside the widget. Rights and territory may limit playback. |
@@ -29,15 +31,16 @@ Select a track and press ▶. Check the edition when switching providers. A cata
 ### Pausing and changing tabs
 
 - **Spotify.** Pausing stops the local progress timer. SDK position updates still apply. Resuming starts a single clock.
-- **YouTube.** Keep the player docked or detach it within Sonexo. Picture-in-Picture (PiP) depends on browser support, provider policy and user interaction. If automatic entry fails, try the PiP control while playing. A separate browser window has different behavior from always-on-top PiP.
-- **Chrome and Edge.** Builds with continuous playback under **More options → Your Music** can keep the same video window across tabs. Start playback if paused. Returning to the player or closing the window restores the embedded view. An optional automatic mini-window in builds that offer it requires pop-up permission. Manual pauses take priority.
-- **Stuck at 0:00.** If the viewer responds but YouTube stalls for 14 seconds, the fallback can close the window and recover the visible player. If playback never started, the original position and volume are retained.
-- **Firefox.** Try the browser's PiP control during playback. Automatic opening and resumption depend on browser and provider. See [YouTube playback](https://github.com/sr3m/sonexo/blob/main/docs/README.md#youtube-and-tab-changes) and the [changelog](https://github.com/sr3m/sonexo/blob/main/CHANGELOG.md).
+- **YouTube.** Pressing Play keeps the video in the player. **YouTube autoplay** and **Continuous playback** start enabled where supported. Sonexo remembers when you turn either setting off.
+- **Automatic Picture-in-Picture (PiP).** With continuous playback enabled, switching tabs or minimizing while the video is playing requests PiP. If the browser allows it, playback starts at the current position. Returning to Sonexo brings the video back into the player. A manual pause stays in effect.
+- **Manual PiP.** Select **Picture-in-Picture** while listening to keep the video separate across tab changes. Select **Return to player** or close PiP to bring it back. Sonexo never opens a pop-up as a fallback.
+- **Chrome and Edge.** The browser can block automatic PiP or sound on any switch. YouTube plays in an iframe, which limits [automatic PiP in Chrome](https://developer.chrome.com/blog/automatic-picture-in-picture-media-playback). A new player may briefly interrupt playback. If the browser blocks sound or the new player stalls for 14 seconds, Sonexo closes PiP and resumes in the visible player when possible.
+- **Firefox.** Use the [native PiP control](https://support.mozilla.org/kb/about-picture-picture-firefox) on the video, or enable automatic PiP on tab changes in Firefox settings if available. The browser manages those controls.
 - **TV.** Separate camera messages stop during full-tab capture and while the page is hidden. Returning to a visible paired map resumes synchronization.
 
 ### Video, artwork and lyrics
 
-On desktop the docked video sits at the left of the bar. Detach it and drag the handle to move it. Docking reuses the viewer. Mobile layout depends on available space. Selecting a cover can leave the current video playing.
+On desktop, the video sits on the left of the player. Detach it to move it within the tab. Docking reuses the same viewer. With Apple Music, Spotify or SoundCloud, the cover spans the full height of the controls. On narrow screens, the title and progress bar get their own row.
 
 Open **Lyrics** and resize the reader alongside the video. For mismatched live versions check the album and title. Instrumentals, missing matches and temporary provider errors have different causes. If software volume has no effect, use the phone buttons. Tap the viewer if autoplay is blocked.
 
@@ -64,7 +67,7 @@ Devices that restrict software volume or simultaneous outputs reuse one output a
 
 ### Source code
 
-[floating-video.js](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/features/player/floating-video.js) · [picture-in-picture.js](https://github.com/sr3m/sonexo/blob/d5ba631d8892e4e5a6ba48ede8ce9ff44cbc1da8/src/features/player/picture-in-picture.js) · [lyric-reader.js](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/features/player/lyric-reader.js) · [audio-session.js](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/features/player/audio-session.js) · [youtube-playback.js](https://github.com/sr3m/sonexo/blob/d5ba631d8892e4e5a6ba48ede8ce9ff44cbc1da8/src/services/youtube-playback.js)
+[floating-video.js](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/features/player/floating-video.js) · [picture-in-picture.js](https://github.com/sr3m/sonexo/blob/cddb81d6e79c14c75218eaf9bb2250aa565e1406/src/features/player/picture-in-picture.js) · [lyric-reader.js](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/features/player/lyric-reader.js) · [audio-session.js](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/features/player/audio-session.js) · [youtube-playback.js](https://github.com/sr3m/sonexo/blob/cddb81d6e79c14c75218eaf9bb2250aa565e1406/src/services/youtube-playback.js) · [transport-dock.css](https://github.com/sr3m/sonexo/blob/cddb81d6e79c14c75218eaf9bb2250aa565e1406/src/features/player/transport-dock.css)
 
 ---
 

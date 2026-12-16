@@ -1,5 +1,11 @@
 [Inicio](https://github.com/sr3m/sonexo/wiki/Home)  /  Explorar el catálogo  ·  [Abrir Sonexo](https://www.sonexo.app/)
 
+## Empezar por una playlist
+
+Pega en **Buscar** la URL de una lista de YouTube o YouTube Music. Puedes usar el enlace de un video si incluye `list=`. Pulsa **Importar playlist de YouTube** o **Enter**. Si cambias la consulta durante la carga, la respuesta anterior se descarta. Mientras el campo está vacío siguen disponibles el Top 20 o las búsquedas recientes.
+
+[Guía de planetas, lunas, reproducción y límites](https://github.com/sr3m/sonexo/wiki/Playlists)
+
 ## Elegir un punto de partida
 
 Al abrir Sonexo o pulsar el logo se sortea una pista disponible del Top 20 mundial de Spotify. Cada dispositivo recorre una ronda sin repetir canciones aunque cambien de puesto. Al empezar otra ronda se evita la última pista anterior. Volver desde otra pestaña conserva la sesión. La insignia abre la lista. Si falla la actualización diaria de Kworb, comprueba la fecha de la última lista válida o de la copia incluida.
@@ -28,7 +34,7 @@ Prueba **Música latina → Música tropical → Bachata → Bachata urbana**. U
 
 ### Código de referencia
 
-[network-search.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/search/network-search.js) · [musical-network.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/core/musical-network.js) · [artist-tree.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/map/artist-tree.js) · [global.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/charts/global.js)
+[network-search.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/search/network-search.js) · [musical-network.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/core/musical-network.js) · [artist-tree.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/map/artist-tree.js) · [global.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/charts/global.js)
 
 ---
 

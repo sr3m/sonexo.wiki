@@ -26,6 +26,12 @@ Selecciona la pista y pulsa ▶ en el reproductor. Si cambias de plataforma, rev
 | YouTube | El visor carga el video elegido para el título y artista. | Abre **Otro video** para comprobar título y canal o elegir una versión distinta. |
 | SoundCloud | Reproductor oficial de la pista. | Pulsa ▶ dentro del widget si se bloqueó el inicio automático. El titular y el territorio pueden limitar la escucha. |
 
+### Qué ocurre al pausar o cambiar de pestaña
+
+- **Spotify.** La [Web API y el SDK](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/services/spotify-playback.js) permiten iniciar y controlar la reproducción con una cuenta compatible. El [visor oficial](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/services/spotify-embed.js) tiene sus propias condiciones. Al pausar el SDK, Sonexo detiene el temporizador de progreso y sigue aceptando los cambios de posición que comunica Spotify. Al reanudar, vuelve a usar un único reloj.
+- **YouTube y Firefox.** Con el video en marcha, usa **Imagen en imagen**. Si el navegador ofrece **Abrir miniventana**, puedes mantener el visor visible al cambiar de pestaña. El navegador y el proveedor deciden si se puede abrir o reanudar automáticamente. [Controles de video](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/services/youtube-playback.js).
+- **TV.** Cuando duplicas la pestaña completa, el dispositivo deja de enviar por separado la posición de la cámara. También suspende esos mensajes si ocultas la página. Al regresar al mapa visible se reanuda la sincronización mientras la vinculación siga activa. [Sesión de TV](https://github.com/sr3m/sonexo/blob/f19cef6bfae5fdb5062761c5c927e2ca8b35331a/src/features/map/tv-session.js).
+
 ### Video, portada y letras
 
 En escritorio, el video acoplado ocupa el lado izquierdo de la barra. **Separar video** permite mover la ventana con el asa. **Acoplar al reproductor** recupera la barra usando el mismo visor. En móvil el espacio disponible condiciona la presentación. Distingue la portada de una pista seleccionada del video ya iniciado.
@@ -47,11 +53,11 @@ Con muestras compatibles y ahorro de datos desactivado, Sonexo prepara la próxi
 
 Cuando el dispositivo limita el volumen programable o impide dos salidas simultáneas, se reutiliza una salida y puede oírse una pausa. Con Apple Music, Spotify y YouTube los cambios son secuenciales. Si falla una opción, el bucle puede probar otra candidata.
 
-[Afinidad y Loop](https://github.com/sr3m/sonexo/wiki/Afinidad) · [Playlists y galaxias](https://github.com/sr3m/sonexo/wiki/Playlists) · [Selección de videos](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/README.md#videos-de-youtube)
+[Afinidad y Loop](https://github.com/sr3m/sonexo/wiki/Afinidad) · [Playlists y galaxias](https://github.com/sr3m/sonexo/wiki/Playlists) · [Selección de videos](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/README.md#videos-de-youtube)
 
 ### Código de referencia
 
-[floating-video.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/player/floating-video.js) · [picture-in-picture.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/player/picture-in-picture.js) · [lyric-reader.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/player/lyric-reader.js) · [audio-session.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/player/audio-session.js) · [youtube-playback.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/services/youtube-playback.js)
+[floating-video.js](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/features/player/floating-video.js) · [picture-in-picture.js](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/features/player/picture-in-picture.js) · [lyric-reader.js](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/features/player/lyric-reader.js) · [audio-session.js](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/features/player/audio-session.js) · [youtube-playback.js](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/services/youtube-playback.js)
 
 ---
 

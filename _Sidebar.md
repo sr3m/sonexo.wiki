@@ -1,23 +1,23 @@
-**[Sonexo](https://github.com/sr3m/sonexo/wiki)** · [Abrir la app](https://www.sonexo.app/)
+**[Sonexo](https://github.com/sr3m/sonexo/wiki)** · [Open Sonexo](https://www.sonexo.app/)
 
-**Descubrir música**
+**Discover music**
 
-- [Explorar el catálogo](https://github.com/sr3m/sonexo/wiki/Explorar)
-- [Afinidad y Loop](https://github.com/sr3m/sonexo/wiki/Afinidad)
-- [Mi Órbita](https://github.com/sr3m/sonexo/wiki/Mi-Orbita)
+- [Explore the catalog](https://github.com/sr3m/sonexo/wiki/Explore)
+- [Affinity and Loop](https://github.com/sr3m/sonexo/wiki/Affinity)
+- [My Orbit](https://github.com/sr3m/sonexo/wiki/My-Orbit)
 
-**Escuchar y guardar**
+**Listen and save**
 
-- [Cuentas y sincronización](https://github.com/sr3m/sonexo/wiki/Perfil)
-- [Reproducción y video](https://github.com/sr3m/sonexo/wiki/Reproductor)
-- [Playlists y galaxias](https://github.com/sr3m/sonexo/wiki/Playlists)
-- [Cámara y rendimiento](https://github.com/sr3m/sonexo/wiki/Mapa)
+- [Accounts and sync](https://github.com/sr3m/sonexo/wiki/Accounts)
+- [Playback and video](https://github.com/sr3m/sonexo/wiki/Playback)
+- [Playlists and galaxies](https://github.com/sr3m/sonexo/wiki/Playlists)
+- [Camera and performance](https://github.com/sr3m/sonexo/wiki/Map)
 
-**Desarrollar**
+**Develop**
 
-- [Desarrollo y pruebas](https://github.com/sr3m/sonexo/wiki/Desarrollo)
-- [API y diagnóstico](https://github.com/sr3m/sonexo/wiki/API)
-- [Manual técnico](https://github.com/sr3m/sonexo/blob/main/docs/README.md)
-- [Numeración de versiones](https://github.com/sr3m/sonexo/wiki/Desarrollo#control-de-versiones)
-- [Historial de cambios](https://github.com/sr3m/sonexo/blob/main/CHANGELOG.md)
-- [Última entrega](https://github.com/sr3m/sonexo/releases/latest)
+- [Development and testing](https://github.com/sr3m/sonexo/wiki/Development)
+- [API and troubleshooting](https://github.com/sr3m/sonexo/wiki/API)
+- [Technical manual](https://github.com/sr3m/sonexo/blob/main/docs/README.md)
+- [Versioning](https://github.com/sr3m/sonexo/wiki/Development#versioning)
+- [Changelog](https://github.com/sr3m/sonexo/blob/main/CHANGELOG.md)
+- [Latest release](https://github.com/sr3m/sonexo/releases/latest)

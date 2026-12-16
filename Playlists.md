@@ -1,5 +1,29 @@
 [Inicio](https://github.com/sr3m/sonexo/wiki/Home)  /  Playlists y galaxias  ·  [Abrir Sonexo](https://www.sonexo.app/)
 
+## Importar una playlist de YouTube
+
+1. Copia el enlace de una playlist pública o no listada en YouTube o YouTube Music. Si lo copias desde un video, comprueba que conserve el parámetro `list=`.
+2. En **Buscar**, pega el enlace y pulsa **Importar playlist de YouTube** o **Enter**. El enlace se reconoce antes de buscar canciones por texto. La lectura comienza al confirmar.
+3. Revisa el número de canciones únicas. En **Ver lista** puedes comprobar el orden, escuchar una pista o marcar el corazón individualmente.
+4. Acércate a un planeta para explorar sus lunas. Aléjate para recorrer más conexiones. La opción **Explorar** permite pasar al mapa de una canción y volver durante la sesión.
+
+| Elemento | Qué representa |
+|---|---|
+| Sol «Playlist» | La lista que acabas de importar. |
+| Planeta | Una grabación de la lista. Si el motor reconoce varias ediciones como la misma grabación, conserva la primera. |
+| Luna | Una sugerencia externa. Una pista con pocos metadatos puede quedarse sin lunas. |
+| Enlace | Una afinidad musical calculada con la información disponible. La posición en la lista no mide similitud. |
+
+**En orden** conserva la secuencia de las canciones únicas. **Ruta de afinidad** cambia el orden dentro de la lista. **Affinity Loop** permite seguir las conexiones y descubrir canciones externas. Por ejemplo, si importas A, B, A y C y se reconoce la repetición, la cola en orden sonará A, B y C. Las lunas no se añaden a esa cola.
+
+### Límites y privacidad
+
+Se procesan hasta 100 videos. **Lista parcial** indica que puede haber más entradas. Los videos sin acceso, eliminados o sin información suficiente se omiten. Las grabaciones con títulos ambiguos pueden identificarse de forma aproximada. Para comprobar una lista que devuelve cero resultados, intenta abrirla sin iniciar sesión. Si es privada, Sonexo no podrá leerla por este método.
+
+El servidor recibe el ID de la lista. Importar no solicita permiso para modificar YouTube. La vista es temporal y no añade la lista entera a los favoritos. Para reconstruirla tras cerrar o recargar, vuelve a pegar el enlace. Los Me gusta y las reproducciones mantienen las reglas habituales de tu perfil.
+
+[Implementación y pruebas](https://github.com/sr3m/sonexo/blob/main/docs/README.md#de-la-playlist-a-la-galaxia) · [Diagnóstico](https://github.com/sr3m/sonexo/wiki/API)
+
 ## Qué guardar según tu objetivo
 
 | Quieres conservar | Acción | Resultado |
@@ -36,7 +60,7 @@ Los enlaces cortos usan una ruta que empieza por /g. Los antiguos con fragmento 
 
 ### Código de referencia
 
-[mix.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/playlist/mix.js) · [transfer.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/playlist/transfer.js) · [apple-export.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/services/apple-export.js) · [spotify.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/services/spotify.js) · [youtube-export.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/services/youtube-export.js) · [galaxy.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/api/galaxy.js)
+[mix.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/playlist/mix.js) · [transfer.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/playlist/transfer.js) · [apple-export.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/services/apple-export.js) · [spotify.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/services/spotify.js) · [youtube-export.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/services/youtube-export.js) · [galaxy.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/galaxy.js)
 
 ---
 

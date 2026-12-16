@@ -19,7 +19,7 @@ Moons orbit their own planet. The camera prioritizes nearby systems to limit dra
 Select the gold person with an orbit beside the 3D cube on desktop or the three-dot menu on mobile. Tap the yellow Sun to recenter. Exiting restores the previous map view.
 
 1. Search for a song. Hover over the musical note on desktop or tap the visible heart on mobile. You can also like a song on its cover.
-2. Liked or saved tracks enter immediately. Other tracks qualify when plays and search selections total three. Typing alone does not count. Pausing and resuming count as one play.
+2. Liked or saved tracks enter immediately. For signed-in listeners, other tracks enter when the 21st counted play starts. Search selections affect ranking but cannot add a track on their own. Pausing and resuming count as one play.
 3. Switch between Songs, Albums, Artists and Genres without clearing the queue. Saving an album adds the album without liking all its tracks.
 4. Zoom out or choose **Discover**. Inspect a moon to see the relationship or tap its heart to keep it.
 
@@ -37,7 +37,7 @@ The base is 6 for a like, 3 for a save alone and 0 otherwise. A liked and saved 
 |---|---:|---:|---:|---:|
 | New favorite | 6 | 0 | 0 | 6 |
 | Saved and played | 3 | 3 | 1 | 8 |
-| Found in search | 0 | 0 | 3 | 2 |
+| Saved after searches | 3 | 0 | 3 | 5 |
 | Frequent favorite | 6 | 7 | 3 | 14 |
 
 Higher scores occupy inner orbits. Removing a like can leave a saved or frequently played song visible.
@@ -50,9 +50,9 @@ Press **Apply** to update the next suggestion while the current track keeps play
 
 ## Choose a listening order
 
-Personal ranking follows your scores. The affinity route draws from the top three, then considers the three strongest positive musical connections still pending. Without connections it returns to personal rank. The route stays within your planets.
+The opening draw considers the collection and avoids the previous opener when alternatives exist. **By affinity** favors higher personal scores. **Affinity path** draws each subsequent song from the three strongest positive musical connections still pending. With no eligible links, it draws from the three highest remaining personal scores. Both modes stay within your planets.
 
-The draw weights each score by its square. Scores of 3, 2 and 1 give probabilities of 9/14, 4/14 and 1/14. Two runs through the same library can start differently.
+The path weights each score by its square. Scores of 3, 2 and 1 give probabilities of 9/14, 4/14 and 1/14. Two runs through the same library can start differently.
 
 ## Manage activity
 

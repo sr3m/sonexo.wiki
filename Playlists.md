@@ -1,67 +1,63 @@
-[Inicio](https://github.com/sr3m/sonexo/wiki/Home)  /  Playlists y galaxias  ·  [Abrir Sonexo](https://www.sonexo.app/)
+[Home](https://github.com/sr3m/sonexo/wiki)  /  Playlists and galaxies  ·  [Open Sonexo](https://www.sonexo.app/)
 
-## Importar una playlist de YouTube
+## Import a YouTube playlist
 
-1. Copia el enlace de una playlist pública o no listada en YouTube o YouTube Music. Si lo copias desde un video, comprueba que conserve el parámetro `list=`.
-2. En **Más → Tu música**, pulsa **Importar playlist de YouTube**, pega el enlace y elige **Crear galaxia**. También encontrarás el botón en **Mi biblioteca → Mis playlists** y dentro de cada playlist personal o similar. Si prefieres el buscador, pega el enlace en **Buscar** y pulsa **Enter**.
-3. Revisa el número de canciones únicas. En **Ver lista** puedes comprobar el orden, escuchar una pista o marcar el corazón individualmente.
-4. Acércate a un planeta para explorar sus lunas. Aléjate para recorrer más conexiones. La opción **Explorar** permite pasar al mapa de una canción y volver durante la sesión.
+1. Copy a public or unlisted YouTube or YouTube Music playlist URL. A video URL must retain `list=`.
+2. Open **More → Your Music → Import YouTube playlist**, paste the link and choose **Create galaxy**. The import button also appears under **My library → My playlists** and in personal or similar playlists. Alternatively paste the URL into **Search** and press Enter.
+3. Open **View list** to check the unique track count, review the order, play individual songs or like them.
+4. Zoom in for moons or out for more connections. **Explore** opens a song map and lets you return during the session.
 
-| Elemento | Qué representa |
+| Object | Meaning |
 |---|---|
-| Sol «Playlist» | La lista que acabas de importar. |
-| Planeta | Una grabación de la lista. Si el motor reconoce varias ediciones como la misma grabación, conserva la primera. |
-| Luna | Una sugerencia externa. Una pista con pocos metadatos puede quedarse sin lunas. |
-| Enlace | Una afinidad musical calculada con la información disponible. La posición en la lista no mide similitud. |
+| Playlist Sun | The current temporary import |
+| Planet | A recording, keeping the first edition recognized as the same recording |
+| Moon | An outside suggestion. Sparse metadata may leave a planet without moons. |
+| Link | Musical affinity based on available data, independent of playlist position |
 
-**En orden** conserva la secuencia de las canciones únicas. **Ruta de afinidad** cambia el orden dentro de la lista. **Affinity Loop** permite seguir las conexiones y descubrir canciones externas. Por ejemplo, si importas A, B, A y C y se reconoce la repetición, la cola en orden sonará A, B y C. Las lunas no se añaden a esa cola.
+**In order** plays A, B, C for an import of A, B, A, C when Sonexo detects the repeat. Moons stay outside that queue. The affinity route reorders the list. **Affinity Loop** can follow recommendations beyond it.
 
-### Límites y privacidad
+### Limits and privacy
 
-Se procesan hasta 100 videos. **Lista parcial** indica que puede haber más entradas. Los videos sin acceso, eliminados o sin información suficiente se omiten. Las grabaciones con títulos ambiguos pueden identificarse de forma aproximada. Para comprobar una lista que devuelve cero resultados, intenta abrirla sin iniciar sesión. Si es privada, Sonexo no podrá leerla por este método.
+Sonexo processes up to 100 videos. A partial list may have more entries. Deleted, unavailable or poorly described videos can be skipped. Ambiguous titles may yield approximate matches. If nothing appears, try opening the source while signed out. Private lists are inaccessible through this method.
 
-El servidor recibe el ID de la lista. Importar no solicita permiso para modificar YouTube. La vista es temporal y no añade la lista entera a los favoritos. Para reconstruirla tras cerrar o recargar, vuelve a pegar el enlace. Los Me gusta y las reproducciones mantienen las reglas habituales de tu perfil.
+The server receives the list ID. Importing requires no YouTube write permission. Reopen the link after a reload to rebuild the temporary galaxy. Importing leaves favorites untouched. Individual likes and plays follow normal profile rules.
 
-[Implementación y pruebas](https://github.com/sr3m/sonexo/blob/main/docs/README.md#de-la-playlist-a-la-galaxia) · [Diagnóstico](https://github.com/sr3m/sonexo/wiki/API)
+[Implementation and tests](https://github.com/sr3m/sonexo/blob/main/docs/README.md#from-playlist-to-galaxy) · [API and troubleshooting](https://github.com/sr3m/sonexo/wiki/API)
 
-## Qué guardar según tu objetivo
+## What to save
 
-| Quieres conservar | Acción | Resultado |
+| Goal | Action | Result |
 |---|---|---|
-| Una pista o álbum | Marca el elemento como guardado. | Aparece en tu biblioteca. Guardar un álbum mantiene su identidad. |
-| Tus preferencias musicales | Pulsa el corazón. | Cambia la clasificación de Mi Órbita. |
-| Canciones semejantes | Abre **Playlist similar**. | Hasta 15 pistas relacionadas con la referencia. |
-| Un tramo de la sesión | Crea una lista de últimas escuchas. | 5, 10, 20 o 50 pistas distintas, en orden de reproducción, según disponibilidad. |
-| Un mapa | Pulsa **Compartir**, escribe un nombre y guarda la galaxia. | Miniatura y nombre en tu biblioteca. Puedes abrirla desde Guardados y renombrarla con el lápiz. |
+| Track or album | Save it | Library entry that preserves the album as a unit |
+| Personal ranking | Tap the heart | Updates My Orbit |
+| Similar songs | Open Similar playlist | Up to 15 related tracks |
+| Recent session | Create a recently played list | 5, 10, 20 or 50 distinct tracks in playback order when available |
+| Map | Share, name and save the galaxy | A thumbnail under Saved. Use the pencil to rename it. |
 
-### Interpretar una playlist similar
+Similar playlists start with first-level links and fill from the catalog. They exclude the starting album and repeated versions. Each score uses the original reference and current settings. Older rows without a reference may lack data. Remove tracks, rename the mix or play similar songs. The browser retains the latest mix under Saved.
 
-La selección empieza en el primer nivel y se completa con canciones del catálogo. Excluye el álbum inicial y filtra versiones repetidas. Cada porcentaje usa la referencia original y los ajustes actuales. Una fila antigua sin referencia puede mostrar **Sin datos**. Puedes quitar pistas, cambiar el nombre o pulsar **Reproducir similares**. Guardados conserva la última mezcla en el navegador.
+## Export a playlist
 
-## Exportar paso a paso
+Check editions and the playlist name, select a destination and authorize it if requested. Compare the confirmed count with the selection. Check missing tracks and whether the destination list already exists before retrying an interrupted export.
 
-1. Abre la lista, revisa las ediciones y ajusta el nombre antes de enviarla.
-2. Elige el destino y concede el permiso correspondiente si el proveedor lo solicita.
-3. Compara el total confirmado con la selección. Revisa las canciones pendientes y comprueba si ya se creó una lista en destino antes de repetir una transferencia interrumpida.
-
-| Destino | Resultado y posibles diferencias |
+| Destination | What to expect |
 |---|---|
-| Apple Music | Busca coincidencias en la tienda del suscriptor. Una edición de otro territorio puede faltar. |
-| Spotify | Solicita por separado el permiso `playlist-modify-private` y omite las coincidencias ambiguas. |
-| YouTube → Crear playlist privada | Pide autorización de Google y añade videos en orden. YouTube Music solo muestra los que reconoce como música. |
-| YouTube → Abrir en YouTube | Envía los identificadores disponibles a una cola temporal. El cliente que abre el enlace decide cómo manejarla. Para conservarla, usa la creación privada. |
-| Copiar o TXT | Exporta referencias en formato artista - título, una por línea, para revisar o importar en [Soundiiz](https://soundiiz.com/webapp). El archivo carece de audio. |
+| Apple Music | Matches in the subscriber's storefront. Other territories may have different editions. |
+| Spotify | Separate `playlist-modify-private` permission. Ambiguous matches are skipped. |
+| YouTube private playlist | Google authorization and ordered video inserts. YouTube Music displays items recognized as music. |
+| Open in YouTube | A temporary queue of available IDs. The receiving client decides how to handle it. |
+| Copy or TXT | One artist - title reference per line for review or [Soundiiz](https://soundiiz.com/). No audio is included. |
 
-## Qué revela un enlace de galaxia
+## What a shared galaxy reveals
 
-**Cualquier persona que tenga el enlace puede abrir el mapa.** El servidor valida la canción central, hasta ocho conexiones de la primera órbita y los indicadores de afinidad. Una misma selección normalizada reutiliza el código. El nombre privado y la miniatura permanecen en la biblioteca.
+**Anyone with the link can open the map.** The server validates the center, up to eight first-orbit links and affinity indicators. Identical normalized selections reuse a code. Your private name and thumbnail remain in the library.
 
-Los enlaces cortos usan una ruta que empieza por /g. Los antiguos con fragmento #g= siguen siendo compatibles. En desarrollo local los códigos en memoria caducan al reiniciar Node. Para probar un enlace público, ábrelo en una ventana sin sesión y compara el centro y las conexiones iniciales. El destinatario puede seguir explorando con otro encuadre y otros datos de catálogo.
+Short links start with `/g`. Older `#g=` fragments still work. Local in-memory codes expire when Node restarts. Test public links signed out and compare the center and first connections. Recipients can explore with different framing and catalog data.
 
-### Código de referencia
+### Source code
 
 [mix.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/playlist/mix.js) · [transfer.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/playlist/transfer.js) · [apple-export.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/services/apple-export.js) · [spotify.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/services/spotify.js) · [youtube-export.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/services/youtube-export.js) · [galaxy.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/galaxy.js)
 
 ---
 
-[Reproducción y video](https://github.com/sr3m/sonexo/wiki/Reproductor)  ←  **6 de 9**  →  [Cámara y rendimiento](https://github.com/sr3m/sonexo/wiki/Mapa)
+[Playback and video](https://github.com/sr3m/sonexo/wiki/Playback)  ←  **6 of 9**  →  [Camera and performance](https://github.com/sr3m/sonexo/wiki/Map)

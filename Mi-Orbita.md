@@ -15,6 +15,12 @@ Pulsa el icono dorado de la persona rodeada por una órbita. En escritorio está
 3. Abre las pestañas Canciones, Álbumes, Artistas y Géneros. Cambiar de vista mantiene la cola. Guardar un álbum incorpora ese álbum sin marcar todas sus pistas.
 4. Aléjate o pulsa **Descubrir**. En Canciones, las sugerencias aparecen como lunas alrededor de canciones que te gustan. Al pasar el puntero se detiene el grupo. Abre la ficha para ver la relación o pulsa el corazón para incorporarla.
 
+## Fotos en Mi Órbita
+
+Elige **Artistas** para ver las fotos de perfil en los planetas, en los artistas afines y en la lista. También funciona al explorar una [playlist importada](https://github.com/sr3m/sonexo/wiki/Playlists). Al cambiar a **Canciones** o **Álbumes**, cada grabación o disco vuelve a mostrar su portada.
+
+Si ves iniciales, puede que el catálogo no tenga una foto o que los créditos reúnan a varios artistas sin un perfil conjunto. La foto no influye en la afinidad ni en la posición del planeta. Consulta [cómo se eligen las fotos](https://github.com/sr3m/sonexo/wiki/Explorar#fotos-de-artistas).
+
 ## Por qué cambia la posición
 
 La puntuación personal suma una base y dos términos de actividad.

@@ -33,7 +33,9 @@ Sonexo turns a song into a map of recommendations. Pick a cover, play the track 
 
 **My Orbit.** The galaxy reuses its background when changes are imperceptible. Opening **Next** keeps planets moving. Closing the view releases the previous scene. See [Camera and performance](https://github.com/sr3m/sonexo/wiki/Map).
 
-**Playback.** Paste a Spotify track link into Search. Full playback depends on account eligibility and authorization. For video behavior across Chrome, Edge and Firefox, see [pausing and changing tabs](https://github.com/sr3m/sonexo/wiki/Playback#pausing-and-changing-tabs).
+**Playback.** Open **More options → Playback** to manage services, autoplay and continuous playback. The video starts in the player. Sonexo requests PiP when you leave or choose it. [Playback settings and album artwork](https://github.com/sr3m/sonexo/commit/cddb81d6e79c14c75218eaf9bb2250aa565e1406)
+
+Paste a Spotify track link into Search. Full playback depends on account eligibility and authorization. For video behavior across Chrome, Edge and Firefox, see [pausing and changing tabs](https://github.com/sr3m/sonexo/wiki/Playback#pausing-and-changing-tabs).
 
 ### Playlists and a second screen
 

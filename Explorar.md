@@ -21,6 +21,14 @@ Pulsa **/** en el teclado o la lupa en el teléfono. El idioma de la interfaz se
 
 En Artistas se consulta primero el catálogo local. A partir de dos caracteres, sin coincidencia exacta, el buscador espera 550 ms antes de consultar iTunes. Los puestos de Billboard, las escuchas acumuladas de una pista y su afinidad son tres medidas distintas. El repertorio disponible puede tener menos de diez entradas.
 
+## Fotos de artistas
+
+El buscador, el mapa de artistas, el centro del Top 10 y [Mi Órbita](https://github.com/sr3m/sonexo/wiki/Mi-Orbita) comparten las fotos de perfil. Para visitar el perfil de origen, abre **Canciones** en la ficha del artista y pulsa su foto junto al nombre. No necesitas vincular tus cuentas para ver las imágenes.
+
+[El servidor](https://github.com/sr3m/sonexo/blob/main/server/artist-portrait.js) consulta Spotify cuando conoce el identificador del perfil. Si dispone del identificador de Apple Music, consulta esa ficha antes de recurrir a Deezer. Con solo un nombre, busca una coincidencia exacta en Deezer y luego en el directorio de Apple. En caso de duda o si la imagen falla, se muestran las iniciales.
+
+Cada servicio puede publicar una foto distinta. Sonexo usa la imagen que ofrece el perfil y desconoce la fecha en que se tomó. Las consultas con foto se guardan en caché hasta 12 horas por capa y las búsquedas sin resultado durante 15 minutos. [El navegador](https://github.com/sr3m/sonexo/blob/main/src/shared/artwork.js) carga los retratos a medida que aparecen en pantalla y hace hasta tres consultas simultáneas, o una si detecta el ahorro de datos.
+
 ## Cómo se completa un género
 
 Prueba **Música latina → Música tropical → Bachata → Bachata urbana**. Una familia incorpora pistas de sus subgéneros. Una relación lateral, como la que permite saltar desde Post-rock hasta Shoegaze, sirve para navegar sin transferir el repertorio. El peso del enlace organiza el árbol.

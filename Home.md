@@ -1,4 +1,4 @@
-[**Abrir Sonexo**](https://www.sonexo.app/) · [Código revisado](https://github.com/sr3m/sonexo/tree/534c0835cb661aa2c2a669e4b26d01c34022e06d) · [Manual técnico](https://github.com/sr3m/sonexo/blob/534c0835cb661aa2c2a669e4b26d01c34022e06d/docs/README.md) · [Incidencias](https://github.com/sr3m/sonexo/issues)
+[**Abrir Sonexo**](https://www.sonexo.app/) · [Código revisado](https://github.com/sr3m/sonexo/tree/e618a7bd8707f8ad0bc14c2fa346b7fae06513d3) · [Manual técnico](https://github.com/sr3m/sonexo/blob/e618a7bd8707f8ad0bc14c2fa346b7fae06513d3/docs/README.md) · [Incidencias](https://github.com/sr3m/sonexo/issues)
 
 Sonexo convierte una canción en un mapa de recomendaciones. Elige una portada, escucha la canción y abre la estrella para entender qué comparte con sus vecinas. También puedes empezar por un álbum, un género o un artista.
 
@@ -13,6 +13,8 @@ Sonexo convierte una canción en un mapa de recomendaciones. Elige una portada, 
 **Recorre Mi Órbita.** La galaxia reutiliza el fondo cuando el cambio es imperceptible. Abrir **Siguiente** mantiene el giro y cerrar la vista permite que el navegador libere la escena. [Cámara y memoria](https://github.com/sr3m/sonexo/wiki/Mapa).
 
 **Escucha.** Puedes pegar un enlace de pista de Spotify en el buscador. La reproducción completa depende de la cuenta y de la autorización. En Firefox puedes usar una miniventana cuando esté disponible. [Reproducción, TV y video](https://github.com/sr3m/sonexo/wiki/Reproductor).
+
+**YouTube en Chrome y Edge.** Para mantener el video visible al cambiar de pestaña, consulta [Imagen en imagen y Miniventana automática](https://github.com/sr3m/sonexo/wiki/Reproductor#qué-ocurre-al-pausar-o-cambiar-de-pestaña). La [actualización del reproductor](https://github.com/sr3m/sonexo/commit/e618a7bd8707f8ad0bc14c2fa346b7fae06513d3) conserva la pausa manual.
 
 ### Playlists y segunda pantalla
 

@@ -1,40 +1,37 @@
-[Inicio](https://github.com/sr3m/sonexo/wiki/Home)  /  API y diagnóstico  ·  [Abrir Sonexo](https://www.sonexo.app/)
+[Home](https://github.com/sr3m/sonexo/wiki)  /  API and troubleshooting  ·  [Open Sonexo](https://www.sonexo.app/)
 
-## Lectura de playlists y conexión de TV
+## Playlist reads and TV pairing
 
-| Solicitud | Contrato | Resultado |
+| Request | Input | Result |
 |---|---|---|
-| GET `/api/youtube?playlist=ID` | Solo un parámetro. El ID admite entre 10 y 100 letras ASCII, dígitos, guiones y guiones bajos. | `videos` contiene objetos con `id`, `title` y `channel`. El indicador `partial` avisa que podrían faltar entradas. |
-| POST `/api/galaxy?tv=1` | Señalización cifrada del enlace de TV. En modo de compatibilidad transporta el último estado cifrado. | Caducidad de 180 segundos para señalización y 30 segundos para estado. |
+| GET `/api/youtube?playlist=ID` | A standard playlist ID contains 10–100 ASCII letters, digits, hyphens or underscores. | `videos` contains `id`, `title` and `channel`. `partial` flags possible omissions. |
+| POST `/api/galaxy?tv=1` | Encrypted TV signaling or latest encrypted compatibility state | Signaling expires after 180 seconds and state after 30 seconds. |
 
-El importador consulta hasta dos páginas de 50 elementos con la clave de servidor cuando está disponible. El respaldo público lee el contenido inicial de YouTube, tanto en la variante de escritorio como en la móvil. Si falla, prueba el feed Atom, que suele devolver una ventana más pequeña. Cuando se usa Atom, el resultado se marca como parcial incluso si no se conoce el total. El servidor descarta IDs duplicados. La interfaz agrupa además las grabaciones que reconoce como equivalentes.
+With a server key the importer reads up to two pages of 50. Public fallbacks check desktop and mobile YouTube data, then the smaller Atom feed. Atom always marks results partial. The server deduplicates IDs and the client groups equivalent recordings.
 
-- **400**. Revisa el identificador y elimina parámetros extra. **403** y **405** indican un origen o método rechazado.
-- **404**. Comprueba que haya entradas visibles sin iniciar sesión. También puede ocurrir si la fuente pública no suministra datos utilizables.
-- **429**. El límite de lectura es de 30 solicitudes de playlist por minuto por instancia. Espera antes de repetir.
-- **503**. Error temporal al consultar la fuente. Comprueba conectividad y disponibilidad de YouTube.
+Check identifiers and extra parameters for 400, origin and method for 403 or 405, and signed-out visibility for 404. Public sources may also return no usable data. A 429 indicates the limit of 30 playlist requests per minute per instance. Wait before retrying. For 503 check connectivity and upstream availability.
 
-[Servidor de YouTube](https://github.com/sr3m/sonexo/blob/main/api/youtube.js) · [Señalización de TV](https://github.com/sr3m/sonexo/blob/main/server/tv-signal.js) · [Guía de importación](https://github.com/sr3m/sonexo/wiki/Playlists)
+[YouTube handler](https://github.com/sr3m/sonexo/blob/main/api/youtube.js) · [TV signaling](https://github.com/sr3m/sonexo/blob/main/server/tv-signal.js) · [Playlists and galaxies](https://github.com/sr3m/sonexo/wiki/Playlists)
 
-## Referencia HTTP
+## HTTP reference
 
-Las rutas pertenecen a la aplicación. Los ejemplos usan el servidor local de [Desarrollo y pruebas](https://github.com/sr3m/sonexo/wiki/Desarrollo). Cada enlace de la primera columna abre el manejador de la versión documentada.
+These application routes work with the local server in [Development and testing](https://github.com/sr3m/sonexo/wiki/Development). Route names link to the documented handlers.
 
-| Ruta | Método y entrada | Qué devuelve o hace |
+| Route | Method and input | Response or effect |
 |---|---|---|
-| [/api/chart](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/chart.js) | GET o HEAD | Top 20 global con fecha y fuente. Cada entrada de tracks contiene rank, title y artist. Se conservan los campos del primer puesto por compatibilidad. |
-| [/api/artists](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/artists.js) | GET o HEAD | Tres primeros del Billboard Artist 100 en orden, fecha y fuente. snapshot indica una copia de respaldo cuando vale true. |
-| [/api/streams](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/streams.js) | GET o HEAD, artist opcional | Reproducciones acumuladas por artista y canción. Los informes individuales requieren un identificador admitido. |
-| [/api/search](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/search.js) | GET con un solo parámetro entre term, artist, id, artistId o genre | Busca catálogo, artista, identificador o directorio de género. Los términos de texto term y artist admiten entre 2 y 140 caracteres normalizados. |
-| [/api/lyrics](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/lyrics.js) | GET o HEAD con artist, title y opcionalmente album | Letra, indicador instrumental y referencia de la fuente cuando existe. Una búsqueda sin coincidencia devuelve 404. |
-| [/api/preview](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/preview.js) | GET o HEAD con artist y title. Admite album, appleId, country y play=1 | Metadatos de muestra o redirección 307 al audio de Apple. Una petición inválida puede devolver 400, una muestra ausente 404 y un fallo del catálogo 502. |
-| [/api/youtube](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/youtube.js) | GET con artist y title. Admite artistId, mbid, details=1 y exclude | Identificador preferido cuando existe y alternativas. details=1 incluye hasta cinco candidatos. exclude admite hasta cinco identificadores separados por coma. |
-| [/api/musickit](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/musickit.js) | GET desde la aplicación | Token de desarrollador y caducidad. Si la firma no está disponible devuelve 503. La clave privada permanece en el servidor. |
-| [/api/galaxy](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/galaxy.js) | POST para guardar la selección pública o GET con id para consultarla | Código de mapa o selección asociada. La ruta pública usa g seguida de doce caracteres del código. |
-| [/api/profile](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/profile.js) | POST con JSON del mismo origen | Gestiona proveedores, registro, sesión, preferencias y actividad privada. |
-| [/api/auth](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/auth.js) | Retorno del proveedor de identidad | Procesa el resultado del acceso o vinculación. Debe coincidir con la URL de retorno registrada. |
+| [/api/chart](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/chart.js) | GET or HEAD | Dated global Top 20, source and tracks with rank, title and artist. Legacy first-place fields remain available. |
+| [/api/artists](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/artists.js) | GET or HEAD | Top three Billboard Artist 100 entries in order, date and source. `snapshot=true` indicates fallback data. |
+| [/api/streams](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/streams.js) | GET or HEAD, optional artist | Cumulative artist and track plays. Individual reports require a supported ID. |
+| [/api/search](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/search.js) | GET with one of term, artist, id, artistId or genre | Catalog, artist, ID or genre lookup. Normalized term and artist inputs allow 2–140 characters. |
+| [/api/lyrics](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/lyrics.js) | GET or HEAD with artist, title and optional album | Lyrics, instrumental flag and source when available. No match returns 404. |
+| [/api/preview](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/preview.js) | GET or HEAD with artist, title and optional album, appleId, country, play=1 | Metadata or a 307 redirect to Apple audio. Invalid request 400, missing preview 404, catalog error 502. |
+| [/api/youtube](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/youtube.js) | GET with artist, title and optional artistId, mbid, details=1, exclude | Preferred ID and alternatives. Details include up to five candidates. Exclude accepts up to five comma-separated IDs. |
+| [/api/musickit](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/musickit.js) | GET from the app | Developer token and expiration. Signing failure returns 503. Private keys stay on the server. |
+| [/api/galaxy](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/galaxy.js) | POST a public selection or GET with id | Map code or selection. Public paths use g followed by twelve code characters. |
+| [/api/profile](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/profile.js) | Same-origin POST with JSON | Providers, registration, sessions, preferences and private activity. |
+| [/api/auth](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/auth.js) | Identity callback | Handles sign-in or linking. Match the registered return URL. |
 
-## Consultas de lectura en desarrollo
+## Local read examples
 
 ```bash
 base='http://127.0.0.1:3000'
@@ -44,33 +41,33 @@ curl -iG "$base/api/search" --data-urlencode 'genre=bachata'
 curl -iG "$base/api/preview" --data-urlencode 'artist=The Weeknd' --data-urlencode 'title=Blinding Lights'
 ```
 
-Comprueba el estado HTTP y después la fecha, la fuente y los identificadores. Los resultados externos cambian con el territorio y el tiempo. Una lista disponible puede ser una copia previa. Las cachés en memoria pertenecen a cada instancia.
+Check status first, then dates, sources and IDs. Regional data changes over time. A chart can be a snapshot. In-memory caches belong to individual instances.
 
-### Diagnosticar un género incompleto
+### Incomplete genre results
 
-El [directorio](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/server/genre-catalog.js) combina hasta 100 entradas de iTunes con la resolución de hasta 50 identificadores únicos de ListenBrainz. En iTunes puede usar la lista de la categoría o una consulta por género. La respuesta de género contiene **tag**, **results** y **partial**. Si solo responde una fuente, conserva los resultados utilizables. El cliente valida la etiqueta y consulta además MusicBrainz por otra vía. El total visible puede superar el de la respuesta HTTP o reducirse al reunir ediciones.
+The [directory](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/server/genre-catalog.js) combines up to 100 iTunes rows from category lists or searches with up to 50 unique ListenBrainz IDs. Responses contain `tag`, `results` and `partial`. One source can succeed independently. The client checks the tag and queries MusicBrainz separately. Merging editions or adding matches can change the visible total.
 
-### Sincronización del perfil
+### Profile synchronization
 
-- **providers** consulta los accesos habilitados. **authorize** inicia el flujo de identidad. **register** y **login** gestionan la cuenta local. **read** recupera el estado de la sesión y la revisión.
-- **update** exige nombre, revisión vigente y cambios admitidos. Al guardar se incrementa la revisión. **orbit** acepta lotes de 1 a 16 eventos con identificadores para reconocer reintentos. Los eventos admiten like, play, search y clear. Un lote ya aplicado puede confirmarse sin duplicar escuchas.
-- **logout** cierra la sesión. **delete** elimina la cuenta y requiere la comprobación correspondiente al método original. Evita usar esta operación como prueba de conectividad.
+- `providers` lists enabled methods. `authorize` starts identity verification. `register` and `login` manage local accounts. `read` returns session state and revision.
+- `update` requires a name, current revision and supported edits. Saving advances the revision. `orbit` accepts batches of 1–16 identified like, play, search or clear events. Retries can be acknowledged without counting plays twice.
+- `logout` ends the session. `delete` removes the account after the original method's checks. Never use deletion as a connectivity test.
 
-| Estado | Próxima comprobación |
+| Status | Check |
 |---|---|
-| 400 | Revisa campos, longitud, identificadores, número de parámetros o tamaño del lote. |
-| 401 | Comprueba la sesión y la confirmación de identidad. |
-| 409 | Distingue entre nombre ocupado, identidad ya vinculada y revisión desactualizada. En este último caso, vuelve a leer antes de conciliar cambios. |
-| 413 | Revisa el tamaño del perfil o la actividad. Dividir eventos puede ayudar con el envío, pero el documento final también tiene un límite. |
-| 429 | Espera antes de reintentar y evita peticiones simultáneas repetidas. |
-| 502 o 503 | Identifica el servicio afectado. Comprueba la fuente externa, la configuración de firma o el acceso al almacenamiento privado según la ruta. |
+| 400 | Fields, lengths, IDs, parameter count and batch size |
+| 401 | Session and identity confirmation |
+| 409 | Taken username, linked identity or stale revision. Reload before reconciling stale writes. |
+| 413 | Activity payload and final profile size. Splitting a batch helps only with the former. |
+| 429 | Wait before retrying and avoid repeated parallel requests. |
+| 502 or 503 | Upstream service, signing configuration or private storage for the route |
 
-Para reportar un problema incluye la vista, navegador, orientación, pasos, resultado esperado, estado HTTP y hora aproximada. Elimina cookies, códigos de autorización, tokens y contenido privado antes de compartir registros.
+Reports should include view, browser, orientation, steps, expected result, HTTP status and approximate time. Remove cookies, authorization codes, tokens and private content.
 
-### Código de referencia
+### Source code
 
 [server.mjs](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/server.mjs) · [profiles.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/server/profiles.js) · [private-json.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/server/private-json.js)
 
 ---
 
-[Desarrollo y pruebas](https://github.com/sr3m/sonexo/wiki/Desarrollo)  ←  **9 de 9**  →  [Inicio](https://github.com/sr3m/sonexo/wiki/Home)
+[Development and testing](https://github.com/sr3m/sonexo/wiki/Development)  ←  **9 of 9**  →  [Home](https://github.com/sr3m/sonexo/wiki)

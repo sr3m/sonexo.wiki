@@ -32,7 +32,9 @@ Open **More options → Playback** to manage services and YouTube preferences. *
 
 Select a song or album, then choose **Spotify** in the player or under **More options → Playback**. If **Sign in with Spotify** appears, authorize playback on Spotify. Sonexo returns to your selection and requests playback in this tab. Tap **Play** if your browser requires a gesture. To end the session, open **More options → Playback → Disconnect**.
 
-If you see **Embedded player**, account access is unavailable. Choose a recognized track or paste a Spotify track link in Search. Spotify determines how much audio is available. Use Pause and Play in Sonexo to continue at the paused position. The embedded player has its own session. Sonexo handles the application setup for listeners.
+When you see **Linking paused**, you can still choose **Sign in on Spotify**. That opens Spotify separately and leaves Sonexo unlinked. The Spotify card has its own session and controls how much of a track you can hear. Use the card to play, pause, resume and seek. The buttons below it control the Sonexo queue, Affinity Loop and other song actions.
+
+If Sonexo cannot identify a song from its catalog or public chart reports, choose **Search on Spotify** and paste the track link. **Affinity Loop** skips unidentified tracks and continues on Spotify. If the browser requires another gesture, press **Play** on the new card.
 
 ### Pausing and changing tabs
 
@@ -46,7 +48,7 @@ If you see **Embedded player**, account access is unavailable. Choose a recogniz
 
 ### Video, artwork and lyrics
 
-On desktop, the video sits on the left of the player. Detach it to move it within the tab. Docking reuses the same viewer. With Apple Music, Spotify or SoundCloud, the cover spans the full height of the controls. On narrow screens, the title and progress bar get their own row.
+On desktop, the video sits on the left of the player. Detach it to move it within the tab. Docking reuses the same viewer. With Apple Music, linked Spotify or SoundCloud, the cover spans the full height of the controls. On narrow screens, the title and progress bar get their own row.
 
 Open **Lyrics** and resize the reader alongside the video. For mismatched live versions check the album and title. Instrumentals, missing matches and temporary provider errors have different causes. If software volume has no effect, use the phone buttons. Tap the viewer if autoplay is blocked.
 

@@ -1,5 +1,19 @@
 [Inicio](https://github.com/sr3m/sonexo/wiki/Home)  /  Reproducción y video  ·  [Abrir Sonexo](https://www.sonexo.app/)
 
+## Escuchar una playlist importada
+
+La lista tiene una cola propia. **En orden** conserva la primera aparición de cada grabación. **Ruta de afinidad** recorre las canciones en un orden distinto y **Affinity Loop** permite salir hacia sus recomendaciones. Al elegir YouTube, se respeta primero un enlace que hayas asignado manualmente. Después se prioriza el ID del video de la lista. Si el propietario restringe la reproducción integrada, revisa **Otro video**.
+
+## Sonexo en TV
+
+1. Entra a [sonexo.app/tv](https://sonexo.app/tv) en el navegador de la TV. Conecta ambos equipos a la misma red Wi-Fi.
+2. Abre **Sonexo en TV** en el dispositivo que controla la música, escribe los diez dígitos y pulsa **Vincular TV**.
+3. Para mostrar el mapa de una canción o álbum, basta con vincular. La TV reproduce el diseño de escritorio y el progreso. El modo de compatibilidad actualiza el mapa cada pocos segundos por un canal cifrado.
+4. Para mostrar la galaxia de una playlist, Mi Órbita o toda la interfaz, utiliza **Mostrar la pestaña completa** si el enlace directo y el navegador lo permiten. Selecciona la pestaña actual. Para transmitir sonido marca **Incluir audio de la pestaña** y habilita el audio en la TV.
+5. Usa **Volver al mapa de TV** para detener la captura o **Desconectar TV** para cerrar la sesión.
+
+El modo de compatibilidad solo transporta el estado del mapa. Si la TV carece de navegador o la captura no está disponible, usa la duplicación de pantalla del sistema con un receptor compatible. [Detalles técnicos](https://github.com/sr3m/sonexo/blob/main/docs/README.md#segunda-pantalla).
+
 ## Elegir dónde escuchar
 
 Selecciona la pista y pulsa ▶ en el reproductor. Si cambias de plataforma, revisa qué edición encontró antes de avanzar en la cola. Un resultado del catálogo puede carecer de audio en tu país.
@@ -33,11 +47,11 @@ Con muestras compatibles y ahorro de datos desactivado, Sonexo prepara la próxi
 
 Cuando el dispositivo limita el volumen programable o impide dos salidas simultáneas, se reutiliza una salida y puede oírse una pausa. Con Apple Music, Spotify y YouTube los cambios son secuenciales. Si falla una opción, el bucle puede probar otra candidata.
 
-[Afinidad y Loop](https://github.com/sr3m/sonexo/wiki/Afinidad) · [Playlists y galaxias](https://github.com/sr3m/sonexo/wiki/Playlists) · [Selección de videos](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/README.md#videos-de-youtube)
+[Afinidad y Loop](https://github.com/sr3m/sonexo/wiki/Afinidad) · [Playlists y galaxias](https://github.com/sr3m/sonexo/wiki/Playlists) · [Selección de videos](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/README.md#videos-de-youtube)
 
 ### Código de referencia
 
-[floating-video.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/player/floating-video.js) · [picture-in-picture.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/player/picture-in-picture.js) · [lyric-reader.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/player/lyric-reader.js) · [audio-session.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/player/audio-session.js) · [youtube-playback.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/services/youtube-playback.js)
+[floating-video.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/player/floating-video.js) · [picture-in-picture.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/player/picture-in-picture.js) · [lyric-reader.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/player/lyric-reader.js) · [audio-session.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/player/audio-session.js) · [youtube-playback.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/services/youtube-playback.js)
 
 ---
 

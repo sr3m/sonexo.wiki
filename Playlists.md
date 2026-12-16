@@ -54,7 +54,9 @@ Check editions and the playlist name, select a destination and authorize it if r
 
 ## What a shared galaxy reveals
 
-**Anyone with the link can open the map.** The server validates the center, up to eight first-orbit links and affinity indicators. Identical normalized selections reuse a code. Your private name and thumbnail remain in the library.
+**Anyone with the link can open the map.** The server validates the center, up to eight first-orbit links and affinity indicators. The name you give a saved map stays private.
+
+**Share link** and **Copy link** use the same URL. A chat that supports previews can show **For Now's Galaxy** for *For Now* by Thornhill, along with a snapshot of the Share panel. The snapshot uses the positions, accent color and gold highlight from the first orbit. The same selection and layout reuse a code. Earlier short links use a default orbit. A chat may keep a previously cached preview.
 
 Short links start with `/g`. Older `#g=` fragments still work. Local in-memory codes expire when Node restarts. Test public links signed out and compare the center and first connections. Recipients can explore with different framing and catalog data.
 

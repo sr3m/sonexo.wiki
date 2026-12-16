@@ -3,7 +3,7 @@
 ## Importar una playlist de YouTube
 
 1. Copia el enlace de una playlist pública o no listada en YouTube o YouTube Music. Si lo copias desde un video, comprueba que conserve el parámetro `list=`.
-2. En **Buscar**, pega el enlace y pulsa **Importar playlist de YouTube** o **Enter**. El enlace se reconoce antes de buscar canciones por texto. La lectura comienza al confirmar.
+2. En **Más → Tu música**, pulsa **Importar playlist de YouTube**, pega el enlace y elige **Crear galaxia**. También encontrarás el botón en **Mi biblioteca → Mis playlists** y dentro de cada playlist personal o similar. Si prefieres el buscador, pega el enlace en **Buscar** y pulsa **Enter**.
 3. Revisa el número de canciones únicas. En **Ver lista** puedes comprobar el orden, escuchar una pista o marcar el corazón individualmente.
 4. Acércate a un planeta para explorar sus lunas. Aléjate para recorrer más conexiones. La opción **Explorar** permite pasar al mapa de una canción y volver durante la sesión.
 

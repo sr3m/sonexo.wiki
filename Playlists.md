@@ -3,7 +3,7 @@
 ## Import a YouTube playlist
 
 1. Copy a public or unlisted YouTube or YouTube Music playlist URL. A video URL must retain `list=`.
-2. Open **More → Your Music → Import YouTube playlist**, paste the link and choose **Create galaxy**. The import button also appears under **My library → My playlists** and in personal or similar playlists. Alternatively paste the URL into **Search** and press Enter.
+2. Open **More → Import YouTube playlist**, paste the link and choose **Create galaxy**. The import button also appears under **My library → My playlists** and in personal or similar playlists. Alternatively paste the URL into **Search** and press Enter.
 3. Open **View list** to check the unique track count, review the order, play individual songs or like them.
 4. Zoom in for moons or out for more connections. **Explore** opens a song map and lets you return during the session.
 
@@ -15,6 +15,10 @@
 | Link | Musical affinity based on available data, independent of playlist position |
 
 **In order** plays A, B, C for an import of A, B, A, C when Sonexo detects the repeat. Moons stay outside that queue. The affinity route reorders the list. **Affinity Loop** can follow recommendations beyond it.
+
+### YouTube Mix
+
+Keep the starting video in a Mix link such as `watch?v=…&list=RDMM&start_radio=1`. When the personalized list is unavailable, Sonexo can offer public radio for that video. If only the opening track is available, Sonexo can build a mix from its musical neighbors.
 
 ### Limits and privacy
 

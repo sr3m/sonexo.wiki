@@ -48,6 +48,12 @@ Open **Lyrics** and resize the reader alongside the video. For mismatched live v
 3. If the control is missing, continue in YouTube at the current position. Background music depends on the service and plan.
 4. Close full screen and return to embedded video from the PiP menu.
 
+## Change the next suggestion
+
+Choose **Adjust affinity → Different artist** and apply the change to skip the current artist on each automatic transition. Open **Up next** to check the new pick. A song you queued manually still plays first. Automatic selection resumes from that song. If no eligible match remains, the loop ends. You can relax the filter and restart it.
+
+[Affinity settings](https://github.com/sr3m/sonexo/wiki/Affinity) · [My Orbit](https://github.com/sr3m/sonexo/wiki/My-Orbit)
+
 ## Affinity Loop transitions
 
 With compatible previews and data saver off, Sonexo prepares the next track six seconds from the end. The final three seconds use an equal-power crossfade once the next output starts. Cover motion follows playback when pausing or seeking.

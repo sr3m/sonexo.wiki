@@ -32,7 +32,7 @@ Open **More options → Playback** to manage services and YouTube preferences. *
 
 Select a song or album, then choose **Spotify** in the player or under **More options → Playback**. If **Sign in with Spotify** appears, authorize playback on Spotify. Sonexo returns to your selection and requests playback in this tab. Tap **Play** if your browser requires a gesture. To end the session, open **More options → Playback → Disconnect**.
 
-If you see **Embedded player**, account access is unavailable. Choose a recognized track or paste a Spotify track link in Search. Spotify determines how much audio is available. The embedded player has its own session. Sonexo handles the application setup for listeners.
+If you see **Embedded player**, account access is unavailable. Choose a recognized track or paste a Spotify track link in Search. Spotify determines how much audio is available. Use Pause and Play in Sonexo to continue at the paused position. The embedded player has its own session. Sonexo handles the application setup for listeners.
 
 ### Pausing and changing tabs
 
@@ -40,7 +40,7 @@ If you see **Embedded player**, account access is unavailable. Choose a recogniz
 - **YouTube.** Pressing Play keeps the video in the player. **YouTube autoplay** and **Continuous playback** start enabled where supported. Sonexo remembers when you turn either setting off.
 - **Automatic Picture-in-Picture (PiP).** With continuous playback enabled, switching tabs or minimizing while the video is playing requests PiP. If the browser allows it, playback starts at the current position. Returning to Sonexo brings the video back into the player. A manual pause stays in effect.
 - **Manual PiP.** Select **Picture-in-Picture** while listening to keep the video separate across tab changes. Select **Return to player** or close PiP to bring it back. Sonexo never opens a pop-up as a fallback.
-- **Chrome and Edge.** The browser can block automatic PiP or sound on any switch. YouTube plays in an iframe, which limits [automatic PiP in Chrome](https://developer.chrome.com/blog/automatic-picture-in-picture-media-playback). A new player may briefly interrupt playback. If the browser blocks sound or the new player stalls for 14 seconds, Sonexo closes PiP and resumes in the visible player when possible.
+- **Chrome and Edge.** The browser can block automatic PiP or sound on any switch. YouTube plays in an iframe, which limits [automatic PiP in Chrome](https://developer.chrome.com/blog/automatic-picture-in-picture-media-playback). A new player may briefly interrupt playback. If autoplay is blocked in an open PiP window, press **▶** in the YouTube video to continue. Returning to the tab before the video starts restores the original position. If the viewer stalls for 14 seconds without a block, Sonexo closes PiP and restores the inline player when visible.
 - **Firefox.** Use the [native PiP control](https://support.mozilla.org/kb/about-picture-picture-firefox) on the video, or enable automatic PiP on tab changes in Firefox settings if available. The browser manages those controls.
 - **TV.** Separate camera messages stop during full-tab capture and while the page is hidden. Returning to a visible paired map resumes synchronization.
 

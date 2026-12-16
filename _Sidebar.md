@@ -17,4 +17,7 @@
 
 - [Desarrollo y pruebas](https://github.com/sr3m/sonexo/wiki/Desarrollo)
 - [API y diagnóstico](https://github.com/sr3m/sonexo/wiki/API)
-- [Manual técnico](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/docs/README.md)
+- [Manual técnico](https://github.com/sr3m/sonexo/blob/main/docs/README.md)
+- [Numeración de versiones](https://github.com/sr3m/sonexo/wiki/Desarrollo#control-de-versiones)
+- [Historial de cambios](https://github.com/sr3m/sonexo/blob/main/CHANGELOG.md)
+- [Última entrega](https://github.com/sr3m/sonexo/releases/latest)

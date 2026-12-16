@@ -33,6 +33,12 @@ With only genre and tempo enabled, identical genres and a 15 BPM gap yield 100 �
 - **Catalog estimate.** Distinct external releases lacking comparable instrumentation, tempo, chords, progression and structure can qualify with style and genre each ≥ 75% and total ≥ 80%. The card labels the estimate.
 - **Outline.** In Songs, the best valid direct link can receive an outline when none qualifies for a filled star. With no valid candidate the star can disappear. Zooming out retains the first layer as the reference.
 
+## Choose a different artist
+
+Open **Adjust affinity** on the map or in [My Orbit](https://github.com/sr3m/sonexo/wiki/My-Orbit). On mobile, use **More options**. Turn on **Different artist** and apply the change. The switch is off by default.
+
+Affinity Loop skips the current song’s main artist and picks the highest-scoring eligible connection. If the map has no suitable direct match, Sonexo checks the wider catalog. Each new song becomes the reference. For example, after Tame Impala → MGMT, a different Tame Impala song is eligible again. The filter leaves the affinity percentages unchanged.
+
 ## Refresh or keep listening
 
 **Shuffle Affinity** refreshes recommendations around the same track. **Restore affinity** retrieves the previous selection. **Highest affinity** shows up to five alternatives measured from the same branch origin.

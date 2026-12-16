@@ -4,7 +4,7 @@
 
 If you already have a Sonexo username, **sign in with it first**. Creating a separate Google profile can leave you with two libraries.
 
-1. Open **More → My profile** or **Your music → My profile**. Check your existing saves.
+1. Open **More → My profile**. Check your library under **More → Saved**. Music services have their own section under **More → Playback**.
 2. Choose **Link Google account**. Confirm your Sonexo password. Profiles created through Apple need an Apple sign-in within the last ten minutes.
 3. Choose a Google identity without an existing Sonexo profile. Complete any checks in Google's official window.
 4. Save a test track and let it sync. Sign out and verify the track with Google, then with your original credentials. Both should open the same library.

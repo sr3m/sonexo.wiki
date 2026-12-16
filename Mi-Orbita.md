@@ -1,5 +1,11 @@
 [Inicio](https://github.com/sr3m/sonexo/wiki/Home)  /  Mi Órbita  ·  [Abrir Sonexo](https://www.sonexo.app/)
 
+## Mi Órbita y una galaxia importada
+
+En **Mi Órbita**, el sol te representa y la puntuación personal influye en las distancias. En una [playlist importada](https://github.com/sr3m/sonexo/wiki/Playlists), el sol dice **Playlist** y los planetas parten con el mismo peso. Los favoritos de tu cuenta no se agregan automáticamente. Puedes guardar una canción con el corazón sin guardar el resto de la lista.
+
+Las lunas siguen trayectorias alrededor de su planeta. La cámara prioriza los sistemas cercanos para limitar el trabajo en cada fotograma. Desplaza la vista para cambiar de zona. En ambas vistas, **Ruta de afinidad** recorre las canciones centrales y **Affinity Loop** puede avanzar hacia las lunas. Solo la vista personal participa en la restauración de la órbita al recargar.
+
 ## Construir tu mapa personal
 
 Pulsa el icono dorado de la persona rodeada por una órbita. En escritorio está junto al cubo 3D y en el teléfono junto al menú de tres puntos. El sol amarillo te representa. Tócalo para centrar la vista. Al salir recuperas el encuadre del mapa anterior.
@@ -40,7 +46,7 @@ En **Mi perfil → Actividad de Mi Órbita** puedes borrar los recuentos y conse
 
 ### Código de referencia
 
-[orbit.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/core/orbit.js) · [orbit.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/account/orbit.js) · [orbit-surface.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/motion/orbit-surface.js)
+[orbit.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/core/orbit.js) · [orbit.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/account/orbit.js) · [orbit-surface.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/motion/orbit-surface.js)
 
 ---
 

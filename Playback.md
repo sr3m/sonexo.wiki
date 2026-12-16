@@ -24,9 +24,15 @@ Open **More options → Playback** to manage services and YouTube preferences. *
 |---|---|---|
 | iTunes | Store preview | Try another edition. |
 | Apple Music | Authorize MusicKit under More options → Playback with an eligible subscription. | Opening Apple Music leaves the app. The embed has its own session. |
-| Spotify | Full playback requires Web Playback SDK, Premium and an authorized account. | The official embed controls its own availability and duration. |
+| Spotify | Sign in with an authorized Premium account when available. | The official embed controls its own availability and duration. |
 | YouTube | Embedded video matched by title and artist | Check the channel and edition under Change video. |
 | SoundCloud | Official track widget | Press play inside the widget. Rights and territory may limit playback. |
+
+### Sign in with Spotify
+
+Select a song or album, then choose **Spotify** in the player or under **More options → Playback**. If **Sign in with Spotify** appears, authorize playback on Spotify. Sonexo returns to your selection and requests playback in this tab. Tap **Play** if your browser requires a gesture. To end the session, open **More options → Playback → Disconnect**.
+
+If you see **Embedded player**, account access is unavailable. Choose a recognized track or paste a Spotify track link in Search. Spotify determines how much audio is available. The embedded player has its own session. Sonexo handles the application setup for listeners.
 
 ### Pausing and changing tabs
 

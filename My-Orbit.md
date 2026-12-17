@@ -10,6 +10,14 @@ Save a song you discover and it becomes a **planet**. Related songs can appear a
 
 > *Your gravity. Your journey. Your music.*
 
+## Share and visit an orbit
+
+1. Open **My Orbit** and choose the tab your friend should see first. Select the share icon beside the list, then **Copy link** or **Share link**.
+2. Your friend can open the link without signing in. Select **Skip** to bypass the rocket flight. Reduced motion opens the orbit directly.
+3. Select a planet or open the Songs or Albums list. Use the bookmark to save one item to your own library. The gold My Orbit icon takes you home. Guests keep bookmarks in their browser.
+
+Anyone with the link can visit this snapshot. It contains ranked songs, including frequently played tracks, and saved albums. It excludes your profile, search counts and play counts. Suggestions may vary. Sharing while visiting forwards the original link. Changes to your library leave existing links intact. Share again to send a new snapshot.
+
 ## My Orbit and imported galaxies
 
 In My Orbit your personal score influences distance. In an [imported playlist](https://github.com/sr3m/sonexo/wiki/Playlists), the Sun reads **Playlist** and planets start with equal weight. Favorites stay separate. Use the heart to save one track independently.

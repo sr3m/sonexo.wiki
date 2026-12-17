@@ -12,8 +12,8 @@ Save a song you discover and it becomes a **planet**. Related songs can appear a
 
 ## Share and visit an orbit
 
-1. Open **My Orbit** and choose the tab your friend should see first. Select the share icon beside the list. Check the public name and preview, then choose **Copy link** or **Share link**. The link card shows a title such as **Luna's Orbit** and a snapshot of your Sun and up to twelve visible planets. In Songs, each planet also shows its nearby moons. A gold rim marks the closest match. Clear the name to share as **Guest**.
-2. Your friend can open the link without signing in. A red and white rocket lifts off from their own Sun. Their orbit recedes into a spiral galaxy as the rocket flies toward yours. The destination Sun comes into view as points of light resolve into album covers.
+1. Open **My Orbit** and choose the tab your friend should see first. Select the share icon beside the list. Check the public name and preview, then choose **Copy link** or **Share link**. The link card shows a title such as **Luna's Orbit** and a snapshot of your Sun and up to twelve visible planets against a starry nebula. In Songs, each planet also shows its nearby moons. A gold rim marks the closest match. Clear the name to share as **Guest**.
+2. Your friend can open the link without signing in. A spacecraft lifts off from their Sun. The camera swings behind the three engines as a wave bends the starlight. The stars streak past, then separate on approach to your galaxy. The destination Sun comes into view as points of light resolve into album covers.
 3. Select a planet or open the Songs or Albums list. Use the bookmark to save one item to your own library. Guests keep bookmarks in their browser.
 4. Choose **Back to My Orbit** to watch the planets spiral into a black hole. The Sun’s light bends into a ring. Follow the curved star trails back to your own Sun as your covers come into focus. Select **Skip** during either flight for an immediate arrival. Reduced motion skips both flights automatically.
 

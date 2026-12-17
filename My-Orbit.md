@@ -12,12 +12,12 @@ Save a song you discover and it becomes a **planet**. Related songs can appear a
 
 ## Share and visit an orbit
 
-1. Open **My Orbit** and choose the tab your friend should see first. Select the share icon beside the list. Check the public name and preview, then choose **Copy link** or **Share link**. A card such as **Luna's Orbit** shows your Sun, up to twelve visible planets and up to six moon markers per planet. Clear the name to share as **Guest**.
-2. Your friend can open the link without signing in. A red and white rocket lifts off from their Sun and crosses between spiral galaxies. The destination Sun comes into view as points of light resolve into album covers.
+1. Open **My Orbit** and choose the tab your friend should see first. Select the share icon beside the list. Check the public name and preview, then choose **Copy link** or **Share link**. The link card shows a title such as **Luna's Orbit** and a snapshot of your Sun and up to twelve visible planets. In Songs, each planet also shows its nearby moons. A gold rim marks the closest match. Clear the name to share as **Guest**.
+2. Your friend can open the link without signing in. A red and white rocket lifts off from their own Sun. Their orbit recedes into a spiral galaxy as the rocket flies toward yours. The destination Sun comes into view as points of light resolve into album covers.
 3. Select a planet or open the Songs or Albums list. Use the bookmark to save one item to your own library. Guests keep bookmarks in their browser.
-4. Choose **Back to My Orbit** to watch the planets spiral into a black hole and return to your own Sun. Select **Skip** during either flight for an immediate arrival. Reduced motion skips both flights automatically.
+4. Choose **Back to My Orbit** to watch the planets spiral into a black hole. The Sun’s light bends into a ring. Follow the curved star trails back to your own Sun as your covers come into focus. Select **Skip** during either flight for an immediate arrival. Reduced motion skips both flights automatically.
 
-Anyone with the link can visit this snapshot. It contains ranked songs, including frequently played tracks, and saved albums. The name you choose is public. Your other profile details, search counts and play counts stay private. Suggestions may vary. Sharing while visiting forwards the original link. Changes to your library leave existing links intact. Share again to send a new snapshot.
+Anyone with the link can visit this snapshot. It contains ranked songs, including frequently played tracks, and saved albums. The name you choose is public. The rest of your profile and your search and play counts stay private. Suggestions may vary. Sharing while visiting forwards the original link. Changes to your library leave existing links intact. Share again to send a new snapshot.
 
 ## My Orbit and imported galaxies
 

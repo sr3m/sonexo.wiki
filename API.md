@@ -51,6 +51,8 @@ The [directory](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d
 
 ### Profile synchronization
 
+Private Spotify authorization, renewal and unlinking use the existing session through `/api/profile`. The server checks eligibility on every action. Only the token action and the initial link return a short-lived access token.
+
 - `providers` lists enabled methods. `authorize` starts identity verification. `register` and `login` manage local accounts. `read` returns session state and revision.
 - `update` requires a name, current revision and supported edits. Saving advances the revision. `orbit` accepts batches of 1–16 identified like, play, search or clear events. Retries can be acknowledged without counting plays twice.
 - `logout` ends the session. `delete` removes the account after the original method's checks. Never use deletion as a connectivity test.

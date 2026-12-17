@@ -35,7 +35,7 @@ The [build](https://github.com/sr3m/sonexo/blob/534c0835cb661aa2c2a669e4b26d01c3
 | Google | `SONEXO_GOOGLE_CLIENT_ID` and authorized origins. With `SONEXO_GOOGLE_CLIENT_SECRET` use code and PKCE. Register the HTTPS `/api/auth` callback for each domain. |
 | Apple sign-in | `SONEXO_APPLE_SERVICE_ID`, `SONEXO_APPLE_TEAM_ID`, `SONEXO_APPLE_KEY_ID`, `SONEXO_APPLE_PRIVATE_KEY`. Check domain and callback. |
 | Apple Music | `SONEXO_MUSICKIT_TEAM_ID`, `SONEXO_MUSICKIT_KEY_ID`, `SONEXO_MUSICKIT_PRIVATE_KEY`, `SONEXO_MUSICKIT_ORIGINS` for signing. A fixed `SONEXO_MUSICKIT_WEB_TOKEN` is visible to clients. |
-| Spotify | `SONEXO_SPOTIFY_CLIENT_ID` is set at build time. Register `https://www.sonexo.app/` as the production return URL. Set `SONEXO_SPOTIFY_PAUSED=1` and rebuild to suspend sign-in and direct playlist export while keeping embeds available. Verify access with an authorized Premium account. See [Spotify sign-in and playback](https://github.com/sr3m/sonexo/blob/main/docs/README.md#spotify-sign-in-and-playback). |
+| Spotify | Register `https://www.sonexo.app/`. For private playback keep public access paused and configure the profile restriction and encryption key in [Spotify sign-in and playback](https://github.com/sr3m/sonexo/blob/main/docs/README.md#spotify-sign-in-and-playback). |
 | YouTube | `SONEXO_YOUTUBE_API_KEY` for server reads and `SONEXO_YOUTUBE_CLIENT_ID` for private export using YouTube Data API v3. |
 
 Keep secrets out of source, bundles and issue screenshots. Rebuild when client IDs change and verify the deployed origin.
@@ -77,3 +77,7 @@ Check order, planets, moons, partial lists, return from Explore and closing with
 ---
 
 [Camera and performance](https://github.com/sr3m/sonexo/wiki/Map)  ←  **8 of 9**  →  [API and troubleshooting](https://github.com/sr3m/sonexo/wiki/API)
+
+## Search and render costs
+
+Local search builds its popularity index on first use. It checks the first term before assembling full comparison strings and creates album records only for matches. Playlist import materializes only requested tracks. Artist portraits share one visibility observer per render batch. Streaming transitions skip empty preview resets.

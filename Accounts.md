@@ -13,6 +13,10 @@ Existing profiles stay separate. Account deletion still uses the original method
 
 ## Understand permissions
 
+Open **More options → Playback → Spotify** or **My library → Music services**. If you see **Link to my profile**, authorize your Spotify Premium account. Sonexo returns to your selection. Press **Play** if your browser asks for a gesture. In a new tab or on another device, sign in to the same Sonexo profile and choose **Spotify** to use the saved connection.
+
+**Stop using Spotify** releases the browser player and keeps the link. **Unlink** removes the saved connection from the profile. To revoke access at Spotify, visit [Connected apps](https://www.spotify.com/account/apps/). Your Sonexo sign-in stays separate from music playback.
+
 | Action | Provider | Access |
 |---|---|---|
 | Username sign-in | Sonexo | Session and private library |

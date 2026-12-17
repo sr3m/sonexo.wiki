@@ -34,13 +34,21 @@ From **Change video**, select the **Back** arrow to return to Playback. Select i
 
 ### Sign in with Spotify
 
-Select a song or album, then choose **Spotify** in the player or under **More options → Playback**. If **Sign in with Spotify** appears, authorize playback on Spotify. Sonexo returns to your selection and requests playback in this tab. Tap **Play** if your browser requires a gesture. To end the session, open **More options → Playback → Disconnect**.
+Spotify playback requires Premium and access to the registered app.
+
+Open **More options → Playback → Spotify** or **My library → Music services**. If you see **Link to my profile**, authorize your Spotify Premium account. Sonexo returns to your selection. Press **Play** if your browser asks for a gesture. In a new tab or on another device, sign in to the same Sonexo profile and choose **Spotify** to use the saved connection.
+
+**Stop using Spotify** releases the browser player and keeps the link. **Unlink** removes the saved connection from the profile. To revoke access at Spotify, visit [Connected apps](https://www.spotify.com/account/apps/). Your Sonexo sign-in stays separate from music playback.
 
 When you see **Linking paused**, you can still choose **Sign in on Spotify**. That opens Spotify separately and leaves Sonexo unlinked. The Spotify card has its own session and controls how much of a track you can hear. Use the card to play, pause, resume and seek. The buttons below it control the Sonexo queue, Affinity Loop and other song actions.
 
 If Sonexo cannot identify a song from its catalog or public chart reports, choose **Search on Spotify** and paste the track link. **Affinity Loop** skips unidentified tracks and continues on Spotify. If the browser requires another gesture, press **Play** on the new card.
 
 ### Pausing and changing tabs
+
+Affinity Loop, albums and ordered playlists prepare the next YouTube video ID at 40% progress or within 35 seconds of the end. Sonexo skips speculative requests when offline, hidden or saving data. When possible it switches tracks in the same visible player. A missed end event can be recovered when the player reports that the current video has ended.
+
+Choose **Playback → External links and accounts → Open in YouTube Music** to open the current video with a time parameter or search for a song. The receiving app controls availability and seeking. Embeds can still pause for buffering, ads, autoplay restrictions or a hidden player.
 
 - **Spotify.** Pausing stops the local progress timer. SDK position updates still apply. Resuming starts a single clock.
 - **YouTube.** Pressing Play keeps the video in the player. **YouTube autoplay** and **Continuous playback** start enabled where supported. Sonexo remembers when you turn either setting off.

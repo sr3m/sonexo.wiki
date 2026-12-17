@@ -15,6 +15,8 @@ The first visit starts in **3D** with rotation enabled. Switch off rotation to p
 | Action | Result |
 |---|---|
 | Tap a neighbor twice | Inspect its card, then recenter without changing scale. |
+| Drag with the left mouse button | Rotate in 3D when rotation is enabled. |
+| Hold Ctrl or Command (⌘) and drag | Pan the map or My Orbit without changing the rotation setting. |
 | Drag one finger | Rotate in 3D or pan in drag mode after a 6 px threshold. |
 | Pinch | Finger distance sets scale and the midpoint moves the camera. A 0.12 radian dead zone filters small rotations. |
 | Open a branch and go back | History arrows restore each saved view. |

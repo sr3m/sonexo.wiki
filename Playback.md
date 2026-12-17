@@ -7,7 +7,7 @@
 ## Sonexo on TV
 
 1. Connect both devices to the same Wi-Fi network and open [sonexo.app/tv](https://www.sonexo.app/tv) on the TV.
-2. Open **Sonexo on TV** on the controller. Enter the ten digits and select **Link TV**.
+2. On your phone or computer, choose **More options → View → Cast screen** or select the cast icon in the player. Under **Sonexo on TV**, enter the ten digits and select **Pair TV**.
 3. Pairing displays a desktop song or album map and playback progress. Compatibility mode refreshes the map every few seconds over an encrypted channel.
 4. For My Orbit, playlists or the entire interface, choose **Show entire tab** when the direct connection and browser support it. Select the current tab. Include tab audio and enable sound on the TV if needed.
 5. Return to the TV map to stop capture or disconnect to end the session.

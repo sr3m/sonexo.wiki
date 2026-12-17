@@ -32,7 +32,7 @@ Select the gold person with an orbit beside the 3D cube on desktop or the three-
 1. Search for a song. Hover over the musical note on desktop or tap the visible heart on mobile. You can also like a song on its cover.
 2. Liked or saved tracks enter immediately. For signed-in listeners, other tracks enter when the 21st counted play starts. Search selections affect ranking but cannot add a track on their own. Pausing and resuming count as one play.
 3. Switch between Songs, Albums, Artists and Genres without clearing the queue. Saving an album adds the album without liking all its tracks.
-4. Zoom out or choose **Discover**. Inspect a moon to see the relationship or tap its heart to keep it.
+4. Zoom out or choose **Discover**. The map drifts as a group against the stardust, so large collections stay easier to browse. Pinch to zoom or drag to explore. Tap a moon to pause the drift and inspect the song, or tap its heart to keep it.
 
 ## Artist portraits
 

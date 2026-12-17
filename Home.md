@@ -25,6 +25,12 @@ Sonexo turns a song into a map of recommendations. Pick a cover, play the track 
 
 ## December 16, 2026
 
+### Sonexo 1.1.2 · Menu navigation and screen sharing
+
+[Release notes](https://github.com/sr3m/sonexo/releases/tag/v1.1.2) · [Source revision](https://github.com/sr3m/sonexo/commit/762714e773fdcdf6a1ff40da3e62d2d9277684bd)
+
+Use **Back** to return one menu level. Open [Cast screen](https://github.com/sr3m/sonexo/wiki/Playback#sonexo-on-tv) from **More options → View** or the player. The desktop layout switch appears only on phones and tablets.
+
 ### Sonexo 1.1.1 · Playback, affinity and galaxy previews
 
 [Release notes](https://github.com/sr3m/sonexo/releases/tag/v1.1.1) · [Source revision](https://github.com/sr3m/sonexo/commit/e2d9137b68b145c28cf9072074be4820e4840910)

@@ -12,6 +12,8 @@
 4. For My Orbit, playlists or the entire interface, choose **Show entire tab** when the direct connection and browser support it. Select the current tab. Include tab audio and enable sound on the TV if needed.
 5. Return to the TV map to stop capture or disconnect to end the session.
 
+On a phone or tablet, turn the device sideways and choose **Enable desktop view** for a wider layout. Open **Cast screen** again and choose **Exit desktop view** to restore the original scale. Computers already use the desktop layout.
+
 Compatibility mode carries map state only. Use system screen mirroring with a compatible receiver if the TV lacks a browser or capture is unavailable. See [second screen](https://github.com/sr3m/sonexo/blob/main/docs/README.md#second-screen).
 
 ## Choose a source

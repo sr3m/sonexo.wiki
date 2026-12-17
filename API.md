@@ -19,7 +19,7 @@ These application routes work with the local server in [Development and testing]
 
 | Route | Method and input | Response or effect |
 |---|---|---|
-| [/api/chart](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/chart.js) | GET or HEAD | Dated global Top 20, source and tracks with rank, title and artist. Legacy first-place fields remain available. |
+| [/api/chart](https://github.com/sr3m/sonexo/blob/af807409f22ad6caeebebbbff3e01e14bda3f5a9/api/chart.js) | GET or HEAD | Dated global Top 50, source and tracks with rank, title and artist. Legacy first-place fields remain available. |
 | [/api/artists](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/artists.js) | GET or HEAD | Top three Billboard Artist 100 entries in order, date and source. `snapshot=true` indicates fallback data. |
 | [/api/streams](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/streams.js) | GET or HEAD, optional artist | Cumulative artist and track plays. Individual reports require a supported ID. |
 | [/api/search](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/search.js) | GET with one of term, artist, id, artistId or genre | Catalog, artist, ID or genre lookup. Normalized term and artist inputs allow 2–140 characters. |

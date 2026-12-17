@@ -2,11 +2,11 @@
 
 ## Start with a playlist
 
-Paste a YouTube or YouTube Music playlist URL into **Search**. Video links work if they contain `list=`. Choose **Import YouTube playlist** or press Enter. Changing the query discards the previous response. Clear the field to see the Top 20 or recent searches. See [Playlists and galaxies](https://github.com/sr3m/sonexo/wiki/Playlists) for playback options and import limits.
+Paste a YouTube or YouTube Music playlist URL into **Search**. Video links work if they contain `list=`. Choose **Import YouTube playlist** or press Enter. Changing the query discards the previous response. Clear the field to see the Top 50 or recent searches. See [Playlists and galaxies](https://github.com/sr3m/sonexo/wiki/Playlists) for playback options and import limits.
 
 ## Choose a starting point
 
-Opening Sonexo or clicking its logo picks an available song from Spotify's global Top 20. Each device works through a round without repeats, even when rankings shift. The next round avoids starting with the last track. Returning from another tab keeps the current session. Click the badge to see the chart. If the daily Kworb refresh fails, check the date of the last good chart or bundled snapshot.
+Open Sonexo or select the logo to draw a song. Signed-in listeners with saved songs have a 50% chance of starting with a random My Orbit favorite or bookmark and a 50% chance of discovering a related track. Guests and accounts without saved songs draw from Spotify's global Top 50. If no match qualifies, the saved song opens. Personal picks do not consume the chart rotation. Each device works through a round without repeats, even when rankings shift. The next round avoids starting with the last track. Returning from another tab keeps the current session. Click the badge to see the chart. If the daily Kworb refresh fails, check the date of the last good chart or bundled snapshot.
 
 Press **/** or tap the magnifying glass. Choose a language in the header or **More options**. Automatic mode uses the first supported device language and falls back to Spanish. Switching the interface language preserves playback and scores. The song language filter is independent.
 
@@ -38,7 +38,7 @@ Switch quickly from Bachata to Rock and back. The count should match the visible
 
 ### Source code
 
-[network-search.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/search/network-search.js) · [musical-network.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/core/musical-network.js) · [artist-tree.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/map/artist-tree.js) · [global.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/charts/global.js)
+[network-search.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/search/network-search.js) · [musical-network.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/core/musical-network.js) · [artist-tree.js](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/src/features/map/artist-tree.js) · [global.js](https://github.com/sr3m/sonexo/blob/af807409f22ad6caeebebbbff3e01e14bda3f5a9/src/features/charts/global.js)
 
 ---
 

@@ -20,6 +20,8 @@ Select a track and press ▶. Check the edition when switching providers. A cata
 
 Open **More options → Playback** to manage services and YouTube preferences. **Change video** lists alternative recordings and lets you paste a YouTube link. Open **External links and accounts** for provider sign-in and listening outside Sonexo. Your library stays in **More options → Saved**.
 
+From **Change video**, select the **Back** arrow to return to Playback. Select it again to return to your position in More options. Choose **×** or press **Escape** to close the menu from any level.
+
 | Source | Playback | If it fails |
 |---|---|---|
 | iTunes | Store preview | Try another edition. |

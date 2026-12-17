@@ -10,6 +10,8 @@ Open Sonexo or select the logo to draw a song. Signed-in listeners with saved so
 
 Press **/** or tap the magnifying glass. Choose a language in the header or **More options**. Automatic mode uses the first supported device language and falls back to Spanish. Switching the interface language preserves playback and scores. The song language filter is independent.
 
+In **More options**, select a section such as **Saved**. Use the arrow at the top left to return to the previous menu. **×** closes all menu levels. The arrows beside the logo still move between maps.
+
 | View | Try this |
 |---|---|
 | Songs | Search by title or artist. Tap once to inspect a card, again to center it, or press ▶ to listen. |

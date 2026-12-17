@@ -8,6 +8,8 @@ A paired TV shows the desktop map of the selected song or album. For the full or
 
 ## Move around the map
 
+Zoom out to reveal more songs. In smaller catalogs, Sonexo spreads tracks across layers so the same recording never appears twice in view. If a branch runs out, Sonexo waits for pending results and tries other artists without changing your affinity settings.
+
 The first visit starts in **3D** with rotation enabled. Switch off rotation to pan. Switching to 2D and back preserves that preference. On phones see **More → View** for controls that do not fit in the header.
 
 | Action | Result |

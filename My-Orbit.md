@@ -1,5 +1,7 @@
 [Home](https://github.com/sr3m/sonexo/wiki)  /  My Orbit  ·  [Open Sonexo](https://www.sonexo.app/)
 
+**My library → Saved songs** includes both liked and bookmarked songs. A song with both marks appears once and stays until you remove both. Frequent plays alone only qualify a song for My Orbit.
+
 ## Whose orbit is it?
 
 In **My Orbit**, you are the Sun. Each planet follows its own orbit around you. The name refers to the path **you** travel with your entire system through the musical universe of Sonexo.

@@ -13,8 +13,9 @@ Save a song you discover and it becomes a **planet**. Related songs can appear a
 ## Share and visit an orbit
 
 1. Open **My Orbit** and choose the tab your friend should see first. Select the share icon beside the list, then **Copy link** or **Share link**.
-2. Your friend can open the link without signing in. Select **Skip** to bypass the rocket flight. Reduced motion opens the orbit directly.
-3. Select a planet or open the Songs or Albums list. Use the bookmark to save one item to your own library. The gold My Orbit icon takes you home. Guests keep bookmarks in their browser.
+2. Your friend can open the link without signing in. A rocket crosses between spiral galaxies. The destination Sun comes into view as points of light resolve into album covers.
+3. Select a planet or open the Songs or Albums list. Use the bookmark to save one item to your own library. Guests keep bookmarks in their browser.
+4. Choose **Back to My Orbit** to watch the planets spiral into a black hole and return to your own Sun. Select **Skip** during either flight for an immediate arrival. Reduced motion skips both flights automatically.
 
 Anyone with the link can visit this snapshot. It contains ranked songs, including frequently played tracks, and saved albums. It excludes your profile, search counts and play counts. Suggestions may vary. Sharing while visiting forwards the original link. Changes to your library leave existing links intact. Share again to send a new snapshot.
 

@@ -35,7 +35,7 @@ With only genre and tempo enabled, identical genres and a 15 BPM gap yield 100 �
 
 ## Choose a different artist
 
-Open **Adjust affinity** on the map or in [My Orbit](https://github.com/sr3m/sonexo/wiki/My-Orbit). On mobile, use **More options**. Turn on **Different artist** and apply the change. The switch is off by default.
+Open **Adjust affinity** on the map or in [My Orbit](https://github.com/sr3m/sonexo/wiki/My-Orbit). On mobile, use **More options → Your music → Adjust affinity**. Turn on **Different artist** and apply the change. The switch is off by default.
 
 Affinity Loop skips the current song’s main artist and picks the highest-scoring eligible connection. If the map has no suitable direct match, Sonexo checks the wider catalog. Each new song becomes the reference. For example, after Tame Impala → MGMT, a different Tame Impala song is eligible again. The filter leaves the affinity percentages unchanged.
 

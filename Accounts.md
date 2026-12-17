@@ -1,5 +1,7 @@
 [Home](https://github.com/sr3m/sonexo/wiki)  /  Accounts and sync  ·  [Open Sonexo](https://www.sonexo.app/)
 
+**Saved songs** shows likes and bookmarks together in **My library**. If a song has both, remove both marks to take it off the list. Frequent plays alone only add it to My Orbit.
+
 ## Use Google and a password with the same library
 
 If you already have a Sonexo username, **sign in with it first**. Creating a separate Google profile can leave you with two libraries.

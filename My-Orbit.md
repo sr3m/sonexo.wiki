@@ -44,7 +44,7 @@ Higher scores occupy inner orbits. Removing a like can leave a saved or frequent
 
 ## Adjust Affinity Loop in My Orbit
 
-Open **Adjust affinity** in the toolbar or under **More options** on mobile. Choose a preset, edit the eight weights or set the song language. Turn on **Different artist** to pick the closest match by another main artist among the planets and moons in the current route. Turn it off to follow the usual connections again.
+Open **Adjust affinity** in the toolbar or under **More options → Your music** on mobile. Choose a preset, edit the eight weights or set the song language. Turn on **Different artist** to pick the closest match by another main artist among the planets and moons in the current route. Turn it off to follow the usual connections again.
 
 Press **Apply** to update the next suggestion while the current track keeps playing. My Orbit and the map share these [affinity settings](https://github.com/sr3m/sonexo/wiki/Affinity). Use **∞** to start or stop Affinity Loop.
 

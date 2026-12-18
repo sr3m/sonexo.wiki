@@ -25,6 +25,12 @@ Sonexo turns a song into a map of recommendations. Pick a cover, play the track 
 
 ## December 16, 2026
 
+### Sonexo 1.1.5 · Mobile player and My Orbit
+
+Open [More (⋯)](https://github.com/sr3m/sonexo/wiki/Playback#mobile-player) in the phone player for lyrics, sharing, casting and volume. My Orbit can queue up to 100 YouTube videos.
+
+[Release notes](https://github.com/sr3m/sonexo/releases/tag/v1.1.5) · [Source revision](https://github.com/sr3m/sonexo/commit/27b4d782ad6796c099eab2a78a230ba9e849407d)
+
 ### Sonexo 1.1.2 · Menu navigation and screen sharing
 
 [Release notes](https://github.com/sr3m/sonexo/releases/tag/v1.1.2) · [Source revision](https://github.com/sr3m/sonexo/commit/762714e773fdcdf6a1ff40da3e62d2d9277684bd)

@@ -10,9 +10,13 @@ On phones, Play sits to the right of the track title and Like sits beside the ti
 
 ## Sonexo on TV
 
+For HDMI or screen mirroring, open **More options → View → Cast screen → Enable TV view** on your computer. This enlarges titles, widens the docked video to 16:9 and leaves more room for the map. Use the arrow keys to move between controls and Enter to select. Choose **Exit TV view** in the same panel to switch back. Recognized smart TV browsers start in TV view automatically.
+
+TV view follows the current tab. During idle playback the map controls hide. Move the pointer or press an arrow key to bring them back. To control the music from another device, pair by code.
+
 1. Connect both devices to the same Wi-Fi network and open [sonexo.app/tv](https://www.sonexo.app/tv) on the TV.
 2. On your phone or computer, choose **More options → View → Cast screen** or select **More (⋯) → Cast** in the mobile player. Under **Sonexo on TV**, enter the ten digits and select **Pair TV**.
-3. Pairing displays a desktop song or album map and playback progress. Compatibility mode refreshes the map every few seconds over an encrypted channel.
+3. Pairing displays the map, artwork, title, artist and playback progress. Use the arrows on the TV remote to select full screen or disconnect, then press OK. Compatibility mode refreshes the map every few seconds over an encrypted channel.
 4. For My Orbit, playlists or the entire interface, choose **Show entire tab** when the direct connection and browser support it. Select the current tab. Include tab audio and enable sound on the TV if needed.
 5. Return to the TV map to stop capture or disconnect to end the session.
 

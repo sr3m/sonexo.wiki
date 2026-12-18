@@ -59,7 +59,7 @@ Paste a Spotify track link into Search. Full playback depends on account eligibi
 
 Paste a public or unlisted YouTube or YouTube Music playlist into **Search**. Choose **Import YouTube playlist**. Each unique recording becomes a planet. Moons are suggestions. Listen in order, try an affinity route or turn on Affinity Loop. The temporary view supports up to 100 videos. See [Playlists and galaxies](https://github.com/sr3m/sonexo/wiki/Playlists) and [implementation details](https://github.com/sr3m/sonexo/blob/main/docs/README.md#from-playlist-to-galaxy).
 
-Open [sonexo.app/tv](https://www.sonexo.app/tv) on the TV and enter its ten-digit code on the controller. The map supports a direct connection and an encrypted fallback. See [Sonexo on TV](https://github.com/sr3m/sonexo/wiki/Playback#sonexo-on-tv) for full-interface mirroring.
+For HDMI or screen mirroring, choose **Enable TV view** in **Cast screen**. To control playback from a second device, open [sonexo.app/tv](https://www.sonexo.app/tv) on the TV and enter its ten-digit code on the controller. The map supports a direct connection and an encrypted fallback. See [Sonexo on TV](https://github.com/sr3m/sonexo/wiki/Playback#sonexo-on-tv) for full-interface mirroring.
 
 ## Frequently asked questions
 

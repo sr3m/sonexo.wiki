@@ -65,6 +65,8 @@ The opening draw considers the collection and avoids the previous opener when al
 
 The path weights each score by its square. Scores of 3, 2 and 1 give probabilities of 9/14, 4/14 and 1/14. Two runs through the same library can start differently.
 
+In **My Orbit → Share My Orbit**, choose **YouTube Queue** to open up to 100 unique videos in orbit order. For larger orbits, choose **Top 100 by plays** or **100 at random**. Sonexo skips unavailable matches and duplicates, filling gaps from the same orbit. Preparing a queue does not publish an orbit link or save a playlist.
+
 ## Manage activity
 
 In **My profile → My Orbit activity**, clear counts while keeping likes. Tracks that qualified only through activity can disappear. Manage saves separately. Orbit events keep per-recording counts and omit query text and playback times. External searches may send terms to the catalog provider.

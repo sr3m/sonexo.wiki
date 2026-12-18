@@ -49,6 +49,7 @@ Check editions and the playlist name, select a destination and authorize it if r
 | Apple Music | Matches in the subscriber's storefront. Other territories may have different editions. |
 | Spotify | Separate `playlist-modify-private` permission. Ambiguous matches are skipped. |
 | YouTube private playlist | Google authorization and ordered video inserts. YouTube Music displays items recognized as music. |
+| YouTube Queue from My Orbit | Up to 100 distinct videos. Above 100 songs, choose the most played or a random selection. |
 | YouTube Queue from a song | Starts with the playing song or the selected song when idle. Direct connections follow by affinity, then additional matches fill up to 20 unique videos. Choose another video if the first song is unavailable. |
 | Open in YouTube | A temporary queue of available IDs. The receiving client decides how to handle it. |
 | Copy or TXT | One artist - title reference per line for review or [Soundiiz](https://soundiiz.com/). No audio is included. |

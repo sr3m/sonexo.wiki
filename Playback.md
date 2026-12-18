@@ -2,7 +2,7 @@
 
 ## Mobile player
 
-On phones, use the bottom row to switch music sources, toggle Affinity Loop, save or open **More (⋯)**. More groups lyrics, the next song preview, album details, sharing, casting and volume. Video and service links appear there when available. Tap outside the menu or press Escape to dismiss it.
+On phones, Play sits to the left of the title and timeline, with Like on the right. The player keeps its height when skip buttons appear. Use the bottom row to switch music sources, toggle Affinity Loop, save or open **More (⋯)**. More groups lyrics, the next song preview, album details, sharing, casting and volume. Video and service links appear there when available. Tap outside the menu or press Escape to dismiss it.
 
 ## Listen to an imported playlist
 

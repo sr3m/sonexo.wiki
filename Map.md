@@ -44,15 +44,15 @@ The camera moves out until halfway and returns by the end. Expansion measures ph
 
 - `requestAnimationFrame` batches camera events. Panning reuses curves. Fast pinches can transform the group until the final projection is ready.
 - Beams reuse up to six elements on desktop, four on mobile and three on constrained devices or dense maps. Covers and links share coordinates.
-- Mobile orbits target about 30 updates per second. Automatic 3D zoom runs every 100 ms of animation. Load, data saver and delays may reduce rates or simplify filters.
-- On large displays and devices that struggle to draw the map, the nebula and distant stars stay still while the planets and beams keep moving. The map also pauses its light timer during trips to and from My Orbit.
+- The 2D and 3D maps target 60 fps on phones and desktops, including during video playback. Data saver limits automatic camera motion to 30 fps. Sustained delays can reduce effects and frame rates until the device recovers.
+- On large displays and devices that struggle to draw the map, the nebula and distant stars stay still while the planets and beams keep moving. The map also pauses its light animation during trips to and from My Orbit.
 - Hidden tabs suspend animation. Playback follows provider rules. To investigate heat, compare the same map with reduced motion and video off.
 
 Test one track in both orientations. Open lyrics, expand video and return to the bar. Check center visibility, link alignment and accidental touches during pinches.
 
 ### What changes as the sky turns
 
-On surfaces up to 820,000 pixels, Sonexo can reuse a sky image while star displacement stays below one pixel. Links, beams and covers continue moving. A theme change, resize or incoming nebula refreshes the sky. Without an auxiliary canvas, drawing happens directly.
+In 2D and 3D, Sonexo can reuse a sky image while star displacement stays below one pixel. Links, beams and covers continue moving. A theme change, resize or incoming nebula refreshes the sky. Without an auxiliary canvas, drawing happens directly.
 
 My Orbit suspends cover interpolation behind it while audio and fades continue. On return the map catches up. Closing detaches six Sun textures so the browser can release moons and controls.
 

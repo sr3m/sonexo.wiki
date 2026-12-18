@@ -23,6 +23,8 @@ Anyone with the link can visit this snapshot. It contains ranked songs, includin
 
 In My Orbit your personal score influences distance. In an [imported playlist](https://github.com/sr3m/sonexo/wiki/Playlists), the Sun reads **Playlist** and planets start with equal weight. Favorites stay separate. Use the heart to save one track independently.
 
+My Orbit and the flights to and from your map target 60 fps, including when a video is playing. Data saver and sustained rendering delays can lower the frame rate.
+
 Moons orbit their own planet. The camera prioritizes nearby systems to limit drawing work. Pan to explore another region. In both views, the affinity route visits the main tracks and Affinity Loop can move to moons. Only the personal view participates in orbit restoration on reload.
 
 ## Build your personal map

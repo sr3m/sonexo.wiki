@@ -1,5 +1,9 @@
 [Home](https://github.com/sr3m/sonexo/wiki)  /  Playback and video  ·  [Open Sonexo](https://www.sonexo.app/)
 
+## Mobile player
+
+On phones, use the bottom row to switch music sources, toggle Affinity Loop, save or open **More (⋯)**. More groups lyrics, the next song preview, album details, sharing, casting and volume. Video and service links appear there when available. Tap outside the menu or press Escape to dismiss it.
+
 ## Listen to an imported playlist
 
 **In order** keeps the first occurrence of each recording. The affinity route reorders those tracks. **Affinity Loop** can follow recommendations beyond the list. For YouTube, a manual choice takes priority over the imported video ID. If embedding is restricted, try **Change video**.
@@ -7,7 +11,7 @@
 ## Sonexo on TV
 
 1. Connect both devices to the same Wi-Fi network and open [sonexo.app/tv](https://www.sonexo.app/tv) on the TV.
-2. On your phone or computer, choose **More options → View → Cast screen** or select the cast icon in the player. Under **Sonexo on TV**, enter the ten digits and select **Pair TV**.
+2. On your phone or computer, choose **More options → View → Cast screen** or select **More (⋯) → Cast** in the mobile player. Under **Sonexo on TV**, enter the ten digits and select **Pair TV**.
 3. Pairing displays a desktop song or album map and playback progress. Compatibility mode refreshes the map every few seconds over an encrypted channel.
 4. For My Orbit, playlists or the entire interface, choose **Show entire tab** when the direct connection and browser support it. Select the current tab. Include tab audio and enable sound on the TV if needed.
 5. Return to the TV map to stop capture or disconnect to end the session.

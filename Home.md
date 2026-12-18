@@ -25,6 +25,12 @@ Sonexo turns a song into a map of recommendations. Pick a cover, play the track 
 
 ## December 16, 2026
 
+### Sonexo 1.1.6 · Player controls and Affinity Loop
+
+Find **Share** beside **Save**. Enable Affinity Loop to preview the next track in the [player](https://github.com/sr3m/sonexo/wiki/Playback#mobile-player).
+
+[Release notes](https://github.com/sr3m/sonexo/releases/tag/v1.1.6) · [Source revision](https://github.com/sr3m/sonexo/commit/1d9494001a6b6ed6b17cf519cca3b812e0d54f0d)
+
 ### Sonexo 1.1.5 · Mobile player and My Orbit
 
 Open [More (⋯)](https://github.com/sr3m/sonexo/wiki/Playback#mobile-player) in the phone player for lyrics, sharing, casting and volume. My Orbit can queue up to 100 YouTube videos.

@@ -10,7 +10,7 @@ Open Sonexo or select the logo to draw a song. With saved songs, each pair of ho
 
 Press **/** or tap the magnifying glass. Choose a language in the header or **More options**. Automatic mode uses the first supported device language and falls back to Spanish. Switching the interface language preserves playback and scores. The song language filter is independent.
 
-On mobile, **Adjust affinity** is the first item in **More options → Your music**. Pinch the map with two fingers to zoom. On desktop, use the toolbar or mouse wheel.
+On mobile, **Adjust affinity** appears just below **Saved** in **More options → Your music**. Pinch the map with two fingers to zoom. On desktop, use the toolbar or mouse wheel.
 
 In **More options**, select a section such as **Saved**. Use the arrow at the top left to return to the previous menu. **×** closes all menu levels. The arrows beside the logo still move between maps.
 

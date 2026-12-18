@@ -2,7 +2,7 @@
 
 ## Mobile player
 
-On phones, Play sits to the right of the track title and Like sits beside the timeline. The YouTube tile has equal top, bottom and left margins. On phones and desktops, **Share** stays beside **Save**. **Up next** appears beside Affinity Loop only while the loop is active. **More (⋯)** groups album details and casting. On phones it also includes lyrics, volume and available video and service links. Tap outside the menu or press Escape to dismiss it.
+On phones, Play sits to the right of the track title. Like, Volume and Close sit together on the right of the player on phones and desktops. The YouTube tile has equal top, bottom and left margins. On phones and desktops, **Share** stays beside **Save**. **Up next** appears beside Affinity Loop only while the loop is active. **More (⋯)** groups album details and casting. On phones it also includes lyrics and available video and service links. Tap outside the menu or press Escape to dismiss it.
 
 ## Listen to an imported playlist
 

@@ -2,7 +2,7 @@
 
 ## Mobile player
 
-On phones, Play sits to the right of the track title and Like sits beside the timeline. The YouTube tile has equal top, bottom and left margins. Use the bottom row to switch music sources, toggle Affinity Loop, save or open **More (⋯)**. More groups lyrics, the next song preview, album details, sharing, casting and volume. Video and service links appear there when available. Tap outside the menu or press Escape to dismiss it.
+On phones, Play sits to the right of the track title and Like sits beside the timeline. The YouTube tile has equal top, bottom and left margins. On phones and desktops, **Share** stays beside **Save**. **Up next** appears beside Affinity Loop only while the loop is active. **More (⋯)** groups album details and casting. On phones it also includes lyrics, volume and available video and service links. Tap outside the menu or press Escape to dismiss it.
 
 ## Listen to an imported playlist
 
@@ -15,7 +15,7 @@ For HDMI or screen mirroring, open **More options → View → Cast screen → E
 TV view follows the current tab. During idle playback the map controls hide. Move the pointer or press an arrow key to bring them back. To control the music from another device, pair by code.
 
 1. Connect both devices to the same Wi-Fi network and open [sonexo.app/tv](https://www.sonexo.app/tv) on the TV.
-2. On your phone or computer, choose **More options → View → Cast screen** or select **More (⋯) → Cast** in the mobile player. Under **Sonexo on TV**, enter the ten digits and select **Pair TV**.
+2. On your phone or computer, choose **More options → View → Cast screen** or select **More (⋯) → Cast** in the player. Under **Sonexo on TV**, enter the ten digits and select **Pair TV**.
 3. Pairing displays the map, artwork, title, artist and playback progress. Use the arrows on the TV remote to select full screen or disconnect, then press OK. Compatibility mode refreshes the map every few seconds over an encrypted channel.
 4. For My Orbit, playlists or the entire interface, choose **Show entire tab** when the direct connection and browser support it. Select the current tab. Include tab audio and enable sound on the TV if needed.
 5. Return to the TV map to stop capture or disconnect to end the session.

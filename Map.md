@@ -44,8 +44,9 @@ The camera moves out until halfway and returns by the end. Expansion measures ph
 
 - `requestAnimationFrame` batches camera events. Panning reuses curves. Fast pinches can transform the group until the final projection is ready.
 - Beams reuse up to six elements on desktop, four on mobile and three on constrained devices or dense maps. Covers and links share coordinates.
-- The 2D and 3D maps target 60 fps on phones and desktops, including during video playback. Data saver limits automatic camera motion to 30 fps.
-- Adaptive resolution adjusts the rotating map in four steps. Sustained rates above 50 fps sharpen links and increase 3D guide detail, even on phones. Song maps can reach native screen density up to 12 million canvas pixels and 6,144 pixels per side. Slower devices reduce detail first. Text, controls and covers keep their resolution.
+- The 2D and 3D maps and their beams follow the browser’s refresh rate, including during video playback. They can exceed 60 fps on compatible displays. Data saver limits automatic camera motion to 30 fps.
+- The 3D guide follows a smooth curve between covers at different distances from the center, including where the ring closes.
+- Adaptive resolution adjusts the rotating map in four steps. When the device has enough time between frames, Sonexo sharpens links and adds detail to 3D guides. The threshold starts at 50 fps and rises to 60 fps on faster devices. Song maps can reach native screen density up to 12 million canvas pixels and 6,144 pixels per side. Slower devices reduce detail first. Text, controls and covers keep their resolution.
 - On large displays and devices that struggle to draw the map, the nebula and distant stars stay still while the planets and beams keep moving. The map also pauses its light animation during trips to and from My Orbit.
 - On browsers that report interaction timing, a slow tap or keystroke during rotation lowers detail for a few seconds to keep controls responsive.
 - Hidden tabs suspend animation. Playback follows provider rules. To investigate heat, compare the same map with reduced motion and video off.

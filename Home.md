@@ -23,6 +23,14 @@ Sonexo turns a song into a map of recommendations. Pick a cover, play the track 
 | [Development and testing](https://github.com/sr3m/sonexo/wiki/Development) | Setup, optional services, regression tests and versioning |
 | [API and troubleshooting](https://github.com/sr3m/sonexo/wiki/API) | HTTP contracts, errors and local checks |
 
+## December 19, 2026
+
+### Sonexo 1.1.7 · Smoother orbits and adaptive resolution
+
+The [map](https://github.com/sr3m/sonexo/wiki/Map) now draws smoother 3D guides between covers. Animations can exceed 60 fps on compatible screens. The map and [My Orbit](https://github.com/sr3m/sonexo/wiki/My-Orbit) adjust detail as the device load changes.
+
+[Release notes](https://github.com/sr3m/sonexo/releases/tag/v1.1.7) · [Source revision](https://github.com/sr3m/sonexo/commit/e24d722d9300763cc2db8078de4fb5d66b8a12b0)
+
 ## December 16, 2026
 
 ### Sonexo 1.1.6 · Player controls and Affinity Loop

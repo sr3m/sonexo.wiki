@@ -11,7 +11,7 @@ npm ci
 npm run dev
 ~~~
 
-Open [127.0.0.1:3000](http://127.0.0.1:3000). Reload for client edits. Restart for server or build changes. In-memory test accounts and local links last until restart. The bundled catalog supports map and comparison tests. External sources and audio require connectivity.
+Open the URL printed by `npm run dev`. It uses the first free port from 3000 through 3010 unless you set `PORT`. Reload for client edits. Restart for server or build changes. In-memory test accounts and local links last until restart. The bundled catalog supports map and comparison tests. External sources and audio require connectivity.
 
 Run `npm test` and `npm run build` in a second terminal at the repository root. Stop development before starting `npm start` on the same port.
 

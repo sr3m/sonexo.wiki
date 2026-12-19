@@ -87,7 +87,7 @@ Choose **Adjust affinity → Different artist** and apply the change to skip the
 
 ## Affinity Loop transitions
 
-With compatible previews and data saver off, Sonexo prepares the next track six seconds from the end. The final three seconds use an equal-power crossfade once the next output starts. Cover motion follows playback when pausing or seeking. While the map turns, the incoming cover follows the same animation clock. With the camera still, Sonexo interpolates between player updates at up to 60 fps on phones and desktops.
+With compatible previews and data saver off, Sonexo prepares the next track six seconds from the end. The final three seconds use an equal-power crossfade once the next output starts. Cover motion follows playback when pausing or seeking. While the map turns, the incoming cover follows the same animation clock. With the camera still, Sonexo interpolates between player updates at the browser’s refresh rate. This allows smoother motion above 60 Hz without changing song timing.
 
 Devices that restrict software volume or simultaneous outputs reuse one output and may pause briefly. Apple Music, Spotify and YouTube switch sequentially. Loop may try another candidate after a failure.
 

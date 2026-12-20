@@ -74,10 +74,10 @@ Open **Lyrics** and resize the reader alongside the video. For mismatched live v
 
 ## YouTube on iPhone and iPad
 
-1. Start the video and open **Picture-in-Picture → Full screen**. The viewer may reload at the current second and need another tap.
-2. Use system PiP if available. The browser, video and account determine support. A tab change can pause the embed until you return.
-3. If the control is missing, continue in YouTube at the current position. Background music depends on the service and plan.
-4. Close full screen and return to embedded video from the PiP menu.
+1. Start the video and choose **Picture-in-Picture → Open in full screen**. Tap Play if needed.
+2. Use the [system PiP button](https://support.apple.com/guide/iphone/iphcc3587b5d/ios) if available. Wait for the floating window before switching apps.
+3. If the window closes or pauses when you launch Sonexo from the Home Screen, try the same video in Safari. [WebKit can limit PiP in installed web apps](https://bugs.webkit.org/show_bug.cgi?id=303885).
+4. **Continue on YouTube** sends the video and its current position to YouTube. This option appears first in the Home Screen app. Music in PiP in the YouTube app requires [YouTube Premium](https://support.google.com/youtube/answer/7552722?co=GENIE.Platform%3DiOS&hl=en).
 
 ## Change the next suggestion
 
@@ -95,7 +95,7 @@ Devices that restrict software volume or simultaneous outputs reuse one output a
 
 ### Source code
 
-[floating-video.js](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/features/player/floating-video.js) · [picture-in-picture.js](https://github.com/sr3m/sonexo/blob/cddb81d6e79c14c75218eaf9bb2250aa565e1406/src/features/player/picture-in-picture.js) · [lyric-reader.js](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/features/player/lyric-reader.js) · [audio-session.js](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/features/player/audio-session.js) · [youtube-playback.js](https://github.com/sr3m/sonexo/blob/cddb81d6e79c14c75218eaf9bb2250aa565e1406/src/services/youtube-playback.js) · [transport-dock.css](https://github.com/sr3m/sonexo/blob/cddb81d6e79c14c75218eaf9bb2250aa565e1406/src/features/player/transport-dock.css)
+[floating-video.js](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/features/player/floating-video.js) · [picture-in-picture.js](https://github.com/sr3m/sonexo/blob/3c4cea6d01f4bffd786aa5460069866c9367667a/src/features/player/picture-in-picture.js) · [lyric-reader.js](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/features/player/lyric-reader.js) · [audio-session.js](https://github.com/sr3m/sonexo/blob/9c2d868df1ca43be700e64600ec4fbf0b1baab17/src/features/player/audio-session.js) · [youtube-playback.js](https://github.com/sr3m/sonexo/blob/3c4cea6d01f4bffd786aa5460069866c9367667a/src/services/youtube-playback.js) · [transport-dock.css](https://github.com/sr3m/sonexo/blob/cddb81d6e79c14c75218eaf9bb2250aa565e1406/src/features/player/transport-dock.css)
 
 ---
 

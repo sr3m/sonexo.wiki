@@ -34,6 +34,18 @@ These application routes work with the local server in [Development and testing]
 | [/api/profile](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/profile.js) | Same-origin POST with JSON | Providers, registration, sessions, preferences and private activity. |
 | [/api/auth](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/auth.js) | Identity callback | Handles sign-in or linking. Match the registered return URL. |
 
+## Sonexo Native
+
+On www.sonexo.app, the [desktop API](https://github.com/sr3m/sonexo/blob/main/docs/README.md#sonexo-native) supports read-only music imports after explicit approval from a profile with Google sign-in. A grant lasts 15 minutes. Imported copies remain on the device after access expires. The local browser preview described in [Development](https://github.com/sr3m/sonexo/wiki/Development) receives only the confirmed display name.
+
+| Route | Purpose |
+|---|---|
+| GET `/api/desktop/config` | Read protocol version and scope. |
+| GET and POST `/api/desktop/authorize` | Review and accept or decline the request. |
+| POST `/api/desktop/token` | Exchange the approved code for a short-lived grant. |
+| GET `/api/desktop/orbit` | Read My Orbit, likes, counts, saved songs, albums and playlists. |
+| POST `/api/desktop/revoke` | End read access. |
+
 ## Local read examples
 
 ```bash

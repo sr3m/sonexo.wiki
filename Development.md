@@ -13,7 +13,11 @@ npm run dev
 
 Open the URL printed by `npm run dev`. It uses the first free port from 3000 through 3010 unless you set `PORT`. Reload for client edits. Restart for server or build changes. In-memory test accounts and local links last until restart. The bundled catalog supports map and comparison tests. External sources and audio require connectivity.
 
+Use `npm run dev:production` for a minified local preview on [127.0.0.1:3200](http://127.0.0.1:3200/#profile). Confirm your profile name once on www.sonexo.app. The website keeps your session and data. The local library and My Orbit start empty, stay in that tab and clear on local sign-out. See [local name confirmation](https://github.com/sr3m/sonexo/blob/main/docs/README.md#local-name-confirmation).
+
 Run `npm test` and `npm run build` in a second terminal at the repository root. Stop development before starting `npm start` on the same port.
+
+Vercel uses `npm ci` and removes the unsupported `cache-dir` setting before npm runs. Sonexo approves the install script for one exact version of esbuild. When upgrading it, review the new script and update the approval as described in the [development guide](https://github.com/sr3m/sonexo/blob/main/docs/README.md#server-and-tests).
 
 ## Find the relevant code
 

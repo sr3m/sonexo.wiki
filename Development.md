@@ -19,6 +19,22 @@ Run `npm test` and `npm run build` in a second terminal at the repository root. 
 
 Vercel uses `npm ci` and removes the unsupported `cache-dir` setting before npm runs. Sonexo approves the install script for one exact version of esbuild. When upgrading it, review the new script and update the approval as described in the [development guide](https://github.com/sr3m/sonexo/blob/main/docs/README.md#server-and-tests).
 
+## iOS and iPadOS
+
+Open [Sonexo.xcodeproj](https://github.com/sr3m/sonexo/tree/main/ios/Sonexo.xcodeproj) with Xcode 16 or newer. Run the Sonexo scheme on iPhone or iPad with iOS or iPadOS 17 or newer. Choose your signing team for physical devices. The app loads the live Sonexo map. Its native catalog ships with the app and can be searched offline. To test that path in Debug, add `-SonexoShortcut catalog` to the launch arguments.
+
+Use **⌘F** for search, **⌘O** for My Orbit and **⌘L** for the catalog. Check layout during rotation, the native share sheet on iPad and recovery after a lost connection. See [mobile setup and automated checks](https://github.com/sr3m/sonexo/blob/main/docs/README.md#ios-and-ipados).
+
+Choose **More options → Share Sonexo web** or touch and hold the app icon after the first launch. The share sheet sends only the public homepage. Use `-SonexoShortcut share` in Debug to test the shortcut. The native offline catalog requires an Xcode build or a TestFlight invite.
+
+Native build 7 includes the WebKit PiP event relay. Test two consecutive song changes with the floating video visible after leaving Sonexo. Verify a manual pause, the end of an album and the continuous playback switch for a single song.
+
+Test **⋯ → Background play** with an active YouTube video and an installed destination app. Check the selected video and timestamp, cancellation, missing apps and returning without overlapping audio. The [iOS player handoff](https://github.com/sr3m/sonexo/wiki/Playback#youtube-on-iphone-and-ipad) uses a universal link. The official YouTube app handles background playback under the listener’s plan.
+
+Use `node scripts/ios-icon.mjs --check` to verify the app icon against the Apple touch icon and the launch mark against the brand squircle. Run the same command without `--check` to rebuild both assets. iOS masks the app icon. The launch mark has transparent corners. The Android maskable artwork has its own margins.
+
+When the app opens directly into the map, SwiftUI draws the My Orbit spiral galaxy behind the squircle during the initial load. Check both orientations, Reduce Motion and the transition into the map. **Offline catalog** hides the galaxy while the sheet is open. Confirm it stays off during errors, **Retry**, later navigations and direct catalog or share shortcuts.
+
 ## Find the relevant code
 
 | Change | Start here | Verify |

@@ -13,6 +13,10 @@ If you already have a Sonexo username, **sign in with it first**. Creating a sep
 
 Existing profiles stay separate. Account deletion still uses the original method. Local passwords are 12–128 characters long. There is no local email recovery, so use a password manager.
 
+## Sign in on iPhone and iPad
+
+The [Xcode app](https://github.com/sr3m/sonexo/wiki/Development#ios-and-ipados) keeps a separate session from Safari. Enter your Sonexo username and password in **My profile**. If you normally use a provider, sign in to the same profile in your browser and select **My library → Sign-in methods → Add username and password**. Use those credentials in the app. You can keep the original provider and the same library.
+
 ## Understand permissions
 
 Open **More options → Playback → Spotify** or **My library → Music services**. If you see **Link to my profile**, authorize your Spotify Premium account. Sonexo returns to your selection. Press **Play** if your browser asks for a gesture. In a new tab or on another device, sign in to the same Sonexo profile and choose **Spotify** to use the saved connection.

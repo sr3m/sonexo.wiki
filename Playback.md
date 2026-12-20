@@ -74,10 +74,18 @@ Open **Lyrics** and resize the reader alongside the video. For mismatched live v
 
 ## YouTube on iPhone and iPad
 
+In the native Sonexo app, start a YouTube song and choose **⋯ → Background play** in the player. Choose YouTube or YouTube Music before switching apps or locking the screen. Sonexo pauses its player and passes the video and current second to the selected app. That app controls seeking and requires [Premium with background playback enabled](https://support.google.com/youtube/answer/6308116?co=GENIE.Platform%3DiOS&hl=en) for background music. The Sonexo queue stays in Sonexo. If the selected app cannot open the link, you can return to Sonexo and press Play.
+
+For a floating video, use Picture-in-Picture where supported.
+
 1. Start the video and choose **Picture-in-Picture → Open in full screen**. Tap Play if needed.
 2. Use the [system PiP button](https://support.apple.com/guide/iphone/iphcc3587b5d/ios) if available. Wait for the floating window before switching apps.
 3. If the window closes or pauses when you launch Sonexo from the Home Screen, try the same video in Safari. [WebKit can limit PiP in installed web apps](https://bugs.webkit.org/show_bug.cgi?id=303885).
 4. **Continue on YouTube** sends the video and its current position to YouTube. This option appears first in the Home Screen app. Music in PiP in the YouTube app requires [YouTube Premium](https://support.google.com/youtube/answer/7552722?co=GENIE.Platform%3DiOS&hl=en).
+
+While the PiP window stays visible, Sonexo uses the same player for the next song in an album, playlist or Affinity Loop. For a single song, turn on **YouTube autoplay** and **Continuous playback** under **More options → Playback**. When Sonexo detects iOS PiP, it can follow the song with a related track. Closing the window stops these suggestions. An album or playlist still ends on its last track.
+
+The system may close the floating window when YouTube switches videos, even if the next song starts. To bring the window back, return to Sonexo and tap the system PiP button again if available.
 
 ## Change the next suggestion
 

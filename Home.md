@@ -14,6 +14,7 @@ Sonexo turns a song into a map of recommendations. Pick a cover, play the track 
 | Guide | What you can learn |
 |---|---|
 | [Explore the catalog](https://github.com/sr3m/sonexo/wiki/Explore) | Search, charts, the Top 10 and external catalogs |
+| [iPhone and iPad app](https://github.com/sr3m/sonexo/wiki/Development#ios-and-ipados) | Run Sonexo in Xcode and browse the catalog offline |
 | [Affinity and Loop](https://github.com/sr3m/sonexo/wiki/Affinity) | Scores, stars, comparisons and avoiding repeats |
 | [My Orbit](https://github.com/sr3m/sonexo/wiki/My-Orbit) | Your musical gravity, personal ranking and listening routes |
 | [Accounts and sync](https://github.com/sr3m/sonexo/wiki/Accounts) | Linking Google while keeping your original login and resolving conflicts |

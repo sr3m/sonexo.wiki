@@ -27,6 +27,8 @@ Use **⌘F** for search, **⌘O** for My Orbit and **⌘L** for the catalog. Che
 
 Choose **More options → Share Sonexo web** or touch and hold the app icon after the first launch. The share sheet sends only the public homepage. Use `-SonexoShortcut share` in Debug to test the shortcut. The native offline catalog requires an Xcode build or a TestFlight invite.
 
+Build 8 adds [provider sign-in](https://github.com/sr3m/sonexo/wiki/Accounts#sign-in-on-iphone-and-ipad) through the system browser. Cancel once, then sign in with an existing test account. Check a saved song after returning to the app and after relaunch. Verify that signing out in the app leaves the browser session intact.
+
 Native build 7 includes the WebKit PiP event relay. Test two consecutive song changes with the floating video visible after leaving Sonexo. Verify a manual pause, the end of an album and the continuous playback switch for a single song.
 
 Test **⋯ → Background play** with an active YouTube video and an installed destination app. Check the selected video and timestamp, cancellation, missing apps and returning without overlapping audio. The [iOS player handoff](https://github.com/sr3m/sonexo/wiki/Playback#youtube-on-iphone-and-ipad) uses a universal link. The official YouTube app handles background playback under the listener’s plan.

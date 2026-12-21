@@ -15,7 +15,13 @@ Existing profiles stay separate. Account deletion still uses the original method
 
 ## Sign in on iPhone and iPad
 
-The [Xcode app](https://github.com/sr3m/sonexo/wiki/Development#ios-and-ipados) keeps a separate session from Safari. Enter your Sonexo username and password in **My profile**. If you normally use a provider, sign in to the same profile in your browser and select **My library → Sign-in methods → Add username and password**. Use those credentials in the app. You can keep the original provider and the same library.
+If the [native app](https://github.com/sr3m/sonexo/wiki/Development#ios-and-ipados) asks you to add a username and password in a browser, update to build 8 or later. You can use your existing Google or GitHub sign-in.
+
+1. Open **My profile → Continue with Google or GitHub**.
+2. Choose the same provider and account you use for Sonexo on the web. Complete any checks in the system browser.
+3. When the sheet closes, check **My library** and **My Orbit** in the app. If you canceled or the request expired, start again from **My profile**.
+
+The app and Safari keep separate sessions. You can also enter your Sonexo username and password directly in **My profile** if you already have them. To link another sign-in method, confirm account deletion through a provider or connect Spotify, open your existing profile in the browser.
 
 ## Understand permissions
 
@@ -26,7 +32,7 @@ Open **More options → Playback → Spotify** or **My library → Music service
 | Action | Provider | Access |
 |---|---|---|
 | Username sign-in | Sonexo | Session and private library |
-| Google or Apple sign-in | Identity provider and Sonexo | Corresponding profile when enabled |
+| Google, GitHub or Apple sign-in | Identity provider and Sonexo | Corresponding profile when enabled |
 | MusicKit or Spotify playback | Music service | Playback authorization and applicable subscription |
 | Private YouTube playlist | Google | Write permission requested at export |
 

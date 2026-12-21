@@ -32,7 +32,8 @@ These application routes work with the local server in [Development and testing]
 | GET or HEAD `/g…` | Public galaxy page | HTML includes the song title, artist and [link preview metadata](https://github.com/sr3m/sonexo/blob/main/docs/README.md#link-previews) before JavaScript runs. |
 | GET or HEAD `/g…/preview.jpg` | First-orbit snapshot | A 1200 × 760 JPEG. Missing covers use color gradients with a shorter cache lifetime. |
 | [/api/profile](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/profile.js) | Same-origin POST with JSON | Providers, registration, sessions, preferences and private activity. |
-| [/api/auth](https://github.com/sr3m/sonexo/blob/f9d182a813dc62c33680e390d13d552ada50f731/api/auth.js) | Identity callback | Handles sign-in or linking. Match the registered return URL. |
+| [/api/auth](https://github.com/sr3m/sonexo/blob/main/api/auth.js) | Identity callback or GET with `mobile` challenge and `lang` | Handles sign-in or linking. A mobile sign-in request opens the provider chooser. |
+| POST [/api/profile](https://github.com/sr3m/sonexo/blob/main/server/profiles.js) | Same-origin JSON with action `mobileRedeem`, code and verifier | Sets an HttpOnly session cookie for the [iPhone or iPad app](https://github.com/sr3m/sonexo/blob/main/docs/README.md#sign-in-on-iphone-and-ipad). The code expires after 90 seconds and works once. |
 
 ## Sonexo Native
 

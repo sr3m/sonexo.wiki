@@ -4,6 +4,14 @@
 
 On phones, Explore and Like sit just to the left of Play when available. The mobile bar hides Volume and Close. The YouTube tile keeps its sound control. On desktop, Like, Volume and Close stay together on the right. The YouTube tile has equal top, bottom and left margins. On phones and desktops, **Share** stays beside **Save**. **Up next** appears beside Affinity Loop only while the loop is active. **More (⋯)** groups album details and casting. On phones it also includes lyrics and available video and service links. Tap outside the menu or press Escape to dismiss it.
 
+## External playback controls
+
+Use **Previous** and **Next** on supported Now Playing screens to move through the Sonexo queue. With Affinity Loop on, Next follows the same suggestions as the in-app player.
+
+For embedded YouTube playback on iPhone and iPad, rebuild and install the [iOS app](https://github.com/sr3m/sonexo/tree/db3b8d32aa4950ec23b7eb088f0e618bfa05e3fe/ios) from this release. The system and provider decide which controls appear. Apps opened outside Sonexo manage their own playback.
+
+To check CarPlay or the lock screen, start in the middle of a three-song queue. Press Next once and then Previous. The player should return to the original song. If only ten-second jumps appear, check that playback is still inside Sonexo and that you installed the rebuilt iOS app.
+
 ## Listen to an imported playlist
 
 **In order** keeps the first occurrence of each recording. The affinity route reorders those tracks. **Affinity Loop** can follow recommendations beyond the list. For YouTube, a manual choice takes priority over the imported video ID. If embedding is restricted, try **Change video**.

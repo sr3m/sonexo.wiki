@@ -4,6 +4,16 @@
 
 On phones, Explore and Like sit just to the left of Play when available. The mobile bar hides Volume and Close. The YouTube tile keeps its sound control. On desktop, Like, Volume and Close stay together on the right. The YouTube tile has equal top, bottom and left margins. On phones and desktops, **Share** stays beside **Save**. **Up next** appears beside Affinity Loop only while the loop is active. **More (⋯)** groups album details and casting. On phones it also includes lyrics and available video and service links. Tap outside the menu or press Escape to dismiss it.
 
+## Normalize volume
+
+Open **More → Playback → Normalize volume**. **Normal** is on by default. Choose **Quiet** for a lower level, **Loud** for a higher one, or **Off** to use the original level.
+
+- **Live measurement** appears when Sonexo can measure a streaming preview on your device. The targets are −18, −14 and −11 LUFS. The actual level can be lower to protect peaks.
+- **Estimated level** appears when a service only provides volume controls. While a track is playing, use **−** or **+** next to **This track** to adjust it by 1 dB. After three different tracks on the same service, Sonexo uses the median of recent corrections for other tracks there. The regular volume slider and the phone buttons do not train the estimate.
+- If the service or device controls the volume, use its own controls. Apps opened outside Sonexo manage their own levels.
+
+Corrections stay in this browser or app on this device. **Clear learned levels** removes those corrections. Sonexo never needs microphone access for this feature.
+
 ## External playback controls
 
 Use **Previous** and **Next** on supported Now Playing screens to move through the Sonexo queue. With Affinity Loop on, Next follows the same suggestions as the in-app player.

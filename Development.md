@@ -75,6 +75,10 @@ Keep secrets out of source, bundles and issue screenshots. Rebuild when client I
 
 Count one change across its commits, tests and documentation. Update both READMEs and affected wiki pages. Verify tests and build, then tag the deployed commit when the number changes. Preserve old tags and link the release from Home. See [release procedure](https://github.com/sr3m/sonexo/blob/main/docs/README.md#versioning) and [Performance measurements](https://github.com/sr3m/sonexo/blob/main/docs/README.md#performance-measurements).
 
+## Sync local copies
+
+After deployment, [update the local application and wiki](https://github.com/sr3m/sonexo/blob/main/docs/README.md#sync-local-copies). Check the remote, branch and working tree in each clone. Use a fast-forward update on `main` for Sonexo and `master` for the wiki. Stop if there are local edits or divergent commits. Compare the application commit with the [live build](https://www.sonexo.app/version.json) and the wiki commit with its own remote.
+
 ## Playlist and TV regression tests
 
 [search.js](https://github.com/sr3m/sonexo/blob/main/src/features/search/search.js) parses URLs and drops stale responses. [youtube.js](https://github.com/sr3m/sonexo/blob/main/api/youtube.js) uses the server key or public fallbacks. Export OAuth is independent. [orbit.js](https://github.com/sr3m/sonexo/blob/main/src/features/account/orbit.js) isolates temporary lists from profiles. The [orbit engine](https://github.com/sr3m/sonexo/blob/main/src/core/orbit.js) excludes planets from recommendations. [orbit-catalog.js](https://github.com/sr3m/sonexo/blob/main/src/features/account/orbit-catalog.js) enriches genre by artist and title. Imported video IDs belong to track copies and manual choices take priority. Reload skips temporary lists.

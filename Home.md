@@ -24,6 +24,14 @@ Sonexo turns a song into a map of recommendations. Pick a cover, play the track 
 | [Development and testing](https://github.com/sr3m/sonexo/wiki/Development) | Setup, optional services, regression tests and versioning |
 | [API and troubleshooting](https://github.com/sr3m/sonexo/wiki/API) | HTTP contracts, errors and local checks |
 
+## December 21, 2026
+
+### Sonexo 1.1.8 · External playback controls
+
+Use Previous and Next on supported [Now Playing screens](https://github.com/sr3m/sonexo/wiki/Playback#external-playback-controls) to change songs in the Sonexo queue.
+
+[Release notes](https://github.com/sr3m/sonexo/releases/tag/v1.1.8) · [Source revision](https://github.com/sr3m/sonexo/commit/db3b8d32aa4950ec23b7eb088f0e618bfa05e3fe)
+
 ## December 19, 2026
 
 ### Sonexo 1.1.7 · Smoother orbits and adaptive resolution

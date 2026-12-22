@@ -6,7 +6,7 @@ On phones, Explore and Like sit just to the left of Play when available. The mob
 
 ## Normalize volume
 
-Open **More → Playback → Normalize volume**. **Normal** is on by default. Choose **Quiet** for a lower level, **Loud** for a higher one, or **Off** to use the original level.
+Open **Playback → Normalize volume**. On mobile, open **More options** first. The in-app guide under **How Sonexo works → Normalize volume** explains what to do if one song sounds louder than the rest. **Normal** is on by default. Choose **Quiet** for a lower level, **Loud** for a higher one, or **Off** to use the original level.
 
 - **Live measurement** appears when Sonexo can measure a streaming preview on your device. The targets are −18, −14 and −11 LUFS. The actual level can be lower to protect peaks.
 - **Estimated level** appears when a service only provides volume controls. While a track is playing, use **−** or **+** next to **This track** to adjust it by 1 dB. After three different tracks on the same service, Sonexo uses the median of recent corrections for other tracks there. The regular volume slider and the phone buttons do not train the estimate.

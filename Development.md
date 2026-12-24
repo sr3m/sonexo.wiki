@@ -19,6 +19,8 @@ Run `npm test` and `npm run build` in a second terminal at the repository root. 
 
 Vercel uses `npm ci` and removes the unsupported `cache-dir` setting before npm runs. Sonexo approves the install script for one exact version of esbuild. When upgrading it, review the new script and update the approval as described in the [development guide](https://github.com/sr3m/sonexo/blob/main/docs/README.md#server-and-tests).
 
+The toolbar icons ship in the page. On a fresh guest visit, the browser can load one chart cover early. A signed-in visit starts one profile read instead. Search reuses unchanged rows, and a malformed saved entry can be skipped during recovery. Help and the story editor load separately on first use. [Startup and search](https://github.com/sr3m/sonexo/blob/main/docs/README.md#startup-and-search)
+
 ## iOS and iPadOS
 
 Open [Sonexo.xcodeproj](https://github.com/sr3m/sonexo/tree/main/ios/Sonexo.xcodeproj) with Xcode 16 or newer. Run the Sonexo scheme on iPhone or iPad with iOS or iPadOS 17 or newer. Choose your signing team for physical devices. The app loads the live Sonexo map. Its native catalog ships with the app and can be searched offline. To test that path in Debug, add `-SonexoShortcut catalog` to the launch arguments.
@@ -106,7 +108,7 @@ Check order, planets, moons, partial lists, return from Explore and closing with
 2. Compare missing and measured-zero signals. Switch genres during loading.
 3. Check a preview, transition, unavailable track and tab return. Repeat with the mobile keyboard and video open.
 4. Use test profiles for linking and concurrent saves. Open a public map signed out. Keep credentials and private links out of reports.
-5. Run `npx playwright install chromium` once and `npm run perf` before release. Inspect the [performance budgets](https://github.com/sr3m/sonexo/blob/main/docs/README.md#speed-insights). After deployment compare the production P75 Real Experience Score against the **above 90** target for desktop and mobile separately, using matching time windows.
+5. Run `npx playwright install chromium` once and `npm run perf` before release. Inspect the [performance budgets](https://github.com/sr3m/sonexo/blob/main/docs/README.md#speed-insights). Check all three layouts, including the touch tablet at 820 × 1180. Test a signed-in return separately and close Help while the module is loading. After deployment compare the production P75 Real Experience Score against the **above 95** target for desktop and mobile separately, using matching time windows.
 6. Web Analytics and Speed Insights apply to the production HTTPS home page. Development, previews, parameters, fragments and galaxy links are excluded. Check GPC and DNT preferences.
 
 [API and troubleshooting](https://github.com/sr3m/sonexo/wiki/API) · [Scripts and dependencies](https://github.com/sr3m/sonexo/blob/534c0835cb661aa2c2a669e4b26d01c34022e06d/package.json) · [Vercel configuration](https://github.com/sr3m/sonexo/blob/534c0835cb661aa2c2a669e4b26d01c34022e06d/vercel.json) · [Code index](https://github.com/sr3m/sonexo/blob/main/docs/README.md#code-index)

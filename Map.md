@@ -61,7 +61,7 @@ Test one track in both orientations. Open lyrics, expand video and return to the
 
 ### What changes as the sky turns
 
-In 2D and 3D, Sonexo can reuse a sky image while star displacement stays below one pixel. Links, beams and covers continue moving. A theme change, resize or incoming nebula refreshes the sky. Without an auxiliary canvas, drawing happens directly.
+In 2D and 3D, Sonexo can reuse a sky image while star displacement stays below one pixel. Up to 1,650,000 canvas pixels, the sky can stay on its own layer beneath the moving links. During rotation, links and beams share the same curve coordinates. Manual control restores the latest SVG paths. Links, beams and covers continue moving. A theme change, resize or incoming nebula refreshes the sky. Without an auxiliary canvas, drawing happens directly.
 
 My Orbit suspends cover interpolation behind it while audio and fades continue. On return the map catches up. Closing detaches six Sun textures so the browser can release moons and controls.
 

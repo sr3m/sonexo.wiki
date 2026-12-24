@@ -36,7 +36,7 @@ The server receives the list ID. Importing requires no YouTube write permission.
 | Personal ranking | Tap the heart | Updates My Orbit |
 | Similar songs | Open Similar playlist | Up to 15 related tracks |
 | Recent session | Create a recently played list | 5, 10, 20 or 50 distinct tracks in playback order when available |
-| Map | Share, name and save the galaxy | A thumbnail under Saved. Use the pencil to rename it. |
+| Map | Select the bookmark, choose **Save galaxy** and confirm its name | A thumbnail under Saved. Use the pencil to rename it. |
 
 Similar playlists start with first-level links and fill from the catalog. They exclude the starting album and repeated versions. Each score uses the original reference and current settings. Older rows without a reference may lack data. Remove tracks, rename the mix or play similar songs. The browser retains the latest mix under Saved.
 

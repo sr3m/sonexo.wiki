@@ -24,6 +24,14 @@ Sonexo turns a song into a map of recommendations. Pick a cover, play the track 
 | [Development and testing](https://github.com/sr3m/sonexo/wiki/Development) | Setup, optional services, regression tests and versioning |
 | [API and troubleshooting](https://github.com/sr3m/sonexo/wiki/API) | HTTP contracts, errors and local checks |
 
+## December 24, 2026
+
+### Sonexo 1.1.9 · Centered lyrics and galaxy bookmarks
+
+[Lyrics](https://github.com/sr3m/sonexo/wiki/Playback#video-artwork-and-lyrics) open just above the desktop player, even with a docked video. Drag the title bar to move the reader. Close and reopen it to restore its position and size. Use the bookmark beside **Share** to [save or update a galaxy](https://github.com/sr3m/sonexo/wiki/Playlists).
+
+[Release notes](https://github.com/sr3m/sonexo/releases/tag/v1.1.9) · [Source revision](https://github.com/sr3m/sonexo/commit/d9cdf87866e56f993371a1e67c65e93a47a9e842)
+
 ## December 21, 2026
 
 ### Sonexo 1.1.8 · External playback controls

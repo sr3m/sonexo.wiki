@@ -6,7 +6,9 @@ On phones, Explore and Like sit just to the left of Play when available. The mob
 
 ## Share from the player
 
-On larger web screens, **Share** opens a menu above the button. Check the song and artist, then copy the link, prepare a YouTube queue or choose **Social image or video**. Expand **Save galaxy** to name the map. Press Escape, click outside or click **Share** again to close the menu.
+On larger web screens, **Share** opens a menu above the button. Check the song and artist, then copy the link, prepare a YouTube queue or choose **Social image or video**. **View my galaxies** opens your library. Press Escape, click outside or click **Share** again to close the menu.
+
+To name and save the map, select the bookmark beside **Share** and choose **Save galaxy**. For a map you already saved, choose **Update galaxy**.
 
 ## Normalize volume
 
@@ -100,9 +102,11 @@ Choose **Playback → External links and accounts → Open in YouTube Music** to
 
 On desktop, the video sits on the left of the player. Detach it to move it within the tab. Docking reuses the same viewer. With Apple Music, linked Spotify or SoundCloud, the cover spans the full height of the controls. On narrow screens, the title and progress bar get their own row.
 
-Open **Lyrics** while playing a full track on YouTube, Apple Music or SoundCloud. When LRCLIB supplies timestamps, the current line grows slightly and lights up in the app’s accent color. The highlight follows individual words when they have timestamps. With line timings alone, it moves evenly across the line. With reduced motion enabled, the line stays highlighted and the reader underlines the current word when it has a timestamp.
+Open **Lyrics** while playing a full track on YouTube, Apple Music or SoundCloud. When LRCLIB supplies timestamps, the current line grows slightly and lights up in a lighter shade of the app’s accent color. Lines farther from the center gradually fade and blur. The highlight follows individual words when they have timestamps. With line timings alone, the line lights up briefly at the start and then stays bright. With reduced motion enabled, the reader highlights the line and underlines the current word when it has a timestamp.
 
-Pause to hold your place or move the playback slider to jump to another verse. Scroll to read ahead, then tap **Follow** to return to the current line.
+The words start directly below the **Lyrics** heading. Use the main player to check the song title, pause, resume or jump to another verse. Scroll to read ahead with all the lines in focus, then tap **Follow** to return to the current line.
+
+On desktop, lyrics open centered just above the player with or without a docked video. When you detach the video, the lyrics stay below it. Clicking the reader leaves it in place. Drag the title bar to move it or a lower corner to resize it. Your adjustments last through track changes. Close and reopen the reader or double-click either lower corner to restore the default size and position.
 
 Lyrics stay in plain text when timings are missing or the player only has an Apple preview. A video with an extra introduction can shift the timing. Use **Change video** to try another recording. You can resize the reader alongside the video. If software volume has no effect, use the phone buttons. Tap the viewer if autoplay is blocked.
 

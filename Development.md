@@ -25,6 +25,8 @@ Open [Sonexo.xcodeproj](https://github.com/sr3m/sonexo/tree/main/ios/Sonexo.xcod
 
 Use **⌘F** for search, **⌘O** for My Orbit and **⌘L** for the catalog. Check layout during rotation, the native share sheet on iPad and recovery after a lost connection. See [mobile setup and automated checks](https://github.com/sr3m/sonexo/blob/main/docs/README.md#ios-and-ipados).
 
+Run `npx playwright install chromium firefox webkit` and `node scripts/orbit-motion.mjs` to check the shared renderer with local fixtures. On iPad, open **My Orbit → Discover**, rotate during a pinch and bring up the catalog. Dismiss it, open a planet, then leave and return to Sonexo. Verify that the Sun and moons keep their shape and resume moving. Repeat with Reduce Motion enabled to verify that the view stays still.
+
 In build 9, the catalog and public share shortcuts create the web player only after dismissal on a cold launch. Check that the catalog stays responsive while typing an artist and track together. When opening the map directly, check that search works while artwork is still loading. With the matching web update, open the catalog during playback and check that map motion pauses and resumes without resetting the song. Try Low Power Mode and confirm that decorative effects return when you turn it off.
 
 Choose **More options → Share Sonexo web** or touch and hold the app icon after the first launch. The share sheet sends only the public homepage. Use `-SonexoShortcut share` in Debug to test the shortcut. The native offline catalog requires an Xcode build or a TestFlight invite.

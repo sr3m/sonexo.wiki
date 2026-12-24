@@ -27,6 +27,8 @@ My Orbit and flights follow the browser’s refresh rate and can exceed 60 fps o
 
 With motion enabled, the Sun’s rays start moving when you enter My Orbit and keep moving when you pause the music. Golden pulses travel from the Sun to your planets, including in lightweight mode. Moons orbit their own planet. The camera prioritizes nearby systems to limit drawing work. Pan to explore another region. In both views, the affinity route visits the main tracks and Affinity Loop can move to moons. Only the personal view participates in orbit restoration on reload.
 
+The Sun keeps moving as you zoom out to **Discover** and open a planet. Its center follows your pan. Turn your device or resize the window to see the moons follow the new shape of their orbits. When you return from another app or the offline catalog, the Sun and the moons resume from where they paused.
+
 ## Build your personal map
 
 Select the gold person with an orbit beside the 3D cube on desktop or the three-dot menu on mobile. A short spacecraft flight takes you to your Sun. Tap the Sun to recenter. Close My Orbit to return through a black hole to the same map and zoom. Choose **Skip** or press Escape during either trip to arrive immediately. Reduced motion skips both trips. Exploring a song opens its map directly.

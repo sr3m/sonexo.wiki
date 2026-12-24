@@ -12,6 +12,8 @@ Zoom out to reveal more songs. In smaller catalogs, Sonexo spreads tracks across
 
 The first visit starts in **3D** with rotation enabled. Switch off rotation to pan. Switching to 2D and back preserves that preference. On phones see **More → View** for controls that do not fit in the header.
 
+If a screen rotation, app switch or native sheet interrupts a drag or pinch, the map releases the gesture. You can start a new one as soon as you return. This also works in My Orbit.
+
 | Action | Result |
 |---|---|
 | Tap a neighbor twice | Inspect its card, then recenter without changing scale. |

@@ -2,6 +2,10 @@
 
 **My library → Saved songs** includes both liked and bookmarked songs. A song with both marks appears once and stays until you remove both. Frequent plays alone only qualify a song for My Orbit.
 
+## My Orbit in CarPlay
+
+With an [authorized CarPlay build](https://github.com/sr3m/sonexo/wiki/Playback#carplay) and the matching web update, the **My Orbit** tab shows up to 40 songs in personal ranking order. The Sun and planets appear as still thumbnails. For songs without a public YouTube Music link, Sonexo asks before sending the artist and title to search. Visiting a shared orbit leaves your ranking intact. To keep a local copy between launches, choose **More options → CarPlay → Remember on this iPhone** while parked. Turn the option off to delete that copy.
+
 ## Whose orbit is it?
 
 In **My Orbit**, you are the Sun. Each planet follows its own orbit around you. The name refers to the path **you** travel with your entire system through the musical universe of Sonexo.
@@ -37,6 +41,7 @@ Select the gold person with an orbit beside the 3D cube on desktop or the three-
 2. Liked or saved tracks enter immediately. For signed-in listeners, other tracks enter when the 21st counted play starts. Search selections affect ranking but cannot add a track on their own. Pausing and resuming count as one play.
 3. Switch between Songs, Albums, Artists and Genres without clearing the queue. Saving an album adds the album without liking all its tracks.
 4. Zoom out or choose **Discover**. Small moons appear as points of light. Tap a point to open its song or focus a planet with the keyboard to reveal its moons. The playing song, next track and best matches keep separate controls. Pinch to zoom or drag to explore. Tap a moon to pause the drift and inspect the song, or tap its heart to keep it.
+5. Open a song planet and hover over a moon. Choose **Play** beside the heart to hear that moon’s song without leaving the system. The same button changes to **Pause** during playback. With the keyboard, tab from the moon’s cover to **Play** and press Enter or Space.
 
 ## Artist portraits
 

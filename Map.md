@@ -6,6 +6,10 @@ The **Playlist** Sun marks a temporary list. Each planet represents a recording.
 
 A paired TV shows the desktop map of the selected song or album. For the full orbit use [tab capture or system mirroring](https://github.com/sr3m/sonexo/wiki/Playback#sonexo-on-tv).
 
+## Music maps in CarPlay
+
+In the [CarPlay build](https://github.com/sr3m/sonexo/wiki/Playback#carplay), choose **Maps → Song connections**. Each of the 12 included maps starts with one song and eight neighbors ranked by Sonexo. A highlighted point shows the track's position. You can also browse albums, artists and genres. With the matching web update, **iPhone map** opens songs from the current selection. Choose a song to open it in YouTube Music or start a Sonexo queue. The animated map and camera controls stay on the phone.
+
 ## Move around the map
 
 Zoom out to reveal more songs. In smaller catalogs, Sonexo spreads tracks across layers so the same recording never appears twice in view. If a branch runs out, Sonexo waits for pending results and tries other artists without changing your affinity settings.

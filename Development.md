@@ -41,6 +41,12 @@ Use `node scripts/ios-icon.mjs --check` to verify the app icon against the Apple
 
 When the app opens directly into the map, SwiftUI draws the My Orbit spiral galaxy behind the squircle during the initial load. Check both orientations, Reduce Motion and the transition into the map. **Offline catalog** hides the galaxy while the sheet is open. Confirm it stays off during errors, **Retry**, later navigations and direct catalog or share shortcuts.
 
+## CarPlay development
+
+Build 11 includes the **Sonexo CarPlay** scheme for the existing iPhone app. Use the standard **Sonexo** scheme for automatic signing. For a vehicle, follow [CarPlay setup and tests](https://github.com/sr3m/sonexo/blob/main/docs/README.md#carplay-audio) to configure Apple’s audio entitlement, manual provisioning and MusicKit. Deploy the web bridge to update the current map, My Orbit and upcoming tracks.
+
+Run `node scripts/ios-carplay.mjs` after catalog, YouTube reference or ranking edits. Verify YouTube Music link acceptance and refusal from the car display, including when Sonexo lacks Music access. On an iPhone simulator, add `-SonexoCarPlayPreview maps` to inspect the template data with sample songs. Recheck Now Playing, steering-wheel controls, sign-out and reconnection on a provisioned iPhone.
+
 ## Find the relevant code
 
 | Change | Start here | Verify |

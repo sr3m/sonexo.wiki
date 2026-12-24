@@ -4,6 +4,10 @@
 
 On phones, Explore and Like sit just to the left of Play when available. The mobile bar hides Volume and Close. The YouTube tile keeps its sound control. On desktop, Like, Volume and Close stay together on the right. The YouTube tile has equal top, bottom and left margins. On phones and desktops, **Share** stays beside **Save**. **Up next** appears beside Affinity Loop only while the loop is active. **More (⋯)** groups album details and casting. On phones it also includes lyrics and available video and service links. Tap outside the menu or press Escape to dismiss it.
 
+## Share from the player
+
+On larger web screens, **Share** opens a menu above the button. Check the song and artist, then copy the link, prepare a YouTube queue or choose **Social image or video**. Expand **Save galaxy** to name the map. Press Escape, click outside or click **Share** again to close the menu.
+
 ## Normalize volume
 
 Open **Playback → Normalize volume**. On mobile, open **More options** first. The in-app guide under **How Sonexo works → Normalize volume** explains what to do if one song sounds louder than the rest. **Normal** is on by default. Choose **Quiet** for a lower level, **Loud** for a higher one, or **Off** to use the original level.
@@ -13,6 +17,14 @@ Open **Playback → Normalize volume**. On mobile, open **More options** first. 
 - If the service or device controls the volume, use its own controls. Apps opened outside Sonexo manage their own levels.
 
 Corrections stay in this browser or app on this device. **Clear learned levels** removes those corrections. Sonexo never needs microphone access for this feature.
+
+## CarPlay
+
+The [CarPlay build](https://github.com/sr3m/sonexo/wiki/Development#carplay-development) requires Apple approval for the iPhone app. Open **Sonexo** on the car display and choose a song from **Maps**, **My Orbit** or **Player → From iPhone**. CarPlay asks where to open it. Change the default in **Player → Open with** or **More options → CarPlay** on iPhone.
+
+**Open in YouTube Music** tries to open that song in the [official app](https://support.google.com/youtubemusic/answer/9231765?co=GENIE.Platform%3DiOS&hl=en). Install it and sign in with Premium before driving. YouTube Music controls playback and may require another tap. If Sonexo lacks an exact link, choose **Search YouTube Music** to send the artist and title. If CarPlay cannot open the link, you can cancel or play in Sonexo.
+
+**Play in Sonexo** starts a MusicKit queue. While parked, allow Music access in **More options → CarPlay** on iPhone. Sonexo checks for playable downloads in Music first. Streaming requires an Apple Music subscription and internet access. Now Playing provides playback controls and **Queue**. **From iPhone** lists upcoming selections supplied by the matching web version. Selecting a track starts it from the beginning. Spotify sessions and YouTube videos stay on the phone.
 
 ## External playback controls
 
@@ -88,7 +100,9 @@ Choose **Playback → External links and accounts → Open in YouTube Music** to
 
 On desktop, the video sits on the left of the player. Detach it to move it within the tab. Docking reuses the same viewer. With Apple Music, linked Spotify or SoundCloud, the cover spans the full height of the controls. On narrow screens, the title and progress bar get their own row.
 
-Open **Lyrics** and resize the reader alongside the video. For mismatched live versions check the album and title. Instrumentals, missing matches and temporary provider errors have different causes. If software volume has no effect, use the phone buttons. Tap the viewer if autoplay is blocked.
+Open **Lyrics** while playing a full track on YouTube, Apple Music or SoundCloud. The reader follows the current line when LRCLIB supplies timestamps. If the recording also has word timings, the current word is underlined. Pause to hold your place or move the playback slider to jump to another verse. Scroll to read ahead, then tap **Follow** to return to the current line.
+
+Lyrics stay in plain text when timings are missing or the player only has an Apple preview. A video with an extra introduction can shift the timing. Use **Change video** to try another recording. You can resize the reader alongside the video. If software volume has no effect, use the phone buttons. Tap the viewer if autoplay is blocked.
 
 ## YouTube on iPhone and iPad
 

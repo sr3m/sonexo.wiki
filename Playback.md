@@ -100,7 +100,9 @@ Choose **Playback → External links and accounts → Open in YouTube Music** to
 
 On desktop, the video sits on the left of the player. Detach it to move it within the tab. Docking reuses the same viewer. With Apple Music, linked Spotify or SoundCloud, the cover spans the full height of the controls. On narrow screens, the title and progress bar get their own row.
 
-Open **Lyrics** while playing a full track on YouTube, Apple Music or SoundCloud. The reader follows the current line when LRCLIB supplies timestamps. If the recording also has word timings, the current word is underlined. Pause to hold your place or move the playback slider to jump to another verse. Scroll to read ahead, then tap **Follow** to return to the current line.
+Open **Lyrics** while playing a full track on YouTube, Apple Music or SoundCloud. When LRCLIB supplies timestamps, the current line grows slightly and lights up in the app’s accent color. The highlight follows individual words when they have timestamps. With line timings alone, it moves evenly across the line. With reduced motion enabled, the line stays highlighted and the reader underlines the current word when it has a timestamp.
+
+Pause to hold your place or move the playback slider to jump to another verse. Scroll to read ahead, then tap **Follow** to return to the current line.
 
 Lyrics stay in plain text when timings are missing or the player only has an Apple preview. A video with an extra introduction can shift the timing. Use **Change video** to try another recording. You can resize the reader alongside the video. If software volume has no effect, use the phone buttons. Tap the viewer if autoplay is blocked.
 

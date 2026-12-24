@@ -2,7 +2,7 @@
 
 ## Mobile player
 
-On phones, Explore and Like sit just to the left of Play when available. The mobile bar hides Volume and Close. The YouTube tile keeps its sound control. On desktop, Like, Volume and Close stay together on the right. The YouTube tile has equal top, bottom and left margins. On phones and desktops, **Share** stays beside **Save**. **Up next** appears beside Affinity Loop only while the loop is active. **More (⋯)** groups album details and casting. On phones it also includes lyrics and available video and service links. Tap outside the menu or press Escape to dismiss it.
+On phones, Explore and Like sit just to the left of Play when available. The mobile bar hides Volume and Close. The YouTube tile keeps its sound control. On desktop, Like, Volume and Close stay together on the right. The YouTube tile has equal top, bottom and left margins. On phones and desktops, **Lyrics** sits beside Affinity Loop and **Share** stays beside **Save**. **Up next** appears beside Affinity Loop only while the loop is active. **More (⋯)** groups album details and casting. On phones it also includes available video and service links. Tap outside the menu or press Escape to dismiss it.
 
 ## Share from the player
 
@@ -106,7 +106,7 @@ Open **Lyrics** while playing a full track on YouTube, Apple Music or SoundCloud
 
 The words start directly below the **Lyrics** heading. Use the main player to check the song title, pause, resume or jump to another verse. Scroll to read ahead with all the lines in focus, then tap **Follow** to return to the current line.
 
-On iPhone and other phones, tap **More (⋯) → Lyrics** on the player. On a wide iPad, tap the lyrics icon in the player. The app and the mobile website both keep the highlighted part of a long verse in view. In portrait, the compact player leaves room for three or five short lines. If you expand the video, fewer lines may fit. On short screens, look beside the text for **Close** and **Follow**.
+On phones and tablets, tap **Lyrics** next to Affinity Loop on the player. Tap it again to close the reader. The app and the mobile website both keep the highlighted part of a long verse in view. In portrait, the compact player leaves room for three or five short lines. If you expand the video, fewer lines may fit. On short screens, look beside the text for **Close** and **Follow**.
 
 On desktop, the reader opens just above the player at the same width. It normally shows three lines with the current one in the middle. With a docked video and enough vertical space, it shows five. When you detach the video, the lyrics stay below it. Clicking the reader leaves it in place. Drag the title bar to move it or a lower corner to resize it. Your adjustments last through track changes. Close and reopen the reader or double-click either lower corner to restore the default size and position.
 

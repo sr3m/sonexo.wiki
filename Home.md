@@ -58,7 +58,7 @@ Find **Share** beside **Save**. Enable Affinity Loop to preview the next track i
 
 ### Sonexo 1.1.5 · Mobile player and My Orbit
 
-Open [More (⋯)](https://github.com/sr3m/sonexo/wiki/Playback#mobile-player) in the phone player for lyrics, sharing, casting and volume. My Orbit can queue up to 100 YouTube videos.
+Tap **Lyrics** beside Affinity Loop in the [mobile player](https://github.com/sr3m/sonexo/wiki/Playback#mobile-player). **Share** and **Save** are also on the player. Open **More (⋯)** for album details and casting. My Orbit can queue up to 100 YouTube videos.
 
 [Release notes](https://github.com/sr3m/sonexo/releases/tag/v1.1.5) · [Source revision](https://github.com/sr3m/sonexo/commit/27b4d782ad6796c099eab2a78a230ba9e849407d)
 

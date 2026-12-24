@@ -26,6 +26,12 @@ Sonexo turns a song into a map of recommendations. Pick a cover, play the track 
 
 ## December 24, 2026
 
+### Sonexo 1.1.10 · Karaoke in galaxy colors
+
+Tap [Lyrics](https://github.com/sr3m/sonexo/wiki/Playback#video-artwork-and-lyrics) beside Affinity Loop on your phone. The current line starts light and fills with the color of the galaxy connections as the song plays. The reader keeps the sung words in view even when a line wraps.
+
+[Release notes](https://github.com/sr3m/sonexo/releases/tag/v1.1.10) · [Source revision](https://github.com/sr3m/sonexo/commit/0f97b4103a1ea957f8cfb43c72c0836baf6234db)
+
 ### Sonexo 1.1.9 · Centered lyrics and galaxy bookmarks
 
 [Lyrics](https://github.com/sr3m/sonexo/wiki/Playback#video-artwork-and-lyrics) open just above the desktop player, even with a docked video. Drag the title bar to move the reader. Close and reopen it to restore its position and size. Use the bookmark beside **Share** to [save or update a galaxy](https://github.com/sr3m/sonexo/wiki/Playlists).

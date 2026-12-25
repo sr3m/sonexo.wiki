@@ -40,7 +40,7 @@ Select the gold person with an orbit beside the 3D cube on desktop or the three-
 1. Search for a song. Hover over the musical note on desktop or tap the visible heart on mobile. You can also like a song on its cover.
 2. Liked or saved tracks enter immediately. For signed-in listeners, other tracks enter when the 21st counted play starts. Search selections affect ranking but cannot add a track on their own. Pausing and resuming count as one play.
 3. Switch between Songs, Albums, Artists and Genres without clearing the queue. Saving an album adds the album without liking all its tracks.
-4. Zoom out or choose **Discover**. Small moons appear as points of light. Tap a point to open its song or focus a planet with the keyboard to reveal its moons. The playing song, next track and best matches keep separate controls. Pinch to zoom or drag to explore. Tap a moon to pause the drift and inspect the song, or tap its heart to keep it.
+4. Zoom out or choose **Discover**. Most moons become points of light, then disappear as you move farther away. Larger collections hide moons sooner. Distant planets remain selectable as dots, with likes in pink. Zoom in, hover over a planet or focus it with the keyboard to reveal its moons. The current and next songs keep their controls.
 5. Open a song planet and hover over a moon. Choose **Play** beside the heart to hear that moon’s song without leaving the system. The same button changes to **Pause** during playback. With the keyboard, tab from the moon’s cover to **Play** and press Enter or Space.
 
 ## Artist portraits

@@ -4,6 +4,8 @@
 
 The **Playlist** Sun marks a temporary list. Each planet represents a recording. Use **Discover** or zoom out to see more of the map. Zoom in to inspect moons. Sonexo computes nearby systems first and retains visible moons as the catalog grows. Sparse data or language filters may leave a planet without satellites.
 
+In large playlists and [My Orbit](https://github.com/sr3m/sonexo/wiki/My-Orbit), the overview hides most moons and simplifies distant planets to dots. During a drag or pinch, Sonexo draws those dots together. When you release, each planet has its own keyboard control again. Zooming in restores covers and moons in batches without changing the queue.
+
 A paired TV shows the desktop map of the selected song or album. For the full orbit use [tab capture or system mirroring](https://github.com/sr3m/sonexo/wiki/Playback#sonexo-on-tv).
 
 ## Music maps in CarPlay
@@ -30,7 +32,18 @@ If a screen rotation, app switch or native sheet interrupts a drag or pinch, the
 
 Strong links start at the center. Secondary lines connect branches. Gold marks the best match.
 
-Open **More options → Theme** below your profile. **Classic** uses red or Spotify green. **Neon** uses cyan and violet. Switching themes keeps playback and affinity weights intact. Under **Adjust affinity → Covers**, choose circles or rounded squares.
+## Customize the map
+
+Open **More options → Customization** below your profile. Pick a **Theme** to change the sky, connections and controls. Gold still marks the best match.
+
+| Theme | Colors |
+|---|---|
+| Classic | Sonexo red or Spotify green |
+| Neon | Cyan and violet |
+| Carina | Orange connections over blue and violet clouds |
+| Trifid | Pink connections over indigo and purple clouds |
+
+Under **Covers**, choose **Circle** for round covers or **Square** for squares with rounded corners. Both shapes work with every theme. Changes take effect immediately and leave playback and affinity weights intact.
 
 ## Mobile and home screen
 

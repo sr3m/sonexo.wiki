@@ -2,7 +2,7 @@
 
 Sonexo turns a song into a map of recommendations. Pick a cover, play the track and open the star to see what connects it to its neighbors. You can also start with an album, genre or artist.
 
-**Offline manual** · The [41-page PDF](https://github.com/sr3m/sonexo/blob/main/docs/Sonexo-Manual.pdf) includes a clickable contents page. See page 27 for volume normalization and page 37 for updating local copies.
+**Offline manual** · The [41-page PDF for Sonexo 1.1.10](https://github.com/sr3m/sonexo/blob/main/docs/Sonexo-Manual.pdf) includes a clickable contents page. See page 27 for volume normalization and page 37 for updating local copies.
 
 ## First steps
 
@@ -27,6 +27,14 @@ Sonexo turns a song into a map of recommendations. Pick a cover, play the track 
 | [API and troubleshooting](https://github.com/sr3m/sonexo/wiki/API) | HTTP contracts, errors and local checks |
 
 ## December 24, 2026
+
+### Sonexo 1.1.11 · Adaptive orbits and customization
+
+Zoom out in [My Orbit](https://github.com/sr3m/sonexo/wiki/My-Orbit#build-your-personal-map) to see the full collection. Distant planets become dots and most moons disappear. Zoom in or focus a planet to reveal its moons again.
+
+In [More options → Customization](https://github.com/sr3m/sonexo/wiki/Map#customize-the-map), pair Classic, Neon, Carina or Trifid with circular or square covers. Sonexo remembers the two choices separately.
+
+[Release notes](https://github.com/sr3m/sonexo/releases/tag/v1.1.11) · [Source revision](https://github.com/sr3m/sonexo/commit/335233dcb8dda45ac64e3899ee8a9a243f86234d)
 
 ### Sonexo 1.1.10 · Karaoke in galaxy colors
 

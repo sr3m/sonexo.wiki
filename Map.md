@@ -55,7 +55,7 @@ Open **More options → Customization** below your profile. Pick a **Theme** to 
 | Carina | Orange connections over the blue sky and dust ridges photographed by Webb |
 | Trifid | Pink connections over a Hubble photograph tinted blue, violet and pink |
 
-Each theme adds small accents of color to the dust clouds at the edges of the map. The center stays dark. With motion enabled, the clouds drift slowly, distant stars twinkle at different times and a faint shooting star passes behind the covers every 6.5 seconds. The Carina and Trifid photos stay still while the map turns. Tall screens use a separate portrait crop. Open **Customization** for [image credits](https://github.com/sr3m/sonexo#license-and-attribution) and links to the original photographs.
+Each theme adds small accents of color to the dust clouds at the edges of the map. The center stays dark. With motion enabled, fine dust drifts between the covers. The nearest grains cross in front of them. Distant stars twinkle at different times and a faint shooting star passes behind the covers every 6.5 seconds. The Carina and Trifid photos stay still while the map turns. Tall screens use a separate portrait crop. Open **Customization** for [image credits](https://github.com/sr3m/sonexo#license-and-attribution) and links to the original photographs.
 
 Under **Covers**, choose **Circle** for round covers or **Square** for squares with rounded corners. Both shapes work with every theme. Changes take effect immediately and leave playback and affinity weights intact.
 

@@ -47,7 +47,7 @@ Open **More options → Customization** below your profile. Pick a **Theme** to 
 | Carina | Orange connections over the blue sky and dust ridges photographed by Webb |
 | Trifid | Pink connections over a Hubble photograph tinted blue, violet and pink |
 
-Both photographs stay dark and use a separate portrait crop on tall screens. Sonexo selects the image for your screen and keeps it sharp during rotation. Open **Customization** for [image credits](https://github.com/sr3m/sonexo#license-and-attribution) and links to the original photographs.
+Classic and Neon keep the stars and mist faint. Carina and Trifid show a nearly black photograph that stays still while the map turns. No animated stars or mist cross the photo. Sonexo uses a separate portrait crop on tall screens. Open **Customization** for [image credits](https://github.com/sr3m/sonexo#license-and-attribution) and links to the original photographs.
 
 Under **Covers**, choose **Circle** for round covers or **Square** for squares with rounded corners. Both shapes work with every theme. Changes take effect immediately and leave playback and affinity weights intact.
 

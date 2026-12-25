@@ -40,8 +40,8 @@ Open **More options → Customization** below your profile. Pick a **Theme** to 
 |---|---|
 | Classic | Sonexo red or Spotify green |
 | Neon | Cyan and violet |
-| Carina | Orange connections over blue and violet clouds |
-| Trifid | Pink connections over indigo and purple clouds |
+| Carina | Orange connections on a near-black sky with faint blue and violet clouds |
+| Trifid | Pink connections on a near-black sky with subtle indigo and purple clouds |
 
 Under **Covers**, choose **Circle** for round covers or **Square** for squares with rounded corners. Both shapes work with every theme. Changes take effect immediately and leave playback and affinity weights intact.
 

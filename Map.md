@@ -38,6 +38,10 @@ If a screen rotation, app switch or native sheet interrupts a drag or pinch, the
 
 Direct links start at the center. Secondary lines connect branches. In **Songs**, the gold star marks the [highest-scoring direct match](https://github.com/sr3m/sonexo/wiki/Affinity#when-the-star-appears). Check **Up next** to see what Affinity Loop will play, especially if you already heard the starred track.
 
+If fewer than eight songs match, the map checks the bundled charts and can look up more songs in the same genre. The first results appear immediately. More covers may appear as the lookup finishes. Zoom out to see additional branches.
+
+Phones show up to six or eight direct matches when space allows. If a video leaves room for only two or four, open **Best match** to see up to five more choices from the same selection.
+
 Turn on [Different artist](https://github.com/sr3m/sonexo/wiki/Affinity#choose-a-different-artist) to explore more artists. New song maps and **Shuffle Affinity** skip the last ten distinct main artists you heard and suggest at most one track per artist. You may see fewer covers in a small catalog. **Origin** still lets you return to the previous song. When browsing without playback, the map also skips the ten most recent distinct artists you centered. Visits leave your listening history unchanged.
 
 ## Customize the map
@@ -51,7 +55,7 @@ Open **More options → Customization** below your profile. Pick a **Theme** to 
 | Carina | Orange connections over the blue sky and dust ridges photographed by Webb |
 | Trifid | Pink connections over a Hubble photograph tinted blue, violet and pink |
 
-Fine dust and wisps of color sit along the edges of the map. They follow the active theme and leave the center dark. A faint shooting star passes behind the covers in every theme when motion is enabled. Classic and Neon keep the moving stars faint. The Carina and Trifid photos stay still while the map turns. Tall screens use a separate portrait crop. Open **Customization** for [image credits](https://github.com/sr3m/sonexo#license-and-attribution) and links to the original photographs.
+Each theme adds small accents of color to the dust clouds at the edges of the map. The center stays dark. With motion enabled, the clouds drift slowly, distant stars twinkle at different times and a faint shooting star occasionally passes behind the covers. The Carina and Trifid photos stay still while the map turns. Tall screens use a separate portrait crop. Open **Customization** for [image credits](https://github.com/sr3m/sonexo#license-and-attribution) and links to the original photographs.
 
 Under **Covers**, choose **Circle** for round covers or **Square** for squares with rounded corners. Both shapes work with every theme. Changes take effect immediately and leave playback and affinity weights intact.
 

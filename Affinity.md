@@ -44,6 +44,8 @@ In **Songs**, the star marks the highest-scoring valid connection to the center.
 
 ## Choose a different artist
 
+Sonexo checks each song's artist credit, so one compilation can supply several different artists. If the map has empty slots, Sonexo checks the genre directory and scores candidates with your current settings. An empty subgenre such as Romantic bachata can lead to a search for Bachata. Language and artist filters still apply, so some maps will have fewer than eight recommendations.
+
 Open **Adjust affinity** on the map or in [My Orbit](https://github.com/sr3m/sonexo/wiki/My-Orbit). On mobile, use **More options → Your music → Adjust affinity**. Turn on **Different artist** and apply the change. The switch is off by default.
 
 After Tame Impala plays, Sonexo waits for **ten other distinct main artists** before recommending Tame Impala again. Two MGMT tracks count as one artist. If you queue Tame Impala manually, the wait starts over when the song plays. Browsing, preloading and failed attempts don’t count.

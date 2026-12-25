@@ -24,6 +24,8 @@ Corrections stay in this browser or app on this device. **Clear learned levels**
 
 The [CarPlay build](https://github.com/sr3m/sonexo/wiki/Development#carplay-development) requires Apple approval for the iPhone app. Open **Sonexo** on the car display and choose a song from **Maps**, **My Orbit** or **Player → From iPhone**. CarPlay asks where to open it. Change the default in **Player → Open with** or **More options → CarPlay** on iPhone.
 
+In **Maps → Genres**, the 14 included styles use distinct CarPlay symbols. Look for the guitar next to Bachata or headphones next to R&B. CarPlay uses the device's symbol library and keeps the song count under the title.
+
 **Open in YouTube Music** tries to open that song in the [official app](https://support.google.com/youtubemusic/answer/9231765?co=GENIE.Platform%3DiOS&hl=en). Install it and sign in with Premium before driving. YouTube Music controls playback and may require another tap. If Sonexo lacks an exact link, choose **Search YouTube Music** to send the artist and title. If CarPlay cannot open the link, you can cancel or play in Sonexo.
 
 **Play in Sonexo** starts a MusicKit queue. While parked, allow Music access in **More options → CarPlay** on iPhone. Sonexo checks for playable downloads in Music first. Streaming requires an Apple Music subscription and internet access. Now Playing provides playback controls and **Queue**. **From iPhone** lists upcoming selections supplied by the matching web version. Selecting a track starts it from the beginning. Spotify sessions and YouTube videos stay on the phone.

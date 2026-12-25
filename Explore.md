@@ -29,6 +29,10 @@ Search, the artist map, Top 10 and [My Orbit](https://github.com/sr3m/sonexo/wik
 
 The server checks known Spotify and Apple Music IDs before falling back to Deezer. With a name alone it looks for an exact Deezer match, then searches Apple. Ambiguous matches and image errors show initials. Providers may publish different photos with unknown capture dates. Each cache layer keeps successful lookups for up to 12 hours and misses for 15 minutes. The browser loads visible portraits with up to three simultaneous requests, or one in data saver mode.
 
+## Recognize a genre
+
+Follow the maracas for Latin music, the palm tree for Tropical music and the guitar for Bachata. The 101 editorial genres and subgenres have individual icons in both languages. Search results and the song panel use the same symbols. The waveform opens the general genre index. A music note identifies an unfamiliar catalog label.
+
 ## How genre results grow
 
 Try **Latin → Tropical → Bachata → Urban Bachata**. Parents include descendants. A cross-link such as Post-rock to Shoegaze lets you navigate without merging their catalogs. Link weights order the tree.

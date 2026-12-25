@@ -43,6 +43,10 @@ Select the gold person with an orbit beside the 3D cube on desktop or the three-
 4. Zoom out or choose **Discover**. Most moons become points of light, then disappear as you move farther away. Larger collections hide moons sooner. Distant planets remain selectable as dots, with likes in pink. Zoom in, hover over a planet or focus it with the keyboard to reveal its moons. The current and next songs keep their controls.
 5. Open a song planet and hover over a moon. Choose **Play** beside the heart to hear that moon’s song without leaving the system. The same button changes to **Pause** during playback. With the keyboard, tab from the moon’s cover to **Play** and press Enter or Space.
 
+## Genre symbols
+
+Select **Genres** to find the same icons as on the main map. The planet, the list and the shared image use the genre drawing. The individual songs keep their covers. Zoom in when distant planets appear as dots.
+
 ## Artist portraits
 
 Artists shows profile photos on planets, recommendations and list rows, including imported playlists. Songs and Albums restore cover art. Initials indicate a missing picture or ambiguous joint credit. Photos have no effect on scores or position. See [artist photos](https://github.com/sr3m/sonexo/wiki/Explore#artist-photos).

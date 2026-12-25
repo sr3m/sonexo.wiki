@@ -11,8 +11,8 @@ Open **Adjust affinity** and choose a preset or set each weight from 0 to 100. Z
 | Criterion | Default | Signal |
 |---|---:|---|
 | Style and instruments | 95 | Track features and style tags, excluding tags already counted as genres |
-| Genre | 90 | Shared genres |
-| Rhythm and tempo | 60 | exp(−ΔBPM/15). Albums use the rounded median of at least four tempos. |
+| Genre | 90 | Shared genres and aliases, with partial credit for a direct parent and child |
+| Rhythm and tempo | 60 | exp(−ΔBPM/15), with partial credit for a supported double pulse on songs. Albums use the rounded median of at least four tempos. |
 | Lyrics | 20 | Comparable text or editorial themes |
 | Era | 8 | max(0, 1 − absolute year gap / 24) |
 | Chord sequence | 30 | Ordered roots and chord qualities |
@@ -24,6 +24,13 @@ For tags, the Dice coefficient is twice the overlap divided by the sum of set si
 Affinity is **100 times the weighted mean of comparable similarities**. Ranking uses an internal 0–24 scale and rounds only for display.
 
 With only genre and tempo enabled, identical genres and a 15 BPM gap yield 100 × (90 + 60 × exp(−1)) / 150 ≈ **75%**. Missing tempo leaves 90/90 = **100%** based on one signal. Identical tempo and measured zero genre overlap yield 60/150 = **40%**. A dash means no comparable evidence.
+
+## Understand a partial match
+
+- **Genre and style** count equivalent spellings once. Pop and K-pop can receive partial credit if one recording has only a single genre. K-pop and J-pop share no credit solely because they have the same parent. Compare marks style inferred from a store category. It cannot provide a second vote when that genre already matches.
+- **Rhythm** can recognize 86 and 172 BPM as two ways to count a pulse. If style, genre or harmony strongly supports the pairing, this gives 50% for tempo. A gap up to 6 BPM from exact doubling still counts as a tempo match. Direct tempos within 10 BPM always score higher.
+- **Harmonic progression** can recognize a repeated cycle starting on a different step. The cycle comparison uses observed transitions and awards up to 90%. Chord order and section order keep their own scores.
+- **Lyrics** count each distinct line once for vocabulary and adjacent word pairs. A theme needs two different words in each text. Similar line lengths and a single repeated word cannot establish a match alone.
 
 ## When the star appears
 
@@ -40,6 +47,8 @@ Open **Adjust affinity** on the map or in [My Orbit](https://github.com/sr3m/son
 Affinity Loop skips the current song’s main artist and picks the highest-scoring eligible connection. If the map has no suitable direct match, Sonexo checks the wider catalog. Each new song becomes the reference. For example, after Tame Impala → MGMT, a different Tame Impala song is eligible again. The filter leaves the affinity percentages unchanged.
 
 ## Refresh or keep listening
+
+Direct recommendations vary primary artists and skip labeled intros, skits, interludes and outros. When the score and number of matching signals tie with little evidence, the song at the center breaks the tie. Reopening that song with the same data and settings gives the same result.
 
 **Shuffle Affinity** refreshes recommendations around the same track. **Restore affinity** retrieves the previous selection. **Highest affinity** shows up to five alternatives measured from the same branch origin.
 

@@ -8,6 +8,10 @@ In large playlists and [My Orbit](https://github.com/sr3m/sonexo/wiki/My-Orbit),
 
 A paired TV shows the desktop map of the selected song or album. For the full orbit use [tab capture or system mirroring](https://github.com/sr3m/sonexo/wiki/Playback#sonexo-on-tv).
 
+## Read the genre map
+
+In **Genres**, each drawing identifies a style. The label under the name explains its relationship to the center. For example, the palm tree marks Tropical music whether you reach it from Latin music or Bachata. Switch between 2D and 3D or zoom out to compare nearby styles.
+
 ## Music maps in CarPlay
 
 In the [CarPlay build](https://github.com/sr3m/sonexo/wiki/Playback#carplay), choose **Maps → Song connections**. Each of the 12 included maps starts with one song and eight neighbors ranked by Sonexo. A highlighted point shows the track's position. You can also browse albums, artists and genres. With the matching web update, **iPhone map** opens songs from the current selection. Choose a song to open it in YouTube Music or start a Sonexo queue. The animated map and camera controls stay on the phone.

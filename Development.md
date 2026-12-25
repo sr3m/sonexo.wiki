@@ -19,7 +19,7 @@ Run `npm test` and `npm run build` in a second terminal at the repository root. 
 
 Vercel uses `npm ci` and removes the unsupported `cache-dir` setting before npm runs. Sonexo approves the install script for one exact version of esbuild. When upgrading it, review the new script and update the approval as described in the [development guide](https://github.com/sr3m/sonexo/blob/main/docs/README.md#server-and-tests).
 
-The toolbar icons ship in the page. On a fresh guest visit, the browser can load one chart cover early. A signed-in visit starts one profile read instead. Search reuses unchanged rows, and a malformed saved entry can be skipped during recovery. Help and the story editor load separately on first use. [Startup and search](https://github.com/sr3m/sonexo/blob/main/docs/README.md#startup-and-search)
+The toolbar icons and the startup script ship in the page. On a fresh guest visit, the browser can load one chart cover without waiting for a separate script or stylesheet. A signed-in visit starts one profile read instead. Search reuses unchanged rows, and a malformed saved entry can be skipped during recovery. Help and the story editor load separately on first use. [Startup and search](https://github.com/sr3m/sonexo/blob/main/docs/README.md#startup-and-search)
 
 ## iOS and iPadOS
 

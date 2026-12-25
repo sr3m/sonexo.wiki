@@ -28,7 +28,9 @@ If a screen rotation, app switch or native sheet interrupts a drag or pinch, the
 | Open a branch and go back | History arrows restore each saved view. |
 | Recenter | Reset framing or tap the Sun in My Orbit. |
 
-Strong links start at the center. Secondary lines connect branches. Gold marks the best match. Under **Adjust affinity → Covers**, choose circles or rounded squares. Classic uses red or Spotify green. Neon uses cyan and violet. Theme changes preserve playback and weights.
+Strong links start at the center. Secondary lines connect branches. Gold marks the best match.
+
+Open **More options → Theme** below your profile. **Classic** uses red or Spotify green. **Neon** uses cyan and violet. Switching themes keeps playback and affinity weights intact. Under **Adjust affinity → Covers**, choose circles or rounded squares.
 
 ## Mobile and home screen
 

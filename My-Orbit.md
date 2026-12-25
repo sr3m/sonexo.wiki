@@ -35,7 +35,7 @@ The Sun keeps moving as you zoom out to **Discover** and open a planet. Its cent
 
 ## Build your personal map
 
-Select the gold person with an orbit beside the 3D cube on desktop or the three-dot menu on mobile. A short spacecraft flight takes you to your Sun. Tap the Sun to recenter. Close My Orbit to return through a black hole to the same map and zoom. Choose **Skip** or press Escape during either trip to arrive immediately. Reduced motion skips both trips. Exploring a song opens its map directly.
+Select the gold person with an orbit beside the 3D cube on desktop or the three-dot menu on mobile. As the spacecraft takes off, a halo expands smoothly across the stars and fades as you approach your Sun. Tap the Sun to recenter. Close My Orbit to return through a black hole to the same map and zoom. Choose **Skip** or press Escape during either trip to arrive immediately. Reduced motion skips both trips. Exploring a song opens its map directly.
 
 1. Search for a song. Hover over the musical note on desktop or tap the visible heart on mobile. You can also like a song on its cover.
 2. Liked or saved tracks enter immediately. For signed-in listeners, other tracks enter when the 21st counted play starts. Search selections affect ranking but cannot add a track on their own. Pausing and resuming count as one play.

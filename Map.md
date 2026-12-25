@@ -53,6 +53,7 @@ The camera moves out until halfway and returns by the end. Expansion measures ph
 - `requestAnimationFrame` batches camera events. Panning reuses curves. Fast pinches can transform the group until the final projection is ready.
 - Beams reuse up to six elements on desktop, four on mobile and three on constrained devices or dense maps. Covers and links share coordinates.
 - The 2D and 3D maps and their beams follow the browser’s refresh rate, including during video playback. They can exceed 60 fps on compatible displays. Data saver limits automatic camera motion to 30 fps.
+- On phones and tablets, covers stay sharp until the rotating map sustains 60 fps. If the frame rate drops, Sonexo switches off blur on the covers, player, navigation and lyrics.
 - The 3D guide follows a smooth curve between covers at different distances from the center, including where the ring closes.
 - Adaptive resolution adjusts the rotating map in four steps. When the device has enough time between frames, Sonexo sharpens links and adds detail to 3D guides. The threshold starts at 50 fps and rises to 60 fps on faster devices. Song maps can reach native screen density up to 12 million canvas pixels and 6,144 pixels per side. Slower devices reduce detail first. Text, controls and covers keep their resolution.
 - On large displays and devices that struggle to draw the map, the nebula and distant stars stay still while the planets and beams keep moving. The map also pauses its light animation during trips to and from My Orbit.

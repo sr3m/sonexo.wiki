@@ -27,7 +27,7 @@ Anyone with the link can visit this snapshot. It contains ranked songs, includin
 
 In My Orbit your personal score influences distance. In an [imported playlist](https://github.com/sr3m/sonexo/wiki/Playlists), the Sun reads **Playlist** and planets start with equal weight. Favorites stay separate. Use the heart to save one track independently.
 
-My Orbit and flights follow the browser’s refresh rate and can exceed 60 fps on compatible displays, even during video playback. During automatic rotation, Sonexo increases curve precision and smooths the orbit guides when the device can sustain the extra detail. If drawing slows down, it lowers detail in steps while keeping the planets on their paths. Data saver limits automatic rotation to 30 fps.
+My Orbit and flights follow the browser’s refresh rate and can exceed 60 fps on compatible displays, even during video playback. During automatic rotation, Sonexo increases curve precision and smooths the orbit guides when the device can sustain the extra detail. If drawing slows down, it lowers detail in steps while keeping the planets on their paths. On mobile, depth blur stays off until the rotating scene sustains 60 fps. Data saver limits automatic rotation to 30 fps and keeps blur off.
 
 With motion enabled, the Sun’s rays start moving when you enter My Orbit and keep moving when you pause the music. Golden pulses travel from the Sun to your planets, including in lightweight mode. Moons orbit their own planet. The camera prioritizes nearby systems to limit drawing work. Pan to explore another region. In both views, the affinity route visits the main tracks and Affinity Loop can move to moons. Only the personal view participates in orbit restoration on reload.
 

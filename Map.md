@@ -47,7 +47,7 @@ Open **More options → Customization** below your profile. Pick a **Theme** to 
 | Carina | Orange connections over the blue sky and dust ridges photographed by Webb |
 | Trifid | Pink connections over a Hubble photograph tinted blue, violet and pink |
 
-Classic and Neon keep the stars and mist faint. Carina and Trifid show a nearly black photograph that stays still while the map turns. No animated stars or mist cross the photo. Sonexo uses a separate portrait crop on tall screens. Open **Customization** for [image credits](https://github.com/sr3m/sonexo#license-and-attribution) and links to the original photographs.
+Fine dust and wisps of color sit along the edges of the map. They follow the active theme and leave the center dark. Classic and Neon keep the moving stars faint. The Carina and Trifid photos stay still while the map turns. Tall screens use a separate portrait crop. Open **Customization** for [image credits](https://github.com/sr3m/sonexo#license-and-attribution) and links to the original photographs.
 
 Under **Covers**, choose **Circle** for round covers or **Square** for squares with rounded corners. Both shapes work with every theme. Changes take effect immediately and leave playback and affinity weights intact.
 
@@ -83,7 +83,7 @@ Test one track in both orientations. Open lyrics, expand video and return to the
 
 ### What changes as the sky turns
 
-In 2D and 3D, Sonexo can reuse a sky image while star displacement stays below one pixel. Up to 1,650,000 canvas pixels, the sky can stay on its own layer beneath the moving links. During rotation, links and beams share the same curve coordinates. Manual control restores the latest SVG paths. Links, beams and covers continue moving. A theme change, resize or incoming nebula refreshes the sky. Without an auxiliary canvas, drawing happens directly.
+In 2D and 3D, Classic and Neon can reuse a sky image while star displacement stays below one pixel. Up to 1,650,000 canvas pixels, the sky can stay on its own transparent layer beneath the moving links. During rotation, links and beams share the same curve coordinates. Manual control restores the latest SVG paths. Switching between Classic and Neon recolors the dust without redrawing the stars. Carina and Trifid use the photograph as the sky.
 
 My Orbit suspends cover interpolation behind it while audio and fades continue. On return the map catches up. Closing detaches six Sun textures so the browser can release moons and controls.
 

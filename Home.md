@@ -1,8 +1,8 @@
-**[Open Sonexo](https://www.sonexo.app/)** · [Source](https://github.com/sr3m/sonexo) · [Technical manual](https://github.com/sr3m/sonexo/blob/main/docs/README.md) · [Download the PDF](https://raw.githubusercontent.com/sr3m/sonexo/main/docs/Sonexo-Manual.pdf) · [Issues](https://github.com/sr3m/sonexo/issues)
+**[Open Sonexo](https://www.sonexo.app/)** · [Source](https://github.com/sr3m/sonexo) · [Technical manual](https://github.com/sr3m/sonexo/blob/main/docs/README.md) · [Download the PDF](https://raw.githubusercontent.com/sr3m/sonexo/main/docs/Sonexo-Manual.pdf) · [Download the EPUB](https://raw.githubusercontent.com/sr3m/sonexo/main/docs/Sonexo-Manual.epub) · [Issues](https://github.com/sr3m/sonexo/issues)
 
 Sonexo turns a song into a map of recommendations. Pick a cover, play the track and open the star to see what connects it to its neighbors. You can also start with an album, genre or artist.
 
-**Manuals** · The [online manual](https://github.com/sr3m/sonexo/blob/main/docs/README.md) covers the latest release. The [archived PDF for Sonexo 1.1.10](https://github.com/sr3m/sonexo/blob/main/docs/Sonexo-Manual.pdf) includes a clickable contents page. See page 27 for volume normalization and page 37 for updating local copies.
+**Inside Sonexo 1.2.0** · [Read online](https://github.com/sr3m/sonexo/blob/main/docs/README.md) or use the PDF and EPUB editions linked above. Start with the [worked comparison](https://github.com/sr3m/sonexo/blob/main/docs/README.md#a-worked-comparison), [volume normalization](https://github.com/sr3m/sonexo/blob/main/docs/README.md#volume-normalization) or [updating local copies](https://github.com/sr3m/sonexo/wiki/Development#sync-local-copies).
 
 ## First steps
 
@@ -27,6 +27,12 @@ Sonexo turns a song into a map of recommendations. Pick a cover, play the track 
 | [API and troubleshooting](https://github.com/sr3m/sonexo/wiki/API) | HTTP contracts, errors and local checks |
 
 ## December 25, 2026
+
+### Sonexo 1.2.0 · Song similarity
+
+Individual song traits carry more weight than shared album tags. The model also learns which descriptors occur together and limits the influence of broad genres. Compare [the same recording pair](https://github.com/sr3m/sonexo/wiki/Affinity#reproduce-a-score) before and after changing a weight. See the [catalog evaluation](https://github.com/sr3m/sonexo/blob/v1.2.0/docs/README.md#song-similarity-models) for the improvements and the limits of those tests.
+
+[Release notes](https://github.com/sr3m/sonexo/releases/tag/v1.2.0) · [Source revision](https://github.com/sr3m/sonexo/commit/46fcf5258c006e2e79e701e5cfc24b6560aca199) · [PDF](https://github.com/sr3m/sonexo/releases/download/v1.2.0/Sonexo-Manual.pdf) · [EPUB](https://github.com/sr3m/sonexo/releases/download/v1.2.0/Sonexo-Manual.epub)
 
 ### Sonexo 1.1.13 · Softer dust and faster camera tilts
 
@@ -134,6 +140,6 @@ For HDMI or screen mirroring, choose **Enable TV view** in **Cast screen**. To c
 
 ## About this edition
 
-The release review covers [534c083](https://github.com/sr3m/sonexo/commit/534c0835cb661aa2c2a669e4b26d01c34022e06d). Examples and the code index retain historical source links. Compare [subsequent changes](https://github.com/sr3m/sonexo/compare/534c0835cb661aa2c2a669e4b26d01c34022e06d...main) if your interface differs.
+The 1.2.0 release corresponds to [this revision](https://github.com/sr3m/sonexo/commit/46fcf5258c006e2e79e701e5cfc24b6560aca199). Examples and the code index retain historical source links. Compare [subsequent changes](https://github.com/sr3m/sonexo/compare/v1.2.0...main) if your interface differs.
 
 [Music discovery apps](https://www.sonexo.app/en/music-discovery-apps) · [Find similar songs](https://www.sonexo.app/en/find-similar-songs) · [Similar artists](https://www.sonexo.app/en/similar-artists)

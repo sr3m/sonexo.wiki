@@ -19,11 +19,21 @@ Open **Adjust affinity** and choose a preset or set each weight from 0 to 100. Z
 | Harmonic progression | 75 | Intervals and chord qualities across transitions |
 | Structure | 18 | Order and repetition of sections |
 
-For tags, the Dice coefficient is twice the overlap divided by the sum of set sizes. Two sets of three sharing two tags score 4/6. In harmony, C–G–Am–F and D–A–Bm–G preserve intervals after transposition even though their roots change.
+For songs, **Style and instruments** gives track profiles 70% and album tags 30% when both are available. Sonexo learns which traits occur together in the bundled catalog. For example, *Kids* by MGMT and *Poker Face* share dance and retro synths. A closer tempo alone can lose to that combination. **Compare** lists observed matches and explains when related traits also affect the score.
+
+Distinctive album tags and lyric themes carry more weight than frequent ones. When neither song has a profile, general instruments and genre names alone contribute at most 65% of the style base. A broad genre also carries less weight when the listing includes a more specific one. A shared tropical category gives salsa and merengue less credit than two salsa tracks receive. Search results and listening history never retrain these models.
+
+In harmony, C–G–Am–F and D–A–Bm–G preserve intervals after transposition even though their roots change.
 
 Affinity is **100 times the weighted mean of comparable similarities**. Ranking uses an internal 0–24 scale and rounds only for display.
 
 With only genre and tempo enabled, identical genres and a 15 BPM gap yield 100 × (90 + 60 × exp(−1)) / 150 ≈ **75%**. Missing tempo leaves 90/90 = **100%** based on one signal. Identical tempo and measured zero genre overlap yield 60/150 = **40%**. A dash means no comparable evidence.
+
+### Try the model
+
+Open [Blinding Lights](https://www.sonexo.app/#ejemplo=blinding-lights) and choose **Compare**. With the bundled editions and default settings, **Physical** scores 40% and **Save Your Tears** scores 53%. Read the genre row in the first comparison and the style row in the second. Both comparisons use eight criteria. Another edition, edited lyrics or different weights can change the result.
+
+To isolate one weight, try the [worked example](https://github.com/sr3m/sonexo/blob/v1.2.0/docs/README.md#a-worked-comparison). The [evaluation](https://github.com/sr3m/sonexo/blob/v1.2.0/docs/README.md#song-similarity-models) shows how often a recommendation recovers a hidden catalog label. That is a different question from whether a listener likes the result.
 
 ## Understand a partial match
 
@@ -68,7 +78,7 @@ To avoid recommending the same recording, Sonexo normalizes the primary artist, 
 
 ### Source code
 
-[affinity.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/core/affinity.js) · [versions.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/core/versions.js) · [shuffle-affinity.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/core/shuffle-affinity.js) · [next-in-loop.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/player/next-in-loop.js) · [affinity-loop.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/player/affinity-loop.js)
+[affinity.js](https://github.com/sr3m/sonexo/blob/main/src/core/affinity.js) · [versions.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/core/versions.js) · [shuffle-affinity.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/core/shuffle-affinity.js) · [next-in-loop.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/player/next-in-loop.js) · [affinity-loop.js](https://github.com/sr3m/sonexo/blob/8fa91268297dc35210a4b867019eb41e333a6e39/src/features/player/affinity-loop.js)
 
 ---
 

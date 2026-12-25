@@ -89,6 +89,10 @@ Keep secrets out of source, bundles and issue screenshots. Rebuild when client I
 
 Count one change across its commits, tests and documentation. Update both READMEs and affected wiki pages. Verify tests and build, then tag the deployed commit when the number changes. Preserve old tags and link the release from Home. See [release procedure](https://github.com/sr3m/sonexo/blob/main/docs/README.md#versioning) and [Performance measurements](https://github.com/sr3m/sonexo/blob/main/docs/README.md#performance-measurements).
 
+### Offline technical manual
+
+Download the 1.2.0 [PDF](https://github.com/sr3m/sonexo/releases/download/v1.2.0/Sonexo-Manual.pdf) or [EPUB](https://github.com/sr3m/sonexo/releases/download/v1.2.0/Sonexo-Manual.epub) from the release. The same files live in `docs/`. In **Affinity → Song similarity models**, check what each evaluation hides. Run `node scripts/evaluate-affinity.mjs` from the repository root with Node.js 26 to repeat it locally. Use the same catalog, script and filters for both runs.
+
 ## Sync local copies
 
 After deployment, [update the local application and wiki](https://github.com/sr3m/sonexo/blob/main/docs/README.md#sync-local-copies). Check the remote, branch and working tree in each clone. Use a fast-forward update on `main` for Sonexo and `master` for the wiki. Stop if there are local edits or divergent commits. Compare the application commit with the [live build](https://www.sonexo.app/version.json) and the wiki commit with its own remote.

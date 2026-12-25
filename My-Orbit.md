@@ -31,7 +31,7 @@ My Orbit and flights follow the browser’s refresh rate and can exceed 60 fps o
 
 With motion enabled, the Sun’s rays start moving when you enter My Orbit and keep moving when you pause the music. Golden pulses travel from the Sun to your planets, including in lightweight mode. Moons orbit their own planet. The camera prioritizes nearby systems to limit drawing work. Pan to explore another region. In both views, the affinity route visits the main tracks and Affinity Loop can move to moons. Only the personal view participates in orbit restoration on reload.
 
-The Sun keeps moving as you zoom out to **Discover** and open a planet. Its center follows your pan. Turn your device or resize the window to see the moons follow the new shape of their orbits. When you return from another app or the offline catalog, the Sun and the moons resume from where they paused.
+The Sun keeps moving as you zoom out to **Discover** and open a planet. Tilt the galaxy in 3D to see the dust follow the curved orbits above and below the Sun. Its center follows your pan. Turn your device or resize the window to see the moons follow the new shape of their orbits. When you return from another app or the offline catalog, the Sun and the moons resume from where they paused.
 
 ## Build your personal map
 
@@ -46,6 +46,8 @@ Select the gold person with an orbit beside the 3D cube on desktop or the three-
 ## Genre symbols
 
 Select **Genres** to find the same icons as on the main map. The planet, the list and the shared image use the genre drawing. The individual songs keep their covers. Zoom in when distant planets appear as dots.
+
+My Orbit follows the [same genre rules as the map](https://github.com/sr3m/sonexo/wiki/Explore#recognize-a-genre). A saved song can appear in both a subgenre and its family. Other influences can affect which songs Sonexo recommends nearby.
 
 ## Artist portraits
 
@@ -68,7 +70,7 @@ Higher scores occupy inner orbits. Removing a like can leave a saved or frequent
 
 ## Adjust Affinity Loop in My Orbit
 
-Open **Adjust affinity** in the toolbar or under **More options → Your music** on mobile. Choose a preset, edit the eight weights or set the song language. Turn on **Different artist** to pick the closest match by another main artist among the planets and moons in the current route. Turn it off to follow the usual connections again.
+Open **Adjust affinity** in the toolbar or under **More options → Your music** on mobile. Choose a preset, edit the eight weights or set the song language. With **Different artist** on, Affinity Loop picks the closest eligible planet or moon. An artist can return after you’ve heard ten other distinct main artists. Saved planets stay visible. Turn the filter off to follow the usual connections again.
 
 Press **Apply** to update the next suggestion while the current track keeps playing. My Orbit and the map share these [affinity settings](https://github.com/sr3m/sonexo/wiki/Affinity). Use **∞** to start or stop Affinity Loop.
 

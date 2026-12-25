@@ -28,6 +28,14 @@ Sonexo turns a song into a map of recommendations. Pick a cover, play the track 
 
 ## December 24, 2026
 
+### Sonexo 1.1.12 · Song genres, affinity and My Orbit
+
+Open [Blinding Lights](https://www.sonexo.app/#ejemplo=blinding-lights) and select **Genres** to find all 30 songs by The Weeknd in the bundled catalog under **R&B**. The [catalog guide](https://github.com/sr3m/sonexo/wiki/Explore#recognize-a-genre) explains how Apple Music categories and related styles appear on the map.
+
+The star marks the strongest direct match. Open [Best match](https://github.com/sr3m/sonexo/wiki/Affinity) to preview the next song that meets your playback settings. Tilt [My Orbit](https://github.com/sr3m/sonexo/wiki/My-Orbit) in 3D to see the dust curve around the Sun.
+
+[Release notes](https://github.com/sr3m/sonexo/releases/tag/v1.1.12) · [Download the genre review](https://github.com/sr3m/sonexo/releases/download/v1.1.12/Sonexo-1.1.12-genre-review.html) · [Source revision](https://github.com/sr3m/sonexo/commit/3e298679310e56b847d11ac12855646fa5c658fd)
+
 ### Sonexo 1.1.11 · Adaptive orbits and customization
 
 Zoom out in [My Orbit](https://github.com/sr3m/sonexo/wiki/My-Orbit#build-your-personal-map) to see the full collection. Distant planets become dots and most moons disappear. Zoom in or focus a planet to reveal its moons again.

@@ -12,6 +12,8 @@ A paired TV shows the desktop map of the selected song or album. For the full or
 
 In **Genres**, each drawing identifies a style. The label under the name explains its relationship to the center. For example, the palm tree marks Tropical music whether you reach it from Latin music or Bachata. Switch between 2D and 3D or zoom out to compare nearby styles.
 
+Select **Related genre** to explore a different list. For example, Disco and R&B are connected, but a disco influence alone does not put a pop song in R&B. See [how Sonexo assigns genres](https://github.com/sr3m/sonexo/wiki/Explore#recognize-a-genre).
+
 ## Music maps in CarPlay
 
 In the [CarPlay build](https://github.com/sr3m/sonexo/wiki/Playback#carplay), choose **Maps → Song connections**. Each of the 12 included maps starts with one song and eight neighbors ranked by Sonexo. A highlighted point shows the track's position. You can also browse albums, artists and genres. With the matching web update, **iPhone map** opens songs from the current selection. Choose a song to open it in YouTube Music or start a Sonexo queue. The animated map and camera controls stay on the phone.
@@ -34,7 +36,9 @@ If a screen rotation, app switch or native sheet interrupts a drag or pinch, the
 | Open a branch and go back | History arrows restore each saved view. |
 | Recenter | Reset framing or tap the Sun in My Orbit. |
 
-Strong links start at the center. Secondary lines connect branches. Gold marks the best match.
+Direct links start at the center. Secondary lines connect branches. In **Songs**, the gold star marks the [highest-scoring direct match](https://github.com/sr3m/sonexo/wiki/Affinity#when-the-star-appears). Check **Up next** to see what Affinity Loop will play, especially if you already heard the starred track.
+
+Turn on [Different artist](https://github.com/sr3m/sonexo/wiki/Affinity#choose-a-different-artist) to explore more artists. New song maps and **Shuffle Affinity** skip the last ten distinct main artists you heard and suggest at most one track per artist. You may see fewer covers in a small catalog. **Origin** still lets you return to the previous song. When browsing without playback, the map also skips the ten most recent distinct artists you centered. Visits leave your listening history unchanged.
 
 ## Customize the map
 
@@ -47,7 +51,7 @@ Open **More options → Customization** below your profile. Pick a **Theme** to 
 | Carina | Orange connections over the blue sky and dust ridges photographed by Webb |
 | Trifid | Pink connections over a Hubble photograph tinted blue, violet and pink |
 
-Fine dust and wisps of color sit along the edges of the map. They follow the active theme and leave the center dark. Classic and Neon keep the moving stars faint. The Carina and Trifid photos stay still while the map turns. Tall screens use a separate portrait crop. Open **Customization** for [image credits](https://github.com/sr3m/sonexo#license-and-attribution) and links to the original photographs.
+Fine dust and wisps of color sit along the edges of the map. They follow the active theme and leave the center dark. A faint shooting star passes behind the covers in every theme when motion is enabled. Classic and Neon keep the moving stars faint. The Carina and Trifid photos stay still while the map turns. Tall screens use a separate portrait crop. Open **Customization** for [image credits](https://github.com/sr3m/sonexo#license-and-attribution) and links to the original photographs.
 
 Under **Covers**, choose **Circle** for round covers or **Square** for squares with rounded corners. Both shapes work with every theme. Changes take effect immediately and leave playback and affinity weights intact.
 

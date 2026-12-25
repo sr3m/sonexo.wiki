@@ -31,7 +31,11 @@ The server checks known Spotify and Apple Music IDs before falling back to Deeze
 
 ## Recognize a genre
 
-Follow the maracas for Latin music, the palm tree for Tropical music and the guitar for Bachata. The 101 editorial genres and subgenres have individual icons in both languages. Search results and the song panel use the same symbols. The waveform opens the general genre index. A music note identifies an unfamiliar catalog label.
+Follow the maracas for Latin music, the palm tree for Tropical music and the guitar for Bachata. The 104 genres and subgenres have individual icons in both languages. Search results and the song panel use the same symbols. The waveform opens the general genre index. A music note identifies an unfamiliar catalog label.
+
+Sonexo uses the Apple Music category for a song or its release and adds editorial detail for individual recordings. For example, select [Blinding Lights](https://www.sonexo.app/#ejemplo=blinding-lights) and open **Genres**. The headphones mark **R&B**, the category Apple calls R&B/Soul on [After Hours](https://music.apple.com/us/album/after-hours/1499385848). Spotify chart rankings and stream totals affect ordering only.
+
+[Download the Sonexo 1.1.12 genre review](https://github.com/sr3m/sonexo/releases/download/v1.1.12/Sonexo-1.1.12-genre-review.html) and open the HTML file in a browser. Search all 582 entries, compare their previous and current genres, or choose **Release only** to see the three songs that use the release category.
 
 ## How genre results grow
 

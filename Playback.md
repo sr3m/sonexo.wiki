@@ -24,7 +24,7 @@ Corrections stay in this browser or app on this device. **Clear learned levels**
 
 The [CarPlay build](https://github.com/sr3m/sonexo/wiki/Development#carplay-development) requires Apple approval for the iPhone app. Open **Sonexo** on the car display and choose a song from **Maps**, **My Orbit** or **Player → From iPhone**. CarPlay asks where to open it. Change the default in **Player → Open with** or **More options → CarPlay** on iPhone.
 
-In **Maps → Genres**, the 14 included styles use distinct CarPlay symbols. Look for the guitar next to Bachata or headphones next to R&B. CarPlay uses the device's symbol library and keeps the song count under the title.
+In **Maps → Genres**, the 14 included styles use distinct CarPlay symbols. Look for the guitar next to Bachata or headphones next to R&B. CarPlay uses the device's symbol library and keeps the song count under the title. The offline lists group individual songs, so a mixed album can contribute different tracks to Bachata and Merengue.
 
 **Open in YouTube Music** tries to open that song in the [official app](https://support.google.com/youtubemusic/answer/9231765?co=GENIE.Platform%3DiOS&hl=en). Install it and sign in with Premium before driving. YouTube Music controls playback and may require another tap. If Sonexo lacks an exact link, choose **Search YouTube Music** to send the artist and title. If CarPlay cannot open the link, you can cancel or play in Sonexo.
 
@@ -131,7 +131,9 @@ The system may close the floating window when YouTube switches videos, even if t
 
 ## Change the next suggestion
 
-Choose **Adjust affinity → Different artist** and apply the change to skip the current artist on each automatic transition. Open **Up next** to check the new pick. A song you queued manually still plays first. Automatic selection resumes from that song. If no eligible match remains, the loop ends. You can relax the filter and restart it.
+In **Songs**, open the star before starting Affinity Loop to [preview its choice](https://github.com/sr3m/sonexo/wiki/Affinity#refresh-or-keep-listening) without adding anything to the queue. Once Loop is on, **Up next** shows what will play. The star and percentage stay with the strongest direct match even if Loop needs to search the catalog.
+
+Turn on **Adjust affinity → Different artist** and select **Apply**. Affinity Loop and automatic YouTube PiP suggestions wait until you’ve heard ten other distinct main artists before repeating an artist. Check **Up next** for the new pick. A manual queue choice takes priority and restarts the wait for that artist once playback begins. If no eligible track remains, the loop ends and suggests adjusting the filter.
 
 [Affinity settings](https://github.com/sr3m/sonexo/wiki/Affinity) · [My Orbit](https://github.com/sr3m/sonexo/wiki/My-Orbit)
 

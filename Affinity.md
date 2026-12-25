@@ -34,25 +34,31 @@ With only genre and tempo enabled, identical genres and a 15 BPM gap yield 100 �
 
 ## When the star appears
 
+In **Songs**, the star marks the highest-scoring valid connection to the center. Sonexo compares scores before rounding, favors stronger evidence on exact ties and otherwise keeps map order. The star stays on the first layer as you zoom out. Without a valid direct connection, there is no star.
+
 - **Direct link.** A positive score needs an active signal such as a shared tag, a gap of at most 10 BPM, sequence or progression ≥ 50%, or structure ≥ 60%. Genre weights of 70 or higher restrict metal crossovers.
 - **Filled star.** The unrounded score must reach 50%, with two musical criteria and a foundation of style ≥ 40%, genre ≥ 50%, or sequence or progression ≥ 50%. Style and instruments count together. Year and performer alone are insufficient.
 - **Track evidence.** When tempo, lyrics or composition are active, Sonexo also checks for enabled evidence such as a gap ≤ 10 BPM, shared profile, lyric themes ≥ 25%, sequence or progression ≥ 50%, or structure ≥ 80%.
 - **Catalog estimate.** Distinct external releases lacking comparable instrumentation, tempo, chords, progression and structure can qualify with style and genre each ≥ 75% and total ≥ 80%. The card labels the estimate.
-- **Outline.** In Songs, the best valid direct link can receive an outline when none qualifies for a filled star. With no valid candidate the star can disappear. Zooming out retains the first layer as the reference.
+- **Outline.** The winner has limited evidence. A stronger match keeps the star even when another track has more supporting evidence. When data is incomplete, the detail panel shows how many active criteria could be compared.
 
 ## Choose a different artist
 
 Open **Adjust affinity** on the map or in [My Orbit](https://github.com/sr3m/sonexo/wiki/My-Orbit). On mobile, use **More options → Your music → Adjust affinity**. Turn on **Different artist** and apply the change. The switch is off by default.
 
-Affinity Loop skips the current song’s main artist and picks the highest-scoring eligible connection. If the map has no suitable direct match, Sonexo checks the wider catalog. Each new song becomes the reference. For example, after Tame Impala → MGMT, a different Tame Impala song is eligible again. The filter leaves the affinity percentages unchanged.
+After Tame Impala plays, Sonexo waits for **ten other distinct main artists** before recommending Tame Impala again. Two MGMT tracks count as one artist. If you queue Tame Impala manually, the wait starts over when the song plays. Browsing, preloading and failed attempts don’t count.
+
+New song maps and **Shuffle Affinity** skip recent artists and recommend at most one song per main artist. **Origin** lets you go back manually. The filter leaves affinity percentages unchanged. If the map has no eligible direct match, Affinity Loop checks the wider catalog. If none qualifies, the loop stops and suggests adjusting the filter.
 
 ## Refresh or keep listening
 
 Direct recommendations vary primary artists and skip labeled intros, skits, interludes and outros. When the score and number of matching signals tie with little evidence, the song at the center breaks the tie. Reopening that song with the same data and settings gives the same result.
 
-**Shuffle Affinity** refreshes recommendations around the same track. **Restore affinity** retrieves the previous selection. **Highest affinity** shows up to five alternatives measured from the same branch origin.
+**Shuffle Affinity** refreshes recommendations around the same track. **Restore affinity** retrieves the previous selection. **Best match** shows up to five alternatives measured from the same branch origin.
 
-**Affinity Loop** selects the best eligible first-level connection. It excludes the reference, origin, scheduled tracks and failed attempts. The search may expand before accepting weaker evidence. Sonexo separates the pending candidate from the confirmed track and shares the choice across the queue, indicator and animation.
+**Affinity Loop** checks the direct connections once and chooses the highest-scoring track allowed by your language and artist settings. It skips the center, the song you came from, recent listens, scheduled tracks and failed attempts. Loop checks the wider catalog only when no visible track qualifies for playback.
+
+Open **Best match** before starting Loop to preview the next eligible direct connection without queuing it. Loop plays the starred song if it qualifies. Otherwise, the panel explains why it was skipped and shows the alternative. If no direct match qualifies, the panel tells you Loop will search the catalog. Switching Loop on or off leaves the star and its percentage unchanged, even when the next song comes from that search.
 
 To avoid recommending the same recording, Sonexo normalizes the primary artist, title, guest credits and edition labels such as Live, Acoustic and Remastered. Manual search retains editions. Alternate titles can slip through, and arrangements with identical names can be grouped.
 

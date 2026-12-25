@@ -2,7 +2,7 @@
 
 Sonexo turns a song into a map of recommendations. Pick a cover, play the track and open the star to see what connects it to its neighbors. You can also start with an album, genre or artist.
 
-**Offline manual** · The [41-page PDF for Sonexo 1.1.10](https://github.com/sr3m/sonexo/blob/main/docs/Sonexo-Manual.pdf) includes a clickable contents page. See page 27 for volume normalization and page 37 for updating local copies.
+**Manuals** · The [online manual](https://github.com/sr3m/sonexo/blob/main/docs/README.md) covers the latest release. The [archived PDF for Sonexo 1.1.10](https://github.com/sr3m/sonexo/blob/main/docs/Sonexo-Manual.pdf) includes a clickable contents page. See page 27 for volume normalization and page 37 for updating local copies.
 
 ## First steps
 
@@ -25,6 +25,16 @@ Sonexo turns a song into a map of recommendations. Pick a cover, play the track 
 | [Camera and performance](https://github.com/sr3m/sonexo/wiki/Map) | Gestures, themes, zoom and rendering costs |
 | [Development and testing](https://github.com/sr3m/sonexo/wiki/Development) | Setup, optional services, regression tests and versioning |
 | [API and troubleshooting](https://github.com/sr3m/sonexo/wiki/API) | HTTP contracts, errors and local checks |
+
+## December 25, 2026
+
+### Sonexo 1.1.13 · Softer dust and faster camera tilts
+
+Open [My Orbit](https://github.com/sr3m/sonexo/wiki/My-Orbit) and select a song. Watch the dust drift between its moons, then return to **Discover** and tilt the galaxy. The dust follows the curved paths and moves at a quarter of its previous speed.
+
+Carina and Trifid skip the hidden star field at startup. Classic and Neon draw it once when needed. All four [themes](https://github.com/sr3m/sonexo/wiki/Map#customize-the-map) keep the twinkling stars and shooting star. The player builds its YouTube index on the first video lookup.
+
+[Release notes](https://github.com/sr3m/sonexo/releases/tag/v1.1.13) · [Source revision](https://github.com/sr3m/sonexo/commit/8f6c8d0201648e4d66dd6140f1eeb885d0cd0319)
 
 ## December 24, 2026
 

@@ -1,6 +1,8 @@
-**[Open Sonexo](https://www.sonexo.app/)** · [Source](https://github.com/sr3m/sonexo) · [Technical manual](https://github.com/sr3m/sonexo/blob/main/docs/README.md) · [Issues](https://github.com/sr3m/sonexo/issues)
+**[Open Sonexo](https://www.sonexo.app/)** · [Source](https://github.com/sr3m/sonexo) · [Technical manual](https://github.com/sr3m/sonexo/blob/main/docs/README.md) · [Download the PDF](https://raw.githubusercontent.com/sr3m/sonexo/main/docs/Sonexo-Manual.pdf) · [Issues](https://github.com/sr3m/sonexo/issues)
 
 Sonexo turns a song into a map of recommendations. Pick a cover, play the track and open the star to see what connects it to its neighbors. You can also start with an album, genre or artist.
+
+**Offline manual** · The [41-page PDF](https://github.com/sr3m/sonexo/blob/main/docs/Sonexo-Manual.pdf) includes a clickable contents page. See page 27 for volume normalization and page 37 for updating local copies.
 
 ## First steps
 

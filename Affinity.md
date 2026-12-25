@@ -44,6 +44,10 @@ To isolate one weight, try the [worked example](https://github.com/sr3m/sonexo/b
 
 ## When the star appears
 
+The star shows the first match from the local catalog while Sonexo checks lyrics and additional recommendations. Once those checks finish, the star moves only if another song wins. You can open **Best match** while you wait. The panel updates with the map and keeps a comparison you selected open, even if the track drops out of the first five alternatives. A song queued by hand stays next.
+
+The live map on iPhone and iPad works the same way. Opening a native sheet pauses the visual update. If you choose another center, late results from the previous song cannot move the new star. [How the update works](https://github.com/sr3m/sonexo/blob/main/docs/README.md#keeping-the-first-match-visible)
+
 In **Songs**, the star marks the highest-scoring valid connection to the center. Sonexo compares scores before rounding, favors stronger evidence on exact ties and otherwise keeps map order. The star stays on the first layer as you zoom out. Without a valid direct connection, there is no star.
 
 - **Direct link.** A positive score needs an active signal such as a shared tag, a gap of at most 10 BPM, sequence or progression ≥ 50%, or structure ≥ 60%. Genre weights of 70 or higher restrict metal crossovers.
